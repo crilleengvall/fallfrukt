@@ -1,0 +1,49 @@
+{
+  "dokumentstatus": {
+    "dokument": {
+      "dok_id": "HD01JuU22",
+      "rm": "2025/26",
+      "beteckning": "JuU22",
+      "titel": "Utökade registerkontroller vid anställning i kommun",
+      "datum": "2026-01-23 00:00:00"
+    },
+    "dokutskottsforslag": {
+      "utskottsforslag": [
+        {
+          "punkt": "1",
+          "rubrik": "Regeringens lagförslag",
+          "forslag": "Riksdagen antar regeringens f&ouml;rslag till <br />1. lag om registerkontroll vid arbete i hemmet &aring;t &auml;ldre personer eller vuxna personer med funktionsneds&auml;ttning,<br />2. lag om registerkontroll vid anst&auml;llning till ledande befattningar i kommuner,<br />3. lag om &auml;ndring i socialf&ouml;rs&auml;kringsbalken,<br />4. lag om &auml;ndring i lagen (1998:620) om belastningsregister,<br />5. lag om &auml;ndring i lagen (1998:621) om misstankeregister,<br />6. lag om &auml;ndring i lagen (2010:479) om registerkontroll av personal som utf&ouml;r vissa insatser &aring;t barn med funktionshinder,<br />7. lag om &auml;ndring i lagen (2013:852) om registerkontroll av personer som ska arbeta med barn.<BR/>Därmed bifaller riksdagen proposition 2025/26:61 punkterna 1-7.<BR/><BR/>",
+          "beslutstyp": "acklamation",
+          "motforslag_nummer": "0",
+          "motforslag_partier": "",
+          "votering_id": "",
+          "votering_url_xml": "",
+          "rm": "2025/26",
+          "bet": "JuU22",
+          "vinnare": "utskottet",
+          "voteringskrav": "",
+          "beslutsregelkvot": "",
+          "beslutsregelparagraf": "",
+          "punkttyp": ""
+        },
+        {
+          "punkt": "2",
+          "rubrik": "Registerkontroller",
+          "forslag": "<BR/>Riksdagen avslår motionerna \n\n2025/26:1171 av Anne-Li Sjölund och Christofer Bergenblock (båda C), \n\n2025/26:1375 av Sanne Lennström och Inga-Lill Sjöblom (båda S), \n\n2025/26:2175 av Johanna Rantsi (M), \n\n2025/26:2185 av Johanna Rantsi (M) yrkandena 2 och 3, \n\n2025/26:2703 av Sofia Skönnbrink m.fl. (S), \n\n2025/26:3581 av Ulrika Liljeberg m.fl. (C) yrkande 16, \n\n2025/26:3702 av Elin Nilsson m.fl. (L) och \n\n2025/26:3865 av Ulrika Liljeberg m.fl. (C) yrkandena 1 och 2.<BR/><BR/>",
+          "beslutstyp": "röstning",
+          "motforslag_nummer": "1",
+          "motforslag_partier": "\"C\",\"MP\"",
+          "votering_id": "00178723-112d-4742-8be9-b606161a44df",
+          "votering_url_xml": "http://data.riksdagen.se/votering/00178723-112D-4742-8BE9-B606161A44DF",
+          "rm": "2025/26",
+          "bet": "JuU22",
+          "vinnare": "utskottet",
+          "voteringskrav": "Enkel majoritet",
+          "beslutsregelkvot": "",
+          "beslutsregelparagraf": "",
+          "punkttyp": ""
+        }
+      ]
+    }
+  }
+}

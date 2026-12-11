@@ -1,0 +1,56 @@
+{
+  "personlista": {
+    "@systemdatum": "2026-12-11 08:54:13",
+    "@hits": "4",
+    "person": [
+      {
+        "intressent_id": "014744660015",
+        "tilltalsnamn": "Mikael",
+        "efternamn": "Damberg",
+        "sorteringsnamn": "Damberg,Mikael",
+        "parti": "S",
+        "valkrets": "Stockholms län",
+        "status": "Tjänstgörande riksdagsledamot",
+        "bild_url_80": "https://data.riksdagen.se/filarkiv/bilder/ledamot/70b5dfce-7871-4e6e-b0bf-a0d482fa4c6b_80.jpg",
+        "bild_url_192": "https://data.riksdagen.se/filarkiv/bilder/ledamot/70b5dfce-7871-4e6e-b0bf-a0d482fa4c6b_192.jpg",
+        "bild_url_max": "https://data.riksdagen.se/filarkiv/bilder/ledamot/70b5dfce-7871-4e6e-b0bf-a0d482fa4c6b_max.jpg"
+      },
+      {
+        "intressent_id": "0410231576416",
+        "tilltalsnamn": "Lars",
+        "efternamn": "Johnsson",
+        "sorteringsnamn": "Johnsson,Lars",
+        "parti": "M",
+        "valkrets": "Skåne läns norra och östra",
+        "status": "Tjänstgörande riksdagsledamot",
+        "bild_url_80": "https://data.riksdagen.se/filarkiv/bilder/ledamot/e4e65a06-a65b-43d5-9ce1-f2d8a8f2cc37_80.jpg",
+        "bild_url_192": "https://data.riksdagen.se/filarkiv/bilder/ledamot/e4e65a06-a65b-43d5-9ce1-f2d8a8f2cc37_192.jpg",
+        "bild_url_max": "https://data.riksdagen.se/filarkiv/bilder/ledamot/e4e65a06-a65b-43d5-9ce1-f2d8a8f2cc37_max.jpg"
+      },
+      {
+        "intressent_id": "0641953830512",
+        "tilltalsnamn": "Magnus",
+        "efternamn": "Persson",
+        "sorteringsnamn": "Persson,Magnus",
+        "parti": "SD",
+        "valkrets": "Skåne läns norra och östra",
+        "status": "Tjänstgörande riksdagsledamot",
+        "bild_url_80": "https://data.riksdagen.se/filarkiv/bilder/ledamot/de52ae16-706b-4138-a194-aec42fd28aab_80.jpg",
+        "bild_url_192": "https://data.riksdagen.se/filarkiv/bilder/ledamot/de52ae16-706b-4138-a194-aec42fd28aab_192.jpg",
+        "bild_url_max": "https://data.riksdagen.se/filarkiv/bilder/ledamot/de52ae16-706b-4138-a194-aec42fd28aab_max.jpg"
+      },
+      {
+        "intressent_id": "0977592683711",
+        "tilltalsnamn": "Magnus",
+        "efternamn": "Jacobsson",
+        "sorteringsnamn": "Jacobsson,Magnus",
+        "parti": "KD",
+        "valkrets": "Västra Götalands läns norra",
+        "status": "Tjänstgörande riksdagsledamot",
+        "bild_url_80": "https://data.riksdagen.se/filarkiv/bilder/ledamot/d7c3282f-83e4-11d4-ae60-0050040c9b55_80.jpg",
+        "bild_url_192": "https://data.riksdagen.se/filarkiv/bilder/ledamot/d7c3282f-83e4-11d4-ae60-0050040c9b55_192.jpg",
+        "bild_url_max": "https://data.riksdagen.se/filarkiv/bilder/ledamot/d7c3282f-83e4-11d4-ae60-0050040c9b55_max.jpg"
+      }
+    ]
+  }
+}

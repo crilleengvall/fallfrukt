@@ -1,0 +1,18 @@
+{
+  "personlista": {
+    "@systemdatum": "2026-12-11 08:56:14",
+    "@hits": "1",
+    "person": {
+      "intressent_id": "0229760896014",
+      "tilltalsnamn": "Anders",
+      "efternamn": "W Jonsson",
+      "sorteringsnamn": "Jonsson",
+      "parti": "C",
+      "valkrets": "Gävleborgs län",
+      "status": "Tidigare riksdagsledamot",
+      "bild_url_80": "https://data.riksdagen.se/filarkiv/bilder/ledamot/6ad91da1-1287-4e8f-9778-3315390fdfca_80.jpg",
+      "bild_url_192": "https://data.riksdagen.se/filarkiv/bilder/ledamot/6ad91da1-1287-4e8f-9778-3315390fdfca_192.jpg",
+      "bild_url_max": "https://data.riksdagen.se/filarkiv/bilder/ledamot/6ad91da1-1287-4e8f-9778-3315390fdfca_max.jpg"
+    }
+  }
+}

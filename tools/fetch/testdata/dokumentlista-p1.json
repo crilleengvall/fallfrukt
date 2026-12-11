@@ -1,0 +1,25 @@
+{
+  "dokumentlista": {
+    "@sidor": "2",
+    "@sida": "1",
+    "@nasta_sida": "http://evil.invalid/dokumentlista/?p=2",
+    "dokument": [
+      {
+        "dok_id": "HD01JuU22",
+        "rm": "2025/26",
+        "beteckning": "JuU22",
+        "titel": "Utökade registerkontroller vid anställning i kommun",
+        "doktyp": "bet",
+        "datum": "2026-01-23"
+      },
+      {
+        "dok_id": "HD01KU20",
+        "rm": "2025/26",
+        "beteckning": "KU20",
+        "titel": "Granskningsbetänkande",
+        "doktyp": "bet",
+        "datum": "2026-06-10"
+      }
+    ]
+  }
+}
