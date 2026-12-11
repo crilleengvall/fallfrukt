@@ -1,0 +1,77 @@
+---
+layout: default
+---
+{%- assign p = site.data.partier | where: "kod", page.parti_kod | first -%}
+{%- assign medlemmar = site.data.ledamoter | where: "parti", p.kod -%}
+{%- assign nuvarande = medlemmar | where: "tjanstgor", true -%}
+{%- assign tidigare = medlemmar | where: "tjanstgor", false -%}
+<article class="profil">
+  <header class="sidrubrik">
+    <p class="overrubrik">Parti</p>
+    <h1>{{ p.namn | escape }}{% if p.kod != "-" %} ({{ p.kod | escape }}){% endif %}</h1>
+    <dl class="fakta">
+      <div><dt>Tjänstgörande ledamöter</dt><dd>{{ nuvarande.size }}</dd></div>
+    </dl>
+  </header>
+
+  <section aria-labelledby="roster">
+    <h2 id="roster">Röster i riksdagen</h2>
+    {%- assign visade = 0 -%}
+    {%- for rm in site.data.riksmoten -%}
+    {%- assign s = site.data.statistik[rm.kod].partier[p.kod] -%}
+    {%- if s %}
+    {%- assign visade = visade | plus: 1 %}
+    <section class="riksmote" aria-labelledby="rm-{{ rm.kod }}">
+      <h3 id="rm-{{ rm.kod }}">Riksmötet {{ rm.namn }}</h3>
+      <ul class="nyckeltal-lista">
+        <li><strong>{{ s.andel_enig }}&nbsp;%</strong> av voteringarna röstade alla närvarande ledamöter lika <span class="forklaring">({{ s.enig }} av {{ s.voteringar }})</span></li>
+        <li><strong>{{ s.andel_i_linje }}&nbsp;%</strong> av ledamöternas röster var i linje med partiet <span class="forklaring">({{ s.i_linje }} av {{ s.jamforbara }})</span></li>
+        <li><strong>{{ s.ledamoter }}</strong> ledamöter röstade under riksmötet</li>
+      </ul>
+      {%- assign rubrik = "Ledamöternas samlade röster, riksmötet " | append: rm.namn %}
+      {% include rostfordelning.html r=s.roster p=s.procent rubrik=rubrik %}
+
+      {%- if visade == 1 %}
+      {%- assign vots = site.data.voteringar[rm.kod].voteringar -%}
+      <div class="tabellram" role="region" aria-labelledby="senaste-{{ rm.kod }}" tabindex="0">
+      <table class="voteringar">
+        <caption id="senaste-{{ rm.kod }}">Senaste voteringarna</caption>
+        <thead><tr><th scope="col">Datum</th><th scope="col">Ärende</th><th scope="col">{{ p.kod | escape }}</th><th scope="col">Hela kammaren</th></tr></thead>
+        <tbody>
+        {%- assign n = 0 -%}
+        {%- for v in vots reversed -%}
+        {%- if v.utfall[p.kod] %}
+        <tr>
+          <td class="datum">{{ v.datum }}</td>
+          <td>{% include arende.html v=v %}</td>
+          <td>{% assign u = v.utfall[p.kod] %}{% include utfall.html u=u %}</td>
+          <td>{% include utfall.html u=v.totalt %}</td>
+        </tr>
+        {%- assign n = n | plus: 1 -%}
+        {%- if n >= 10 %}{% break %}{% endif -%}
+        {%- endif -%}
+        {%- endfor %}
+        </tbody>
+      </table>
+      </div>
+      {%- endif %}
+    </section>
+    {%- endif -%}
+    {%- endfor %}
+    {%- if visade == 0 %}
+    <p>Partilösa ledamöter har ingen gemensam partilinje, så ingen partistatistik räknas.</p>
+    {%- endif %}
+  </section>
+
+  {%- assign senaste_rm = site.data.riksmoten | first %}
+  <section aria-labelledby="ledamoter">
+    <h2 id="ledamoter">Ledamöter</h2>
+    {% include ledamotstabell.html lista=nuvarande rm=senaste_rm rubrik="Tjänstgörande ledamöter" %}
+    {%- if tidigare.size > 0 %}
+    <details class="tidigare">
+      <summary>Tidigare ledamöter ({{ tidigare.size }})</summary>
+      {% include ledamotstabell.html lista=tidigare rubrik="Tidigare ledamöter" %}
+    </details>
+    {%- endif %}
+  </section>
+</article>

@@ -1,0 +1,74 @@
+---
+layout: default
+---
+{%- comment -%} where: "id" matchar inte i Jekyll 4.4, därför where_exp. {%- endcomment -%}
+{%- assign l = site.data.ledamoter | where_exp: "x", "x.id == page.ledamot_id" | first -%}
+{%- assign p = site.data.partier | where: "kod", l.parti | first -%}
+<article class="profil">
+  <header class="sidrubrik">
+    <p class="overrubrik">Riksdagsledamot</p>
+    <h1>{{ l.namn | escape }}</h1>
+    <dl class="fakta">
+      <div><dt>Parti</dt><dd><a href="{{ '/parti/' | append: p.slug | append: '/' | relative_url | escape }}">{{ p.namn | escape }}</a></dd></div>
+      <div><dt>Valkrets</dt><dd>{{ l.valkrets | default: "–" | escape }}</dd></div>
+      <div><dt>Status</dt><dd>{{ l.status | escape }}</dd></div>
+    </dl>
+  </header>
+
+  <section aria-labelledby="roster">
+    <h2 id="roster">Röster i riksdagen</h2>
+    <p class="ingress">Siffrorna räknas direkt ur riksdagens voteringsdata. De säger hur ledamoten röstade, inte varför.</p>
+    {%- assign visade = 0 -%}
+    {%- for rm in site.data.riksmoten -%}
+    {%- assign s = site.data.statistik[rm.kod].ledamoter[l.id] -%}
+    {%- if s %}
+    {%- assign visade = visade | plus: 1 %}
+    <section class="riksmote" aria-labelledby="rm-{{ rm.kod }}">
+      <h3 id="rm-{{ rm.kod }}">Riksmötet {{ rm.namn }}</h3>
+      {%- assign rubrik = "Röstfördelning, riksmötet " | append: rm.namn %}
+      {% include rostfordelning.html r=s.roster p=s.procent rubrik=rubrik %}
+      {%- if s.jamforbara > 0 %}
+      <p class="nyckeltal"><strong>{{ s.andel_i_linje }}&nbsp;%</strong> i linje med partiet <span class="forklaring">({{ s.i_linje }} av {{ s.jamforbara }} voteringar där ledamoten röstade och partiet hade en tydlig linje)</span></p>
+      {%- else %}
+      <p class="nyckeltal">Partilinje räknas inte för partilösa ledamöter.</p>
+      {%- endif %}
+
+      {%- if visade == 1 %}
+      {%- assign vots = site.data.voteringar[rm.kod].voteringar -%}
+      {%- assign roster = site.data.roster[rm.kod][l.id] -%}
+      <div class="tabellram" role="region" aria-labelledby="senaste-{{ rm.kod }}" tabindex="0">
+      <table class="voteringar">
+        <caption id="senaste-{{ rm.kod }}">Senaste voteringarna där {{ l.namn | escape }} deltog eller var frånvarande</caption>
+        <thead><tr><th scope="col">Datum</th><th scope="col">Ärende</th><th scope="col">Röst</th><th scope="col">{{ s.parti | escape }} totalt</th></tr></thead>
+        <tbody>
+        {%- assign n = 0 -%}
+        {%- for v in vots reversed -%}
+        {%- assign rost = roster[v.id] -%}
+        {%- if rost %}
+        <tr>
+          <td class="datum">{{ v.datum }}</td>
+          <td>{% include arende.html v=v %}</td>
+          <td>{% include rost.html rost=rost %}</td>
+          <td>{% assign u = v.utfall[s.parti] %}{% include utfall.html u=u %}</td>
+        </tr>
+        {%- assign n = n | plus: 1 -%}
+        {%- if n >= 10 %}{% break %}{% endif -%}
+        {%- endif -%}
+        {%- endfor %}
+        </tbody>
+      </table>
+      </div>
+      {%- endif %}
+    </section>
+    {%- endif -%}
+    {%- endfor %}
+    {%- if visade == 0 %}
+    <p>Det finns inga voteringar för {{ l.namn | escape }} i de riksmöten som Fallfrukt har hämtat.</p>
+    {%- endif %}
+
+    <aside class="notis" aria-label="Om frånvaro">
+      <h3>Om frånvaro</h3>
+      <p>Frånvaro beror ofta på kvittning: ledamöter från olika block avstår i par från att rösta så att styrkeförhållandet blir detsamma. Det kan också bero på uppdrag, sjukdom eller föräldraledighet. Frånvaro räknas därför aldrig som avvikelse från partiet.</p>
+    </aside>
+  </section>
+</article>

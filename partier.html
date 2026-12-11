@@ -1,0 +1,29 @@
+---
+layout: default
+title: Partierna i riksdagen – röster och sammanhållning
+description: Partierna i riksdagen med antal ledamöter, sammanhållning och frånvaro per riksmöte. Källa Sveriges riksdag.
+permalink: /partier/
+---
+{%- assign senaste_rm = site.data.riksmoten | first -%}
+{%- assign partier = site.data.partier | sort: "namn" -%}
+<article class="sida">
+  <h1>Partier</h1>
+  <div class="tabellram" role="region" aria-label="Partier" tabindex="0">
+  <table>
+    <caption>Partier, riksmötet {{ senaste_rm.namn }}</caption>
+    <thead><tr><th scope="col">Parti</th><th scope="col" class="tal">Tjänstgörande ledamöter</th><th scope="col" class="tal">Röstade enigt</th><th scope="col" class="tal">Frånvaro</th></tr></thead>
+    <tbody>
+    {%- for p in partier %}
+    {%- assign antal = site.data.ledamoter | where: "parti", p.kod | where: "tjanstgor", true | size -%}
+    {%- assign s = site.data.statistik[senaste_rm.kod].partier[p.kod] %}
+    <tr>
+      <th scope="row"><a href="{{ '/parti/' | append: p.slug | append: '/' | relative_url | escape }}">{{ p.namn | escape }}</a>{% if p.kod != "-" %} ({{ p.kod | escape }}){% endif %}</th>
+      <td class="tal">{{ antal }}</td>
+      <td class="tal">{% if s %}{{ s.andel_enig }}&nbsp;%{% else %}–{% endif %}</td>
+      <td class="tal">{% if s %}{{ s.procent.franvarande }}&nbsp;%{% else %}–{% endif %}</td>
+    </tr>
+    {%- endfor %}
+    </tbody>
+  </table>
+  </div>
+</article>

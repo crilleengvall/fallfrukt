@@ -1,0 +1,18 @@
+---
+layout: default
+title: Alla riksdagsledamöter – röster per ledamot
+description: Alla riksdagsledamöter i Fallfrukt med parti, valkrets och hur ofta de röstat i linje med sitt parti. Källa Sveriges riksdag.
+permalink: /ledamoter/
+---
+{%- assign nuvarande = site.data.ledamoter | where: "tjanstgor", true | sort: "efternamn" -%}
+{%- assign tidigare = site.data.ledamoter | where: "tjanstgor", false | sort: "efternamn" -%}
+{%- assign senaste_rm = site.data.riksmoten | first -%}
+<article class="sida">
+  <h1>Ledamöter</h1>
+  <p class="ingress">{{ nuvarande.size }} tjänstgörande ledamöter och {{ tidigare.size }} tidigare ledamöter som röstat under de riksmöten Fallfrukt har hämtat.</p>
+  {% include ledamotstabell.html lista=nuvarande rm=senaste_rm visa_parti=true rubrik="Tjänstgörande ledamöter" %}
+  <details class="tidigare">
+    <summary>Tidigare ledamöter ({{ tidigare.size }})</summary>
+    {% include ledamotstabell.html lista=tidigare visa_parti=true rubrik="Tidigare ledamöter" %}
+  </details>
+</article>

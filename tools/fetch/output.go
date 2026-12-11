@@ -84,12 +84,39 @@ func removeStale(dir string, keep map[string]bool) (int, error) {
 	return n, nil
 }
 
-// Stubbar: bara front matter. Värdena är redan validerade (siffror,
-// partikoder ur tabellen, slugs av a–z0–9-), så ingen YAML-escaping behövs.
+// yamlStr ger en dubbelciterad YAML-sträng. JSON-strängar är giltig YAML,
+// och encoding/json escapar dessutom < > & som \u-sekvenser.
+func yamlStr(s string) string {
+	b, _ := json.Marshal(s)
+	return string(b)
+}
+
+func partiKort(kod string) string {
+	if kod == "-" {
+		return "partilös"
+	}
+	return kod
+}
+
+// Stubbar: bara front matter. title och description genereras ur datan så
+// att varje sida får unik titel och beskrivning (jekyll-seo-tag läser dem).
 func ledamotStub(l Ledamot) []byte {
-	return []byte(fmt.Sprintf("---\nledamot_id: \"%s\"\npermalink: /ledamot/%s/\n---\n", l.ID, l.Slug))
+	title := fmt.Sprintf("%s (%s) – röster och granskningar", l.Namn, partiKort(l.Parti))
+	desc := fmt.Sprintf("Hur %s (%s) har röstat i riksdagen: ja, nej, avstår och frånvaro per riksmöte, och hur ofta i linje med partiet.", l.Namn, partiKort(l.Parti))
+	if l.Valkrets != "" {
+		desc = fmt.Sprintf("Hur %s (%s, %s) har röstat i riksdagen: ja, nej, avstår och frånvaro per riksmöte, och hur ofta i linje med partiet.", l.Namn, partiKort(l.Parti), l.Valkrets)
+	}
+	return []byte(fmt.Sprintf("---\nledamot_id: \"%s\"\ntitle: %s\ndescription: %s\nseo:\n  name: %s\npermalink: /ledamot/%s/\n---\n",
+		l.ID, yamlStr(title), yamlStr(desc), yamlStr(l.Namn), l.Slug))
 }
 
 func partiStub(p Parti) []byte {
-	return []byte(fmt.Sprintf("---\nparti_kod: \"%s\"\npermalink: /parti/%s/\n---\n", p.Kod, p.Slug))
+	title := fmt.Sprintf("%s – röster och ledamöter", p.Namn)
+	desc := fmt.Sprintf("Hur %s röstar i riksdagen: ledamöter, röstfördelning, sammanhållning och frånvaro per riksmöte.", p.Namn)
+	if p.Kod != "-" {
+		title = fmt.Sprintf("%s (%s) – röster och ledamöter", p.Namn, p.Kod)
+		desc = fmt.Sprintf("Hur %s (%s) röstar i riksdagen: ledamöter, röstfördelning, sammanhållning och frånvaro per riksmöte.", p.Namn, p.Kod)
+	}
+	return []byte(fmt.Sprintf("---\nparti_kod: \"%s\"\ntitle: %s\ndescription: %s\nseo:\n  name: %s\npermalink: /parti/%s/\n---\n",
+		p.Kod, yamlStr(title), yamlStr(desc), yamlStr(p.Namn), p.Slug))
 }

@@ -4,8 +4,10 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"io/fs"
 	"log"
 	"net/url"
+	"os"
 	"path/filepath"
 	"sort"
 	"strconv"
@@ -116,7 +118,43 @@ func (f *Fetcher) Run(ctx context.Context, rms []Riksmote) error {
 	if err := f.planLedamoterOchPartier(ledamoter, partierSedda); err != nil {
 		return err
 	}
+	if err := f.planRiksmoten(rms); err != nil {
+		return err
+	}
 	return f.commit()
+}
+
+type RiksmoteRef struct {
+	Kod  string `json:"kod"`  // nyckel i _data/voteringar, statistik, roster
+	Namn string `json:"namn"` // t.ex. 2025/26
+}
+
+// planRiksmoten listar alla riksmöten som har data, nyast först, så att
+// mallarna kan visa dem utan att känna till dem i förväg.
+func (f *Fetcher) planRiksmoten(rms []Riksmote) error {
+	set := map[Riksmote]bool{}
+	for _, rm := range rms {
+		set[rm] = true
+	}
+	entries, err := os.ReadDir(f.data("voteringar"))
+	if err != nil && !errors.Is(err, fs.ErrNotExist) {
+		return err
+	}
+	for _, e := range entries {
+		if rm, err := ParseRiksmote(strings.TrimSuffix(e.Name(), ".json")); err == nil && strings.HasSuffix(e.Name(), ".json") {
+			set[rm] = true
+		}
+	}
+	list := make([]Riksmote, 0, len(set))
+	for rm := range set {
+		list = append(list, rm)
+	}
+	sort.Slice(list, func(i, j int) bool { return list[i] > list[j] })
+	refs := make([]RiksmoteRef, len(list))
+	for i, rm := range list {
+		refs[i] = RiksmoteRef{Kod: rm.Compact(), Namn: rm.String()}
+	}
+	return f.put(f.data("riksmoten.json"), refs)
 }
 
 // ---- voteringar ----
@@ -177,6 +215,9 @@ func (f *Fetcher) runRiksmote(ctx context.Context, rm Riksmote) (iids, partier m
 		return a.ID < b.ID
 	})
 	if err := f.put(f.data("voteringar", rm.Compact()+".json"), VoteringFil{RM: rm.String(), Voteringar: list}); err != nil {
+		return nil, nil, err
+	}
+	if err := f.put(f.data("statistik", rm.Compact()+".json"), computeStatistik(rm, rader, vots)); err != nil {
 		return nil, nil, err
 	}
 
@@ -409,6 +450,7 @@ func validPerson(p plPerson) (Ledamot, error) {
 	if l.Status, err = checkText("status", p.Status, maxNamn, true); err != nil {
 		return l, err
 	}
+	l.Tjanstgor = tjanstgorande(l.Status)
 	return l, nil
 }
 

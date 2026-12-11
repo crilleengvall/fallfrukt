@@ -1,0 +1,8 @@
+{%- comment -%} Ärendecell för en votering: rubrik, beteckning och vad ett ja betydde. {%- endcomment -%}
+{%- assign v = include.v -%}
+{%- if v.dok_id != "" -%}<a href="https://data.riksdagen.se/dokument/{{ v.dok_id | uri_escape | escape }}">{{ v.rubrik | default: v.titel | escape }}</a>
+{%- else -%}{{ v.rubrik | default: v.titel | escape }}{%- endif %}
+<span class="beteckning">{{ v.beteckning | escape }}{% if v.punkt > 0 %}, punkt {{ v.punkt }}{% endif %}{% if v.avser == "motivfrågan" %}, gäller motiveringen{% endif %}{% if v.rubrik != "" and v.titel != "" %} · {{ v.titel | escape }}{% endif %}</span>
+{%- if v.forslag != "" %}
+<details class="forslag"><summary>Vad ett ja betydde</summary><p>Ja = bifall till utskottets förslag:</p><p>{{ v.forslag | escape | newline_to_br }}</p></details>
+{%- endif -%}

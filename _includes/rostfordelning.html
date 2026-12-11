@@ -1,0 +1,14 @@
+{%- comment -%} Röstfördelning som tabell. include.r = roster, include.p = procent, include.rubrik = caption {%- endcomment -%}
+<div class="tabellram" role="region" aria-label="{{ include.rubrik | escape }}" tabindex="0">
+<table class="fordelning">
+  <caption>{{ include.rubrik | escape }}</caption>
+  <thead><tr><th scope="col">Röst</th><th scope="col" class="tal">Antal</th><th scope="col" class="tal">Andel</th></tr></thead>
+  <tbody>
+    <tr><th scope="row"><span class="rost rost--ja">Ja</span></th><td class="tal">{{ include.r.ja }}</td><td class="tal">{{ include.p.ja | default: "–" }}&nbsp;%</td></tr>
+    <tr><th scope="row"><span class="rost rost--nej">Nej</span></th><td class="tal">{{ include.r.nej }}</td><td class="tal">{{ include.p.nej | default: "–" }}&nbsp;%</td></tr>
+    <tr><th scope="row"><span class="rost rost--avstar">Avstår</span></th><td class="tal">{{ include.r.avstar }}</td><td class="tal">{{ include.p.avstar | default: "–" }}&nbsp;%</td></tr>
+    <tr><th scope="row"><span class="rost rost--franvarande">Frånvarande</span></th><td class="tal">{{ include.r.franvarande }}</td><td class="tal">{{ include.p.franvarande | default: "–" }}&nbsp;%</td></tr>
+  </tbody>
+  <tfoot><tr><th scope="row">Totalt</th><td class="tal">{{ include.r.totalt }}</td><td></td></tr></tfoot>
+</table>
+</div>

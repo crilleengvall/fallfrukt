@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+{% seo %}
+</head>
+<body>
+<a class="hoppa" href="#innehall">Hoppa till innehållet</a>
+<header class="sidhuvud">
+  <div class="ram sidhuvud__inre">
+    <a class="logga" href="{{ '/' | relative_url }}"><span class="logga__frukt" aria-hidden="true"></span>Fallfrukt</a>
+    <nav aria-label="Huvudmeny">
+      <ul class="meny">
+        <li><a href="{{ '/ledamoter/' | relative_url }}"{% if page.url contains '/ledamot' %} aria-current="page"{% endif %}>Ledamöter</a></li>
+        <li><a href="{{ '/partier/' | relative_url }}"{% if page.url contains '/parti' %} aria-current="page"{% endif %}>Partier</a></li>
+        <li><a href="{{ '/om/' | relative_url }}"{% if page.url == '/om/' %} aria-current="page"{% endif %}>Om sajten</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="innehall" class="ram" tabindex="-1">
+{{ content }}
+</main>
+<footer class="sidfot">
+  <div class="ram">
+    <p><strong>Källa: Sveriges riksdag.</strong> Röstdata och ledamotsuppgifter kommer från <a href="https://data.riksdagen.se/">riksdagens öppna data</a>. Fallfrukt är fristående och inte knuten till riksdagen.</p>
+    <p><a href="{{ '/om/' | relative_url }}">Metod, källor och rättelser</a></p>
+  </div>
+</footer>
+</body>
+</html>

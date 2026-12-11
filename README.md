@@ -47,7 +47,24 @@ den under en minut.
 | `_data/partier.json` | kod, namn, slug |
 | `_data/voteringar/<rm>.json` | per votering: id, datum, beteckning, punkt, avser, rubrik, titel, förslag, dok_id, utfall per parti, totalt |
 | `_data/roster/<rm>/<ledamot-id>.json` | votering_id → Ja / Nej / Avstår / Frånvarande |
+| `_data/statistik/<rm>.json` | färdigräknad röstfördelning och partilinje per ledamot och parti |
+| `_data/riksmoten.json` | riksmöten med data, nyast först |
 
 `<rm>` skrivs i kompakt form, till exempel `202526`. `_data/` publiceras inte.
+
+Statistiken räknas i Go i stället för i Liquid, så att byggtiden inte växer
+med antal ledamöter gånger antal voteringar. Partilinjen definieras på
+sidan `/om/`.
+
+## Bygga och se sajten lokalt
+
+Kräver Ruby 3.2 eller senare och Bundler.
+
+```sh
+bundle config set --local path vendor/bundle
+bundle install
+bundle exec jekyll serve --port 4010   # http://127.0.0.1:4010/
+bundle exec jekyll build               # till _site/, ska gå utan varningar
+```
 
 Källa: Sveriges riksdag.

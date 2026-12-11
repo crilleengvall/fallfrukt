@@ -1,0 +1,44 @@
+title: Fallfrukt
+tagline: Ord mot handling i svensk politik
+description: Fallfrukt ställer vad politiker sagt mot hur de röstat i riksdagen. Samma metod för alla partier, med källa till varje uppgift.
+url: https://fallfrukt.com
+lang: sv
+locale: sv_SE
+
+permalink: pretty
+markdown: kramdown
+kramdown:
+  syntax_highlighter_opts:
+    disable: true
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+collections:
+  ledamoter:
+    output: true
+  partier:
+    output: true
+
+defaults:
+  - scope: { type: ledamoter }
+    values: { layout: ledamot, seo: { type: Person } }
+  - scope: { type: partier }
+    values: { layout: parti, seo: { type: Organization } }
+  - scope: { path: "" }
+    values: { layout: sida }
+
+include:
+  - _headers
+  - _redirects
+
+exclude:
+  - BRIEF.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - tools/
+  - vendor/
+  - .github/
+  - lighthouserc.json

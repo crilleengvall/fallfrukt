@@ -1,0 +1,116 @@
+/* Fallfrukt – inga webbfonter, inga ramverk. */
+:root {
+  --papper: #fbfaf5;
+  --yta: #ffffff;
+  --text: #1d221e;
+  --dampad: #4a524c;
+  --linje: #d9dccf;
+  --blad: #2f5a34;
+  --blad-mork: #1f3f24;
+  --frukt: #a3362b;
+  --mitt: 72rem;
+  --rad: 1.55;
+  font-size: 100%;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--papper);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: var(--rad);
+}
+
+h1, h2, h3 { line-height: 1.2; font-family: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif; }
+h1 { font-size: clamp(1.9rem, 1.4rem + 2.2vw, 2.8rem); margin: 0 0 .5rem; }
+h2 { font-size: 1.55rem; margin: 2.5rem 0 .75rem; }
+h3 { font-size: 1.2rem; margin: 1.75rem 0 .5rem; }
+
+a { color: var(--blad); text-decoration-thickness: .08em; text-underline-offset: .15em; }
+a:hover { color: var(--blad-mork); text-decoration-thickness: .15em; }
+:focus-visible { outline: 3px solid var(--frukt); outline-offset: 2px; }
+
+.ram { max-width: var(--mitt); margin: 0 auto; padding: 0 1rem; }
+
+.hoppa {
+  position: absolute; left: 1rem; top: -4rem;
+  background: var(--text); color: #fff; padding: .5rem 1rem; z-index: 10;
+}
+.hoppa:focus { top: 1rem; color: #fff; }
+
+/* Sidhuvud */
+.sidhuvud { background: var(--yta); border-bottom: 1px solid var(--linje); }
+.sidhuvud__inre { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-top: .75rem; padding-bottom: .75rem; }
+.logga { display: inline-flex; align-items: center; gap: .5rem; font-family: Charter, Georgia, serif; font-weight: 700; font-size: 1.35rem; color: var(--text); text-decoration: none; }
+.logga__frukt { width: .9rem; height: .9rem; border-radius: 50%; background: var(--frukt); box-shadow: .25rem -.3rem 0 -.18rem var(--blad); }
+.meny { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; list-style: none; margin: 0; padding: 0; }
+.meny a { display: inline-block; padding: .5rem 0; color: var(--text); text-decoration: none; border-bottom: 3px solid transparent; }
+.meny a:hover { border-bottom-color: var(--linje); }
+.meny a[aria-current="page"] { border-bottom-color: var(--frukt); font-weight: 600; }
+
+main { padding-top: 2rem; padding-bottom: 3rem; }
+main:focus { outline: none; }
+
+.ingress { font-size: 1.15rem; color: var(--dampad); max-width: 44rem; }
+.sida > p, .sida > ul { max-width: 44rem; }
+
+/* Profilsidor */
+.overrubrik { margin: 0; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; font-weight: 600; color: var(--dampad); }
+.fakta { display: flex; flex-wrap: wrap; gap: .75rem 2.5rem; margin: 1rem 0 0; }
+.fakta dt { font-size: .85rem; color: var(--dampad); }
+.fakta dd { margin: 0; font-weight: 600; }
+
+.riksmote { border-top: 1px solid var(--linje); margin-top: 1.5rem; }
+.nyckeltal { font-size: 1.1rem; }
+.nyckeltal strong, .nyckeltal-lista strong { font-size: 1.35rem; }
+.nyckeltal-lista { list-style: none; padding: 0; display: grid; gap: .5rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.nyckeltal-lista li { background: var(--yta); border: 1px solid var(--linje); border-radius: .4rem; padding: .75rem 1rem; }
+.forklaring { display: block; font-size: .9rem; color: var(--dampad); }
+
+.notis { background: var(--yta); border-left: 4px solid var(--blad); padding: .25rem 1.25rem; margin: 2rem 0; max-width: 48rem; }
+.notis h3 { margin-top: 1rem; }
+
+/* Tabeller */
+.tabellram { overflow-x: auto; margin: 1rem 0 1.5rem; }
+.tabellram:focus-visible { outline: 3px solid var(--frukt); }
+table { border-collapse: collapse; width: 100%; background: var(--yta); font-size: .95rem; }
+caption { text-align: left; font-weight: 600; padding: .5rem 0; }
+th, td { text-align: left; vertical-align: top; padding: .55rem .75rem; border-bottom: 1px solid var(--linje); }
+thead th { font-size: .85rem; color: var(--dampad); border-bottom: 2px solid var(--linje); }
+tbody th { font-weight: 500; }
+.tal { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.datum { white-space: nowrap; font-variant-numeric: tabular-nums; }
+table.fordelning { width: auto; min-width: 18rem; }
+.voteringar td:first-child { width: 7rem; }
+.beteckning { display: block; font-size: .85rem; color: var(--dampad); }
+.utfall { font-size: .9rem; white-space: nowrap; }
+
+/* Röster: alltid text, färgen är bara ett tillägg. */
+.rost { display: inline-block; padding: .1rem .5rem; border-radius: .25rem; font-weight: 600; font-size: .9rem; border: 1px solid transparent; white-space: nowrap; }
+.rost--ja { background: #e3efe3; color: #1f4a25; border-color: #b9d3ba; }
+.rost--nej { background: #f6e1dd; color: #7c2219; border-color: #e3bcb4; }
+.rost--avstar { background: #f1ecdc; color: #5a4a14; border-color: #ddd2ae; }
+.rost--franvarande { background: #eef0ef; color: #3f4544; border-color: #d3d7d5; font-weight: 500; }
+
+details { margin: .5rem 0; }
+summary { cursor: pointer; color: var(--blad); }
+.forslag { font-size: .9rem; max-width: 40rem; }
+.forslag p { margin: .4rem 0; }
+.tidigare > summary { font-weight: 600; padding: .5rem 0; }
+
+/* Sidfot */
+.sidfot { border-top: 1px solid var(--linje); background: var(--yta); font-size: .9rem; color: var(--dampad); padding: 1rem 0 2rem; }
+
+@media (max-width: 40rem) {
+  th, td { padding: .45rem .5rem; }
+  .voteringar td:first-child { width: auto; }
+}
+
+@media print {
+  .sidhuvud nav, .hoppa { display: none; }
+  body { background: #fff; }
+}

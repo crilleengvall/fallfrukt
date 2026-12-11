@@ -167,7 +167,11 @@ func TestRunMotSparadeSvar(t *testing.T) {
 		t.Errorf("Anders W Jonsson fel: %+v", awj)
 	}
 	stub, _ := os.ReadFile(filepath.Join(root, "_ledamoter/anders-w-jonsson.md"))
-	if string(stub) != "---\nledamot_id: \"0229760896014\"\npermalink: /ledamot/anders-w-jonsson/\n---\n" {
+	if string(stub) != "---\nledamot_id: \"0229760896014\"\n"+
+		"title: \"Anders W Jonsson (C) – röster och granskningar\"\n"+
+		"description: \"Hur Anders W Jonsson (C, Gävleborgs län) har röstat i riksdagen: ja, nej, avstår och frånvaro per riksmöte, och hur ofta i linje med partiet.\"\n"+
+		"seo:\n  name: \"Anders W Jonsson\"\n"+
+		"permalink: /ledamot/anders-w-jonsson/\n---\n" {
 		t.Errorf("stubbe fel: %q", stub)
 	}
 	if _, err := os.Stat(filepath.Join(root, "_partier/centerpartiet.md")); err != nil {
@@ -453,4 +457,50 @@ func zipCSV(t *testing.T, csv string) []byte {
 		t.Fatal(err)
 	}
 	return buf.Bytes()
+}
+
+func TestStatistik(t *testing.T) {
+	r := func(vot, iid, parti, rost string) rostRad {
+		return rostRad{VotID: vot, IID: iid, Parti: parti, Rost: rost}
+	}
+	rader := []rostRad{
+		// V1: S linje Ja (2 mot 1), M enigt Nej
+		r("V1", "1", "S", "Ja"), r("V1", "2", "S", "Ja"), r("V1", "3", "S", "Nej"), r("V1", "4", "M", "Nej"), r("V1", "5", "-", "Ja"),
+		// V2: S oavgjort (1 Ja, 1 Nej) => ingen linje; 3 frånvarande; M Avstår
+		r("V2", "1", "S", "Ja"), r("V2", "2", "S", "Nej"), r("V2", "3", "S", "Frånvarande"), r("V2", "4", "M", "Avstår"), r("V2", "5", "-", "Nej"),
+	}
+	vots := map[string]*Votering{"V1": {Datum: "2026-01-01"}, "V2": {Datum: "2026-02-01"}}
+	s := computeStatistik(rm2526, rader, vots)
+
+	l3 := s.Ledamoter["3"]
+	if l3.ILinje != 0 || l3.Jamforbara != 1 || l3.AndelLinje != "0,0" || l3.Roster.Franvarande != 1 || l3.Roster.Totalt != 2 {
+		t.Errorf("ledamot 3: %+v (frånvaro får inte räknas som avvikelse)", l3)
+	}
+	if l1 := s.Ledamoter["1"]; l1.ILinje != 1 || l1.Jamforbara != 1 || l1.AndelLinje != "100,0" || l1.Procent.Ja != "100,0" {
+		t.Errorf("ledamot 1: %+v", l1)
+	}
+	if l5 := s.Ledamoter["5"]; l5.Jamforbara != 0 || l5.AndelLinje != "" || l5.Parti != "-" {
+		t.Errorf("partilös ska sakna partilinje: %+v", l5)
+	}
+	sp := s.Partier["S"]
+	if sp.Ledamoter != 3 || sp.Voteringar != 2 || sp.Enig != 0 || sp.Jamforbara != 3 || sp.ILinje != 2 || sp.AndelLinje != "66,7" {
+		t.Errorf("parti S: %+v", sp)
+	}
+	if mp := s.Partier["M"]; mp.Enig != 2 || mp.AndelEnig != "100,0" {
+		t.Errorf("parti M: %+v", mp)
+	}
+	if _, ok := s.Partier["-"]; ok {
+		t.Error("partilösa ska inte ha partistatistik")
+	}
+}
+
+func TestPct(t *testing.T) {
+	for _, c := range []struct {
+		n, d int
+		want string
+	}{{1, 3, "33,3"}, {2, 3, "66,7"}, {0, 5, "0,0"}, {5, 5, "100,0"}, {1, 0, ""}, {1, 8, "12,5"}} {
+		if got := pct(c.n, c.d); got != c.want {
+			t.Errorf("pct(%d,%d)=%q, väntade %q", c.n, c.d, got, c.want)
+		}
+	}
 }

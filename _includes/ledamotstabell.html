@@ -1,0 +1,28 @@
+{%- comment -%} include.lista = ledamöter, include.rm = riksmöte för nyckeltal (valfritt), include.visa_parti {%- endcomment -%}
+<div class="tabellram" role="region" aria-label="{{ include.rubrik | escape }}" tabindex="0">
+<table class="ledamotslista">
+  <caption>{{ include.rubrik | escape }}</caption>
+  <thead><tr>
+    <th scope="col">Namn</th>
+    {%- if include.visa_parti %}<th scope="col">Parti</th>{% endif %}
+    <th scope="col">Valkrets</th>
+    {%- if include.rm %}<th scope="col" class="tal">I linje med partiet {{ include.rm.namn }}</th><th scope="col" class="tal">Frånvaro {{ include.rm.namn }}</th>{% else %}<th scope="col">Status</th>{% endif %}
+  </tr></thead>
+  <tbody>
+  {%- for l in include.lista %}
+  <tr>
+    <th scope="row"><a href="{{ '/ledamot/' | append: l.slug | append: '/' | relative_url | escape }}">{{ l.namn | escape }}</a></th>
+    {%- if include.visa_parti %}<td>{{ l.parti | escape }}</td>{% endif %}
+    <td>{{ l.valkrets | default: "–" | escape }}</td>
+    {%- if include.rm %}
+    {%- assign s = site.data.statistik[include.rm.kod].ledamoter[l.id] %}
+    <td class="tal">{% if s and s.andel_i_linje != "" %}{{ s.andel_i_linje }}&nbsp;%{% else %}–{% endif %}</td>
+    <td class="tal">{% if s %}{{ s.procent.franvarande }}&nbsp;%{% else %}–{% endif %}</td>
+    {%- else %}
+    <td>{{ l.status | escape }}</td>
+    {%- endif %}
+  </tr>
+  {%- endfor %}
+  </tbody>
+</table>
+</div>

@@ -1,0 +1,8 @@
+---
+ledamot_id: "0779329190517"
+title: "Kjell Jansson (M) – röster och granskningar"
+description: "Hur Kjell Jansson (M, Stockholms län) har röstat i riksdagen: ja, nej, avstår och frånvaro per riksmöte, och hur ofta i linje med partiet."
+seo:
+  name: "Kjell Jansson"
+permalink: /ledamot/kjell-jansson/
+---

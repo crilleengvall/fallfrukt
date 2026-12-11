@@ -12,6 +12,7 @@ type Ledamot struct {
 	Parti     string `json:"parti"`
 	Valkrets  string `json:"valkrets"`
 	Status    string `json:"status"`
+	Tjanstgor bool   `json:"tjanstgor"` // status innehåller "tjänstgörande"
 }
 
 type Parti struct {

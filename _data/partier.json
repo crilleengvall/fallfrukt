@@ -1,0 +1,47 @@
+[
+  {
+    "kod": "-",
+    "namn": "Partilösa",
+    "slug": "partilosa"
+  },
+  {
+    "kod": "C",
+    "namn": "Centerpartiet",
+    "slug": "centerpartiet"
+  },
+  {
+    "kod": "KD",
+    "namn": "Kristdemokraterna",
+    "slug": "kristdemokraterna"
+  },
+  {
+    "kod": "L",
+    "namn": "Liberalerna",
+    "slug": "liberalerna"
+  },
+  {
+    "kod": "M",
+    "namn": "Moderaterna",
+    "slug": "moderaterna"
+  },
+  {
+    "kod": "MP",
+    "namn": "Miljöpartiet de gröna",
+    "slug": "miljopartiet"
+  },
+  {
+    "kod": "S",
+    "namn": "Socialdemokraterna",
+    "slug": "socialdemokraterna"
+  },
+  {
+    "kod": "SD",
+    "namn": "Sverigedemokraterna",
+    "slug": "sverigedemokraterna"
+  },
+  {
+    "kod": "V",
+    "namn": "Vänsterpartiet",
+    "slug": "vansterpartiet"
+  }
+]

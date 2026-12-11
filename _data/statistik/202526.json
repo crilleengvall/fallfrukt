@@ -1,0 +1,7308 @@
+{
+  "rm": "2025/26",
+  "ledamoter": {
+    "0103624617217": {
+      "parti": "S",
+      "roster": {
+        "ja": 264,
+        "nej": 284,
+        "avstar": 97,
+        "franvarande": 153,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "33,1",
+        "nej": "35,6",
+        "avstar": "12,2",
+        "franvarande": "19,2"
+      },
+      "i_linje": 645,
+      "jamforbara": 645,
+      "andel_i_linje": "100,0"
+    },
+    "010392780417": {
+      "parti": "S",
+      "roster": {
+        "ja": 338,
+        "nej": 322,
+        "avstar": 100,
+        "franvarande": 38,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,4",
+        "nej": "40,4",
+        "avstar": "12,5",
+        "franvarande": "4,8"
+      },
+      "i_linje": 760,
+      "jamforbara": 760,
+      "andel_i_linje": "100,0"
+    },
+    "0105632258713": {
+      "parti": "M",
+      "roster": {
+        "ja": 574,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 223,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "71,9",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "27,9"
+      },
+      "i_linje": 575,
+      "jamforbara": 575,
+      "andel_i_linje": "100,0"
+    },
+    "010643534813": {
+      "parti": "SD",
+      "roster": {
+        "ja": 703,
+        "nej": 6,
+        "avstar": 2,
+        "franvarande": 87,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "88,1",
+        "nej": "0,8",
+        "avstar": "0,3",
+        "franvarande": "10,9"
+      },
+      "i_linje": 711,
+      "jamforbara": 711,
+      "andel_i_linje": "100,0"
+    },
+    "0111479807829": {
+      "parti": "S",
+      "roster": {
+        "ja": 332,
+        "nej": 320,
+        "avstar": 104,
+        "franvarande": 42,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,6",
+        "nej": "40,1",
+        "avstar": "13,0",
+        "franvarande": "5,3"
+      },
+      "i_linje": 756,
+      "jamforbara": 756,
+      "andel_i_linje": "100,0"
+    },
+    "0111697351426": {
+      "parti": "L",
+      "roster": {
+        "ja": 724,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 73,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "90,7",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "9,1"
+      },
+      "i_linje": 725,
+      "jamforbara": 725,
+      "andel_i_linje": "100,0"
+    },
+    "0112333043027": {
+      "parti": "SD",
+      "roster": {
+        "ja": 677,
+        "nej": 9,
+        "avstar": 3,
+        "franvarande": 109,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "84,8",
+        "nej": "1,1",
+        "avstar": "0,4",
+        "franvarande": "13,7"
+      },
+      "i_linje": 689,
+      "jamforbara": 689,
+      "andel_i_linje": "100,0"
+    },
+    "0114714260118": {
+      "parti": "S",
+      "roster": {
+        "ja": 45,
+        "nej": 45,
+        "avstar": 3,
+        "franvarande": 0,
+        "totalt": 93
+      },
+      "procent": {
+        "ja": "48,4",
+        "nej": "48,4",
+        "avstar": "3,2",
+        "franvarande": "0,0"
+      },
+      "i_linje": 93,
+      "jamforbara": 93,
+      "andel_i_linje": "100,0"
+    },
+    "011548866929": {
+      "parti": "L",
+      "roster": {
+        "ja": 633,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 164,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "79,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "20,6"
+      },
+      "i_linje": 634,
+      "jamforbara": 634,
+      "andel_i_linje": "100,0"
+    },
+    "0119672047211": {
+      "parti": "C",
+      "roster": {
+        "ja": 330,
+        "nej": 241,
+        "avstar": 144,
+        "franvarande": 27,
+        "totalt": 742
+      },
+      "procent": {
+        "ja": "44,5",
+        "nej": "32,5",
+        "avstar": "19,4",
+        "franvarande": "3,6"
+      },
+      "i_linje": 714,
+      "jamforbara": 715,
+      "andel_i_linje": "99,9"
+    },
+    "0119851690521": {
+      "parti": "SD",
+      "roster": {
+        "ja": 730,
+        "nej": 9,
+        "avstar": 3,
+        "franvarande": 56,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "91,5",
+        "nej": "1,1",
+        "avstar": "0,4",
+        "franvarande": "7,0"
+      },
+      "i_linje": 742,
+      "jamforbara": 742,
+      "andel_i_linje": "100,0"
+    },
+    "0121015874810": {
+      "parti": "KD",
+      "roster": {
+        "ja": 693,
+        "nej": 2,
+        "avstar": 1,
+        "franvarande": 102,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,8",
+        "nej": "0,3",
+        "avstar": "0,1",
+        "franvarande": "12,8"
+      },
+      "i_linje": 695,
+      "jamforbara": 696,
+      "andel_i_linje": "99,9"
+    },
+    "0121939297619": {
+      "parti": "-",
+      "roster": {
+        "ja": 284,
+        "nej": 380,
+        "avstar": 111,
+        "franvarande": 23,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "35,6",
+        "nej": "47,6",
+        "avstar": "13,9",
+        "franvarande": "2,9"
+      },
+      "i_linje": 0,
+      "jamforbara": 0,
+      "andel_i_linje": ""
+    },
+    "0122987223112": {
+      "parti": "V",
+      "roster": {
+        "ja": 203,
+        "nej": 358,
+        "avstar": 146,
+        "franvarande": 91,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "25,4",
+        "nej": "44,9",
+        "avstar": "18,3",
+        "franvarande": "11,4"
+      },
+      "i_linje": 702,
+      "jamforbara": 707,
+      "andel_i_linje": "99,3"
+    },
+    "0127744006318": {
+      "parti": "M",
+      "roster": {
+        "ja": 675,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 123,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "84,6",
+        "nej": "0,0",
+        "avstar": "0,0",
+        "franvarande": "15,4"
+      },
+      "i_linje": 675,
+      "jamforbara": 675,
+      "andel_i_linje": "100,0"
+    },
+    "0130640724922": {
+      "parti": "SD",
+      "roster": {
+        "ja": 710,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 75,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "89,0",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "9,4"
+      },
+      "i_linje": 723,
+      "jamforbara": 723,
+      "andel_i_linje": "100,0"
+    },
+    "0130789484021": {
+      "parti": "SD",
+      "roster": {
+        "ja": 725,
+        "nej": 8,
+        "avstar": 3,
+        "franvarande": 62,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "90,9",
+        "nej": "1,0",
+        "avstar": "0,4",
+        "franvarande": "7,8"
+      },
+      "i_linje": 736,
+      "jamforbara": 736,
+      "andel_i_linje": "100,0"
+    },
+    "0132818093422": {
+      "parti": "C",
+      "roster": {
+        "ja": 337,
+        "nej": 241,
+        "avstar": 138,
+        "franvarande": 82,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,2",
+        "nej": "30,2",
+        "avstar": "17,3",
+        "franvarande": "10,3"
+      },
+      "i_linje": 715,
+      "jamforbara": 716,
+      "andel_i_linje": "99,9"
+    },
+    "0136268785826": {
+      "parti": "SD",
+      "roster": {
+        "ja": 785,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,4",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0138741628520": {
+      "parti": "SD",
+      "roster": {
+        "ja": 555,
+        "nej": 6,
+        "avstar": 2,
+        "franvarande": 183,
+        "totalt": 746
+      },
+      "procent": {
+        "ja": "74,4",
+        "nej": "0,8",
+        "avstar": "0,3",
+        "franvarande": "24,5"
+      },
+      "i_linje": 563,
+      "jamforbara": 563,
+      "andel_i_linje": "100,0"
+    },
+    "0140985614421": {
+      "parti": "S",
+      "roster": {
+        "ja": 336,
+        "nej": 324,
+        "avstar": 109,
+        "franvarande": 29,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,1",
+        "nej": "40,6",
+        "avstar": "13,7",
+        "franvarande": "3,6"
+      },
+      "i_linje": 769,
+      "jamforbara": 769,
+      "andel_i_linje": "100,0"
+    },
+    "0144048894712": {
+      "parti": "M",
+      "roster": {
+        "ja": 775,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 21,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "97,1",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "2,6"
+      },
+      "i_linje": 776,
+      "jamforbara": 777,
+      "andel_i_linje": "99,9"
+    },
+    "0146133946627": {
+      "parti": "V",
+      "roster": {
+        "ja": 221,
+        "nej": 381,
+        "avstar": 152,
+        "franvarande": 44,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "27,7",
+        "nej": "47,7",
+        "avstar": "19,0",
+        "franvarande": "5,5"
+      },
+      "i_linje": 749,
+      "jamforbara": 754,
+      "andel_i_linje": "99,3"
+    },
+    "014744660015": {
+      "parti": "S",
+      "roster": {
+        "ja": 300,
+        "nej": 296,
+        "avstar": 95,
+        "franvarande": 107,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "37,6",
+        "nej": "37,1",
+        "avstar": "11,9",
+        "franvarande": "13,4"
+      },
+      "i_linje": 690,
+      "jamforbara": 691,
+      "andel_i_linje": "99,9"
+    },
+    "0148424181819": {
+      "parti": "SD",
+      "roster": {
+        "ja": 753,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 32,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "94,4",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "4,0"
+      },
+      "i_linje": 766,
+      "jamforbara": 766,
+      "andel_i_linje": "100,0"
+    },
+    "0155487380917": {
+      "parti": "C",
+      "roster": {
+        "ja": 319,
+        "nej": 239,
+        "avstar": 132,
+        "franvarande": 108,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,0",
+        "nej": "29,9",
+        "avstar": "16,5",
+        "franvarande": "13,5"
+      },
+      "i_linje": 688,
+      "jamforbara": 690,
+      "andel_i_linje": "99,7"
+    },
+    "0157618290428": {
+      "parti": "SD",
+      "roster": {
+        "ja": 765,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 20,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "95,9",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "2,5"
+      },
+      "i_linje": 778,
+      "jamforbara": 778,
+      "andel_i_linje": "100,0"
+    },
+    "0161616238120": {
+      "parti": "L",
+      "roster": {
+        "ja": 654,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 143,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "82,0",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "17,9"
+      },
+      "i_linje": 655,
+      "jamforbara": 655,
+      "andel_i_linje": "100,0"
+    },
+    "0161972600410": {
+      "parti": "-",
+      "roster": {
+        "ja": 412,
+        "nej": 17,
+        "avstar": 52,
+        "franvarande": 317,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "51,6",
+        "nej": "2,1",
+        "avstar": "6,5",
+        "franvarande": "39,7"
+      },
+      "i_linje": 0,
+      "jamforbara": 0,
+      "andel_i_linje": ""
+    },
+    "0170585430421": {
+      "parti": "SD",
+      "roster": {
+        "ja": 685,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 100,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "85,8",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "12,5"
+      },
+      "i_linje": 698,
+      "jamforbara": 698,
+      "andel_i_linje": "100,0"
+    },
+    "0174490514929": {
+      "parti": "S",
+      "roster": {
+        "ja": 19,
+        "nej": 16,
+        "avstar": 4,
+        "franvarande": 0,
+        "totalt": 39
+      },
+      "procent": {
+        "ja": "48,7",
+        "nej": "41,0",
+        "avstar": "10,3",
+        "franvarande": "0,0"
+      },
+      "i_linje": 39,
+      "jamforbara": 39,
+      "andel_i_linje": "100,0"
+    },
+    "0178323535715": {
+      "parti": "SD",
+      "roster": {
+        "ja": 772,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 13,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "96,7",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "1,6"
+      },
+      "i_linje": 785,
+      "jamforbara": 785,
+      "andel_i_linje": "100,0"
+    },
+    "0183544538819": {
+      "parti": "SD",
+      "roster": {
+        "ja": 785,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,4",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0184968091618": {
+      "parti": "MP",
+      "roster": {
+        "ja": 221,
+        "nej": 373,
+        "avstar": 192,
+        "franvarande": 12,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "27,7",
+        "nej": "46,7",
+        "avstar": "24,1",
+        "franvarande": "1,5"
+      },
+      "i_linje": 784,
+      "jamforbara": 786,
+      "andel_i_linje": "99,7"
+    },
+    "0191189790215": {
+      "parti": "M",
+      "roster": {
+        "ja": 681,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 116,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "85,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "14,5"
+      },
+      "i_linje": 682,
+      "jamforbara": 682,
+      "andel_i_linje": "100,0"
+    },
+    "019430605328": {
+      "parti": "M",
+      "roster": {
+        "ja": 513,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 121,
+        "totalt": 634
+      },
+      "procent": {
+        "ja": "80,9",
+        "nej": "0,0",
+        "avstar": "0,0",
+        "franvarande": "19,1"
+      },
+      "i_linje": 513,
+      "jamforbara": 513,
+      "andel_i_linje": "100,0"
+    },
+    "0198917587520": {
+      "parti": "V",
+      "roster": {
+        "ja": 172,
+        "nej": 341,
+        "avstar": 135,
+        "franvarande": 150,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "21,6",
+        "nej": "42,7",
+        "avstar": "16,9",
+        "franvarande": "18,8"
+      },
+      "i_linje": 648,
+      "jamforbara": 648,
+      "andel_i_linje": "100,0"
+    },
+    "0202577142527": {
+      "parti": "SD",
+      "roster": {
+        "ja": 711,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 74,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "89,1",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "9,3"
+      },
+      "i_linje": 724,
+      "jamforbara": 724,
+      "andel_i_linje": "100,0"
+    },
+    "0202626512110": {
+      "parti": "M",
+      "roster": {
+        "ja": 526,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 28,
+        "totalt": 555
+      },
+      "procent": {
+        "ja": "94,8",
+        "nej": "0,2",
+        "avstar": "0,0",
+        "franvarande": "5,0"
+      },
+      "i_linje": 527,
+      "jamforbara": 527,
+      "andel_i_linje": "100,0"
+    },
+    "0203877548421": {
+      "parti": "S",
+      "roster": {
+        "ja": 333,
+        "nej": 320,
+        "avstar": 101,
+        "franvarande": 44,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,7",
+        "nej": "40,1",
+        "avstar": "12,7",
+        "franvarande": "5,5"
+      },
+      "i_linje": 754,
+      "jamforbara": 754,
+      "andel_i_linje": "100,0"
+    },
+    "0204240926023": {
+      "parti": "SD",
+      "roster": {
+        "ja": 640,
+        "nej": 7,
+        "avstar": 2,
+        "franvarande": 149,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "80,2",
+        "nej": "0,9",
+        "avstar": "0,3",
+        "franvarande": "18,7"
+      },
+      "i_linje": 649,
+      "jamforbara": 649,
+      "andel_i_linje": "100,0"
+    },
+    "0210444373111": {
+      "parti": "MP",
+      "roster": {
+        "ja": 197,
+        "nej": 342,
+        "avstar": 161,
+        "franvarande": 98,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "24,7",
+        "nej": "42,9",
+        "avstar": "20,2",
+        "franvarande": "12,3"
+      },
+      "i_linje": 699,
+      "jamforbara": 700,
+      "andel_i_linje": "99,9"
+    },
+    "0211757295524": {
+      "parti": "SD",
+      "roster": {
+        "ja": 743,
+        "nej": 6,
+        "avstar": 4,
+        "franvarande": 0,
+        "totalt": 753
+      },
+      "procent": {
+        "ja": "98,7",
+        "nej": "0,8",
+        "avstar": "0,5",
+        "franvarande": "0,0"
+      },
+      "i_linje": 752,
+      "jamforbara": 753,
+      "andel_i_linje": "99,9"
+    },
+    "0220064764318": {
+      "parti": "M",
+      "roster": {
+        "ja": 590,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 88,
+        "totalt": 679
+      },
+      "procent": {
+        "ja": "86,9",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "13,0"
+      },
+      "i_linje": 591,
+      "jamforbara": 591,
+      "andel_i_linje": "100,0"
+    },
+    "0222102752213": {
+      "parti": "M",
+      "roster": {
+        "ja": 633,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 164,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "79,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "20,6"
+      },
+      "i_linje": 634,
+      "jamforbara": 634,
+      "andel_i_linje": "100,0"
+    },
+    "0226631365426": {
+      "parti": "C",
+      "roster": {
+        "ja": 350,
+        "nej": 252,
+        "avstar": 138,
+        "franvarande": 58,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,9",
+        "nej": "31,6",
+        "avstar": "17,3",
+        "franvarande": "7,3"
+      },
+      "i_linje": 739,
+      "jamforbara": 740,
+      "andel_i_linje": "99,9"
+    },
+    "0227531635413": {
+      "parti": "M",
+      "roster": {
+        "ja": 617,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 180,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "77,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "22,6"
+      },
+      "i_linje": 618,
+      "jamforbara": 618,
+      "andel_i_linje": "100,0"
+    },
+    "0228027853620": {
+      "parti": "V",
+      "roster": {
+        "ja": 197,
+        "nej": 362,
+        "avstar": 155,
+        "franvarande": 84,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "24,7",
+        "nej": "45,4",
+        "avstar": "19,4",
+        "franvarande": "10,5"
+      },
+      "i_linje": 712,
+      "jamforbara": 714,
+      "andel_i_linje": "99,7"
+    },
+    "0229350341619": {
+      "parti": "V",
+      "roster": {
+        "ja": 227,
+        "nej": 400,
+        "avstar": 158,
+        "franvarande": 13,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "28,4",
+        "nej": "50,1",
+        "avstar": "19,8",
+        "franvarande": "1,6"
+      },
+      "i_linje": 780,
+      "jamforbara": 785,
+      "andel_i_linje": "99,4"
+    },
+    "0229627943828": {
+      "parti": "S",
+      "roster": {
+        "ja": 330,
+        "nej": 327,
+        "avstar": 109,
+        "franvarande": 32,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,4",
+        "nej": "41,0",
+        "avstar": "13,7",
+        "franvarande": "4,0"
+      },
+      "i_linje": 766,
+      "jamforbara": 766,
+      "andel_i_linje": "100,0"
+    },
+    "0229760896014": {
+      "parti": "C",
+      "roster": {
+        "ja": 326,
+        "nej": 231,
+        "avstar": 133,
+        "franvarande": 108,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,9",
+        "nej": "28,9",
+        "avstar": "16,7",
+        "franvarande": "13,5"
+      },
+      "i_linje": 687,
+      "jamforbara": 690,
+      "andel_i_linje": "99,6"
+    },
+    "0236597884217": {
+      "parti": "S",
+      "roster": {
+        "ja": 283,
+        "nej": 290,
+        "avstar": 105,
+        "franvarande": 120,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "35,5",
+        "nej": "36,3",
+        "avstar": "13,2",
+        "franvarande": "15,0"
+      },
+      "i_linje": 675,
+      "jamforbara": 678,
+      "andel_i_linje": "99,6"
+    },
+    "0237055280513": {
+      "parti": "KD",
+      "roster": {
+        "ja": 707,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 89,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "88,6",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "11,2"
+      },
+      "i_linje": 709,
+      "jamforbara": 709,
+      "andel_i_linje": "100,0"
+    },
+    "023767922422": {
+      "parti": "L",
+      "roster": {
+        "ja": 616,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 152,
+        "totalt": 769
+      },
+      "procent": {
+        "ja": "80,1",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "19,8"
+      },
+      "i_linje": 617,
+      "jamforbara": 617,
+      "andel_i_linje": "100,0"
+    },
+    "0240670797111": {
+      "parti": "SD",
+      "roster": {
+        "ja": 740,
+        "nej": 10,
+        "avstar": 2,
+        "franvarande": 46,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "92,7",
+        "nej": "1,3",
+        "avstar": "0,3",
+        "franvarande": "5,8"
+      },
+      "i_linje": 752,
+      "jamforbara": 752,
+      "andel_i_linje": "100,0"
+    },
+    "0244552157217": {
+      "parti": "SD",
+      "roster": {
+        "ja": 46,
+        "nej": 2,
+        "avstar": 1,
+        "franvarande": 0,
+        "totalt": 49
+      },
+      "procent": {
+        "ja": "93,9",
+        "nej": "4,1",
+        "avstar": "2,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 48,
+      "jamforbara": 49,
+      "andel_i_linje": "98,0"
+    },
+    "0245113256029": {
+      "parti": "S",
+      "roster": {
+        "ja": 325,
+        "nej": 321,
+        "avstar": 106,
+        "franvarande": 46,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,7",
+        "nej": "40,2",
+        "avstar": "13,3",
+        "franvarande": "5,8"
+      },
+      "i_linje": 752,
+      "jamforbara": 752,
+      "andel_i_linje": "100,0"
+    },
+    "0245468368228": {
+      "parti": "KD",
+      "roster": {
+        "ja": 498,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 86,
+        "totalt": 586
+      },
+      "procent": {
+        "ja": "85,0",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "14,7"
+      },
+      "i_linje": 500,
+      "jamforbara": 500,
+      "andel_i_linje": "100,0"
+    },
+    "0246927519019": {
+      "parti": "V",
+      "roster": {
+        "ja": 195,
+        "nej": 369,
+        "avstar": 144,
+        "franvarande": 90,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "24,4",
+        "nej": "46,2",
+        "avstar": "18,0",
+        "franvarande": "11,3"
+      },
+      "i_linje": 701,
+      "jamforbara": 708,
+      "andel_i_linje": "99,0"
+    },
+    "0248492534018": {
+      "parti": "SD",
+      "roster": {
+        "ja": 776,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 9,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "97,2",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "1,1"
+      },
+      "i_linje": 789,
+      "jamforbara": 789,
+      "andel_i_linje": "100,0"
+    },
+    "0249730539015": {
+      "parti": "C",
+      "roster": {
+        "ja": 338,
+        "nej": 242,
+        "avstar": 134,
+        "franvarande": 84,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,4",
+        "nej": "30,3",
+        "avstar": "16,8",
+        "franvarande": "10,5"
+      },
+      "i_linje": 714,
+      "jamforbara": 714,
+      "andel_i_linje": "100,0"
+    },
+    "0250583732424": {
+      "parti": "M",
+      "roster": {
+        "ja": 738,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 59,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "92,5",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "7,4"
+      },
+      "i_linje": 739,
+      "jamforbara": 739,
+      "andel_i_linje": "100,0"
+    },
+    "0251136832626": {
+      "parti": "C",
+      "roster": {
+        "ja": 360,
+        "nej": 256,
+        "avstar": 147,
+        "franvarande": 35,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "45,1",
+        "nej": "32,1",
+        "avstar": "18,4",
+        "franvarande": "4,4"
+      },
+      "i_linje": 762,
+      "jamforbara": 763,
+      "andel_i_linje": "99,9"
+    },
+    "025158809026": {
+      "parti": "V",
+      "roster": {
+        "ja": 154,
+        "nej": 294,
+        "avstar": 111,
+        "franvarande": 239,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "19,3",
+        "nej": "36,8",
+        "avstar": "13,9",
+        "franvarande": "29,9"
+      },
+      "i_linje": 553,
+      "jamforbara": 559,
+      "andel_i_linje": "98,9"
+    },
+    "0254021157518": {
+      "parti": "SD",
+      "roster": {
+        "ja": 776,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 9,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "97,2",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "1,1"
+      },
+      "i_linje": 789,
+      "jamforbara": 789,
+      "andel_i_linje": "100,0"
+    },
+    "0254695027922": {
+      "parti": "-",
+      "roster": {
+        "ja": 94,
+        "nej": 296,
+        "avstar": 119,
+        "franvarande": 289,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "11,8",
+        "nej": "37,1",
+        "avstar": "14,9",
+        "franvarande": "36,2"
+      },
+      "i_linje": 238,
+      "jamforbara": 238,
+      "andel_i_linje": "100,0"
+    },
+    "0256404677510": {
+      "parti": "KD",
+      "roster": {
+        "ja": 702,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 95,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "88,0",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "11,9"
+      },
+      "i_linje": 703,
+      "jamforbara": 703,
+      "andel_i_linje": "100,0"
+    },
+    "0256716955026": {
+      "parti": "S",
+      "roster": {
+        "ja": 306,
+        "nej": 290,
+        "avstar": 89,
+        "franvarande": 113,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,3",
+        "nej": "36,3",
+        "avstar": "11,2",
+        "franvarande": "14,2"
+      },
+      "i_linje": 684,
+      "jamforbara": 685,
+      "andel_i_linje": "99,9"
+    },
+    "0257313105220": {
+      "parti": "S",
+      "roster": {
+        "ja": 276,
+        "nej": 259,
+        "avstar": 85,
+        "franvarande": 85,
+        "totalt": 705
+      },
+      "procent": {
+        "ja": "39,1",
+        "nej": "36,7",
+        "avstar": "12,1",
+        "franvarande": "12,1"
+      },
+      "i_linje": 620,
+      "jamforbara": 620,
+      "andel_i_linje": "100,0"
+    },
+    "0257612529618": {
+      "parti": "S",
+      "roster": {
+        "ja": 330,
+        "nej": 319,
+        "avstar": 98,
+        "franvarande": 51,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,4",
+        "nej": "40,0",
+        "avstar": "12,3",
+        "franvarande": "6,4"
+      },
+      "i_linje": 746,
+      "jamforbara": 747,
+      "andel_i_linje": "99,9"
+    },
+    "025877594729": {
+      "parti": "M",
+      "roster": {
+        "ja": 715,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 82,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "89,6",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "10,3"
+      },
+      "i_linje": 716,
+      "jamforbara": 716,
+      "andel_i_linje": "100,0"
+    },
+    "025931369428": {
+      "parti": "SD",
+      "roster": {
+        "ja": 784,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 1,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,2",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "0,1"
+      },
+      "i_linje": 797,
+      "jamforbara": 797,
+      "andel_i_linje": "100,0"
+    },
+    "025967059622": {
+      "parti": "S",
+      "roster": {
+        "ja": 318,
+        "nej": 309,
+        "avstar": 99,
+        "franvarande": 72,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "39,8",
+        "nej": "38,7",
+        "avstar": "12,4",
+        "franvarande": "9,0"
+      },
+      "i_linje": 726,
+      "jamforbara": 726,
+      "andel_i_linje": "100,0"
+    },
+    "0262411569110": {
+      "parti": "L",
+      "roster": {
+        "ja": 650,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 147,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "81,5",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "18,4"
+      },
+      "i_linje": 651,
+      "jamforbara": 651,
+      "andel_i_linje": "100,0"
+    },
+    "0265240520811": {
+      "parti": "M",
+      "roster": {
+        "ja": 164,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 164
+      },
+      "procent": {
+        "ja": "100,0",
+        "nej": "0,0",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 164,
+      "jamforbara": 164,
+      "andel_i_linje": "100,0"
+    },
+    "02658325625": {
+      "parti": "SD",
+      "roster": {
+        "ja": 674,
+        "nej": 8,
+        "avstar": 3,
+        "franvarande": 113,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "84,5",
+        "nej": "1,0",
+        "avstar": "0,4",
+        "franvarande": "14,2"
+      },
+      "i_linje": 685,
+      "jamforbara": 685,
+      "andel_i_linje": "100,0"
+    },
+    "0271338654822": {
+      "parti": "S",
+      "roster": {
+        "ja": 325,
+        "nej": 312,
+        "avstar": 94,
+        "franvarande": 67,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,7",
+        "nej": "39,1",
+        "avstar": "11,8",
+        "franvarande": "8,4"
+      },
+      "i_linje": 730,
+      "jamforbara": 731,
+      "andel_i_linje": "99,9"
+    },
+    "0273506284025": {
+      "parti": "M",
+      "roster": {
+        "ja": 776,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 21,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "97,2",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "2,6"
+      },
+      "i_linje": 777,
+      "jamforbara": 777,
+      "andel_i_linje": "100,0"
+    },
+    "0274462857213": {
+      "parti": "S",
+      "roster": {
+        "ja": 322,
+        "nej": 320,
+        "avstar": 108,
+        "franvarande": 48,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,4",
+        "nej": "40,1",
+        "avstar": "13,5",
+        "franvarande": "6,0"
+      },
+      "i_linje": 749,
+      "jamforbara": 750,
+      "andel_i_linje": "99,9"
+    },
+    "0279488554424": {
+      "parti": "SD",
+      "roster": {
+        "ja": 692,
+        "nej": 9,
+        "avstar": 2,
+        "franvarande": 95,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,7",
+        "nej": "1,1",
+        "avstar": "0,3",
+        "franvarande": "11,9"
+      },
+      "i_linje": 703,
+      "jamforbara": 703,
+      "andel_i_linje": "100,0"
+    },
+    "027964311318": {
+      "parti": "S",
+      "roster": {
+        "ja": 304,
+        "nej": 295,
+        "avstar": 89,
+        "franvarande": 110,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,1",
+        "nej": "37,0",
+        "avstar": "11,2",
+        "franvarande": "13,8"
+      },
+      "i_linje": 687,
+      "jamforbara": 688,
+      "andel_i_linje": "99,9"
+    },
+    "0281670919717": {
+      "parti": "SD",
+      "roster": {
+        "ja": 785,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,4",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0283284978818": {
+      "parti": "S",
+      "roster": {
+        "ja": 345,
+        "nej": 339,
+        "avstar": 112,
+        "franvarande": 2,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,2",
+        "nej": "42,5",
+        "avstar": "14,0",
+        "franvarande": "0,3"
+      },
+      "i_linje": 796,
+      "jamforbara": 796,
+      "andel_i_linje": "100,0"
+    },
+    "0287315215921": {
+      "parti": "C",
+      "roster": {
+        "ja": 46,
+        "nej": 18,
+        "avstar": 4,
+        "franvarande": 12,
+        "totalt": 80
+      },
+      "procent": {
+        "ja": "57,5",
+        "nej": "22,5",
+        "avstar": "5,0",
+        "franvarande": "15,0"
+      },
+      "i_linje": 68,
+      "jamforbara": 68,
+      "andel_i_linje": "100,0"
+    },
+    "028954589415": {
+      "parti": "M",
+      "roster": {
+        "ja": 586,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 211,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "73,4",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "26,4"
+      },
+      "i_linje": 587,
+      "jamforbara": 587,
+      "andel_i_linje": "100,0"
+    },
+    "0290003389021": {
+      "parti": "SD",
+      "roster": {
+        "ja": 774,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 11,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "97,0",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "1,4"
+      },
+      "i_linje": 787,
+      "jamforbara": 787,
+      "andel_i_linje": "100,0"
+    },
+    "02910042914": {
+      "parti": "S",
+      "roster": {
+        "ja": 264,
+        "nej": 261,
+        "avstar": 73,
+        "franvarande": 200,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "33,1",
+        "nej": "32,7",
+        "avstar": "9,1",
+        "franvarande": "25,1"
+      },
+      "i_linje": 597,
+      "jamforbara": 598,
+      "andel_i_linje": "99,8"
+    },
+    "0294138886823": {
+      "parti": "SD",
+      "roster": {
+        "ja": 680,
+        "nej": 9,
+        "avstar": 3,
+        "franvarande": 106,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "85,2",
+        "nej": "1,1",
+        "avstar": "0,4",
+        "franvarande": "13,3"
+      },
+      "i_linje": 692,
+      "jamforbara": 692,
+      "andel_i_linje": "100,0"
+    },
+    "0296384583518": {
+      "parti": "S",
+      "roster": {
+        "ja": 332,
+        "nej": 314,
+        "avstar": 100,
+        "franvarande": 52,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,6",
+        "nej": "39,3",
+        "avstar": "12,5",
+        "franvarande": "6,5"
+      },
+      "i_linje": 745,
+      "jamforbara": 746,
+      "andel_i_linje": "99,9"
+    },
+    "030110584526": {
+      "parti": "V",
+      "roster": {
+        "ja": 8,
+        "nej": 12,
+        "avstar": 1,
+        "franvarande": 11,
+        "totalt": 32
+      },
+      "procent": {
+        "ja": "25,0",
+        "nej": "37,5",
+        "avstar": "3,1",
+        "franvarande": "34,4"
+      },
+      "i_linje": 21,
+      "jamforbara": 21,
+      "andel_i_linje": "100,0"
+    },
+    "0302393368216": {
+      "parti": "KD",
+      "roster": {
+        "ja": 717,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 79,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "89,8",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "9,9"
+      },
+      "i_linje": 719,
+      "jamforbara": 719,
+      "andel_i_linje": "100,0"
+    },
+    "0304498908019": {
+      "parti": "KD",
+      "roster": {
+        "ja": 745,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 51,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "93,4",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "6,4"
+      },
+      "i_linje": 747,
+      "jamforbara": 747,
+      "andel_i_linje": "100,0"
+    },
+    "0309480686522": {
+      "parti": "MP",
+      "roster": {
+        "ja": 180,
+        "nej": 327,
+        "avstar": 165,
+        "franvarande": 126,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "22,6",
+        "nej": "41,0",
+        "avstar": "20,7",
+        "franvarande": "15,8"
+      },
+      "i_linje": 666,
+      "jamforbara": 672,
+      "andel_i_linje": "99,1"
+    },
+    "0313390540217": {
+      "parti": "S",
+      "roster": {
+        "ja": 258,
+        "nej": 234,
+        "avstar": 63,
+        "franvarande": 243,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "32,3",
+        "nej": "29,3",
+        "avstar": "7,9",
+        "franvarande": "30,5"
+      },
+      "i_linje": 555,
+      "jamforbara": 555,
+      "andel_i_linje": "100,0"
+    },
+    "0315499690028": {
+      "parti": "S",
+      "roster": {
+        "ja": 290,
+        "nej": 297,
+        "avstar": 96,
+        "franvarande": 115,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "36,3",
+        "nej": "37,2",
+        "avstar": "12,0",
+        "franvarande": "14,4"
+      },
+      "i_linje": 682,
+      "jamforbara": 683,
+      "andel_i_linje": "99,9"
+    },
+    "0316505710324": {
+      "parti": "MP",
+      "roster": {
+        "ja": 191,
+        "nej": 320,
+        "avstar": 154,
+        "franvarande": 133,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "23,9",
+        "nej": "40,1",
+        "avstar": "19,3",
+        "franvarande": "16,7"
+      },
+      "i_linje": 661,
+      "jamforbara": 665,
+      "andel_i_linje": "99,4"
+    },
+    "0320357433721": {
+      "parti": "MP",
+      "roster": {
+        "ja": 48,
+        "nej": 127,
+        "avstar": 37,
+        "franvarande": 0,
+        "totalt": 212
+      },
+      "procent": {
+        "ja": "22,6",
+        "nej": "59,9",
+        "avstar": "17,5",
+        "franvarande": "0,0"
+      },
+      "i_linje": 212,
+      "jamforbara": 212,
+      "andel_i_linje": "100,0"
+    },
+    "0327372175911": {
+      "parti": "M",
+      "roster": {
+        "ja": 752,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 45,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "94,2",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "5,6"
+      },
+      "i_linje": 753,
+      "jamforbara": 753,
+      "andel_i_linje": "100,0"
+    },
+    "0331791853028": {
+      "parti": "SD",
+      "roster": {
+        "ja": 456,
+        "nej": 6,
+        "avstar": 3,
+        "franvarande": 154,
+        "totalt": 619
+      },
+      "procent": {
+        "ja": "73,7",
+        "nej": "1,0",
+        "avstar": "0,5",
+        "franvarande": "24,9"
+      },
+      "i_linje": 465,
+      "jamforbara": 465,
+      "andel_i_linje": "100,0"
+    },
+    "0333193598116": {
+      "parti": "SD",
+      "roster": {
+        "ja": 647,
+        "nej": 6,
+        "avstar": 2,
+        "franvarande": 143,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "81,1",
+        "nej": "0,8",
+        "avstar": "0,3",
+        "franvarande": "17,9"
+      },
+      "i_linje": 655,
+      "jamforbara": 655,
+      "andel_i_linje": "100,0"
+    },
+    "0338088431726": {
+      "parti": "SD",
+      "roster": {
+        "ja": 589,
+        "nej": 9,
+        "avstar": 3,
+        "franvarande": 197,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "73,8",
+        "nej": "1,1",
+        "avstar": "0,4",
+        "franvarande": "24,7"
+      },
+      "i_linje": 601,
+      "jamforbara": 601,
+      "andel_i_linje": "100,0"
+    },
+    "033935884729": {
+      "parti": "C",
+      "roster": {
+        "ja": 373,
+        "nej": 268,
+        "avstar": 155,
+        "franvarande": 2,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "46,7",
+        "nej": "33,6",
+        "avstar": "19,4",
+        "franvarande": "0,3"
+      },
+      "i_linje": 795,
+      "jamforbara": 796,
+      "andel_i_linje": "99,9"
+    },
+    "0339894357417": {
+      "parti": "S",
+      "roster": {
+        "ja": 348,
+        "nej": 339,
+        "avstar": 111,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,6",
+        "nej": "42,5",
+        "avstar": "13,9",
+        "franvarande": "0,0"
+      },
+      "i_linje": 797,
+      "jamforbara": 798,
+      "andel_i_linje": "99,9"
+    },
+    "0340418158820": {
+      "parti": "SD",
+      "roster": {
+        "ja": 713,
+        "nej": 10,
+        "avstar": 2,
+        "franvarande": 73,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "89,3",
+        "nej": "1,3",
+        "avstar": "0,3",
+        "franvarande": "9,1"
+      },
+      "i_linje": 724,
+      "jamforbara": 725,
+      "andel_i_linje": "99,9"
+    },
+    "0341628241813": {
+      "parti": "S",
+      "roster": {
+        "ja": 305,
+        "nej": 299,
+        "avstar": 103,
+        "franvarande": 91,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,2",
+        "nej": "37,5",
+        "avstar": "12,9",
+        "franvarande": "11,4"
+      },
+      "i_linje": 707,
+      "jamforbara": 707,
+      "andel_i_linje": "100,0"
+    },
+    "0344222203323": {
+      "parti": "SD",
+      "roster": {
+        "ja": 750,
+        "nej": 8,
+        "avstar": 3,
+        "franvarande": 37,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "94,0",
+        "nej": "1,0",
+        "avstar": "0,4",
+        "franvarande": "4,6"
+      },
+      "i_linje": 761,
+      "jamforbara": 761,
+      "andel_i_linje": "100,0"
+    },
+    "0345062474310": {
+      "parti": "SD",
+      "roster": {
+        "ja": 690,
+        "nej": 8,
+        "avstar": 2,
+        "franvarande": 98,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,5",
+        "nej": "1,0",
+        "avstar": "0,3",
+        "franvarande": "12,3"
+      },
+      "i_linje": 699,
+      "jamforbara": 700,
+      "andel_i_linje": "99,9"
+    },
+    "035234573112": {
+      "parti": "SD",
+      "roster": {
+        "ja": 641,
+        "nej": 6,
+        "avstar": 1,
+        "franvarande": 150,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "80,3",
+        "nej": "0,8",
+        "avstar": "0,1",
+        "franvarande": "18,8"
+      },
+      "i_linje": 648,
+      "jamforbara": 648,
+      "andel_i_linje": "100,0"
+    },
+    "0358514648113": {
+      "parti": "-",
+      "roster": {
+        "ja": 692,
+        "nej": 3,
+        "avstar": 0,
+        "franvarande": 103,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,7",
+        "nej": "0,4",
+        "avstar": "0,0",
+        "franvarande": "12,9"
+      },
+      "i_linje": 300,
+      "jamforbara": 300,
+      "andel_i_linje": "100,0"
+    },
+    "0360160202728": {
+      "parti": "M",
+      "roster": {
+        "ja": 729,
+        "nej": 1,
+        "avstar": 1,
+        "franvarande": 67,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "91,4",
+        "nej": "0,1",
+        "avstar": "0,1",
+        "franvarande": "8,4"
+      },
+      "i_linje": 730,
+      "jamforbara": 731,
+      "andel_i_linje": "99,9"
+    },
+    "0360187680814": {
+      "parti": "SD",
+      "roster": {
+        "ja": 785,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,4",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0362779191527": {
+      "parti": "SD",
+      "roster": {
+        "ja": 776,
+        "nej": 9,
+        "avstar": 3,
+        "franvarande": 10,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "97,2",
+        "nej": "1,1",
+        "avstar": "0,4",
+        "franvarande": "1,3"
+      },
+      "i_linje": 788,
+      "jamforbara": 788,
+      "andel_i_linje": "100,0"
+    },
+    "0364687971222": {
+      "parti": "C",
+      "roster": {
+        "ja": 331,
+        "nej": 227,
+        "avstar": 144,
+        "franvarande": 96,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,5",
+        "nej": "28,4",
+        "avstar": "18,0",
+        "franvarande": "12,0"
+      },
+      "i_linje": 696,
+      "jamforbara": 702,
+      "andel_i_linje": "99,1"
+    },
+    "0369212790927": {
+      "parti": "S",
+      "roster": {
+        "ja": 335,
+        "nej": 330,
+        "avstar": 108,
+        "franvarande": 25,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,0",
+        "nej": "41,4",
+        "avstar": "13,5",
+        "franvarande": "3,1"
+      },
+      "i_linje": 772,
+      "jamforbara": 773,
+      "andel_i_linje": "99,9"
+    },
+    "036926802512": {
+      "parti": "S",
+      "roster": {
+        "ja": 344,
+        "nej": 339,
+        "avstar": 112,
+        "franvarande": 3,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,1",
+        "nej": "42,5",
+        "avstar": "14,0",
+        "franvarande": "0,4"
+      },
+      "i_linje": 794,
+      "jamforbara": 795,
+      "andel_i_linje": "99,9"
+    },
+    "0371882294919": {
+      "parti": "SD",
+      "roster": {
+        "ja": 689,
+        "nej": 9,
+        "avstar": 3,
+        "franvarande": 97,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,3",
+        "nej": "1,1",
+        "avstar": "0,4",
+        "franvarande": "12,2"
+      },
+      "i_linje": 701,
+      "jamforbara": 701,
+      "andel_i_linje": "100,0"
+    },
+    "0372414474424": {
+      "parti": "M",
+      "roster": {
+        "ja": 738,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 59,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "92,5",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "7,4"
+      },
+      "i_linje": 739,
+      "jamforbara": 739,
+      "andel_i_linje": "100,0"
+    },
+    "0374824090417": {
+      "parti": "KD",
+      "roster": {
+        "ja": 212,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 212
+      },
+      "procent": {
+        "ja": "100,0",
+        "nej": "0,0",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 212,
+      "jamforbara": 212,
+      "andel_i_linje": "100,0"
+    },
+    "037561614928": {
+      "parti": "S",
+      "roster": {
+        "ja": 286,
+        "nej": 264,
+        "avstar": 78,
+        "franvarande": 170,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "35,8",
+        "nej": "33,1",
+        "avstar": "9,8",
+        "franvarande": "21,3"
+      },
+      "i_linje": 626,
+      "jamforbara": 628,
+      "andel_i_linje": "99,7"
+    },
+    "0376353897112": {
+      "parti": "S",
+      "roster": {
+        "ja": 307,
+        "nej": 306,
+        "avstar": 107,
+        "franvarande": 78,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,5",
+        "nej": "38,3",
+        "avstar": "13,4",
+        "franvarande": "9,8"
+      },
+      "i_linje": 720,
+      "jamforbara": 720,
+      "andel_i_linje": "100,0"
+    },
+    "0376395541120": {
+      "parti": "S",
+      "roster": {
+        "ja": 318,
+        "nej": 309,
+        "avstar": 96,
+        "franvarande": 75,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "39,8",
+        "nej": "38,7",
+        "avstar": "12,0",
+        "franvarande": "9,4"
+      },
+      "i_linje": 721,
+      "jamforbara": 723,
+      "andel_i_linje": "99,7"
+    },
+    "037781229619": {
+      "parti": "SD",
+      "roster": {
+        "ja": 716,
+        "nej": 9,
+        "avstar": 3,
+        "franvarande": 70,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "89,7",
+        "nej": "1,1",
+        "avstar": "0,4",
+        "franvarande": "8,8"
+      },
+      "i_linje": 728,
+      "jamforbara": 728,
+      "andel_i_linje": "100,0"
+    },
+    "0378597308227": {
+      "parti": "KD",
+      "roster": {
+        "ja": 762,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 34,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "95,5",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "4,3"
+      },
+      "i_linje": 764,
+      "jamforbara": 764,
+      "andel_i_linje": "100,0"
+    },
+    "0381853591928": {
+      "parti": "MP",
+      "roster": {
+        "ja": 167,
+        "nej": 229,
+        "avstar": 146,
+        "franvarande": 44,
+        "totalt": 586
+      },
+      "procent": {
+        "ja": "28,5",
+        "nej": "39,1",
+        "avstar": "24,9",
+        "franvarande": "7,5"
+      },
+      "i_linje": 542,
+      "jamforbara": 542,
+      "andel_i_linje": "100,0"
+    },
+    "0386912710815": {
+      "parti": "SD",
+      "roster": {
+        "ja": 785,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,4",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0387230530213": {
+      "parti": "M",
+      "roster": {
+        "ja": 797,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "99,9",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0388994689418": {
+      "parti": "V",
+      "roster": {
+        "ja": 226,
+        "nej": 404,
+        "avstar": 160,
+        "franvarande": 8,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "28,3",
+        "nej": "50,6",
+        "avstar": "20,1",
+        "franvarande": "1,0"
+      },
+      "i_linje": 788,
+      "jamforbara": 790,
+      "andel_i_linje": "99,7"
+    },
+    "0389220391128": {
+      "parti": "KD",
+      "roster": {
+        "ja": 728,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 68,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "91,2",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "8,5"
+      },
+      "i_linje": 730,
+      "jamforbara": 730,
+      "andel_i_linje": "100,0"
+    },
+    "039102787629": {
+      "parti": "M",
+      "roster": {
+        "ja": 725,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 72,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "90,9",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "9,0"
+      },
+      "i_linje": 726,
+      "jamforbara": 726,
+      "andel_i_linje": "100,0"
+    },
+    "0397073482210": {
+      "parti": "L",
+      "roster": {
+        "ja": 29,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 29
+      },
+      "procent": {
+        "ja": "100,0",
+        "nej": "0,0",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 29,
+      "jamforbara": 29,
+      "andel_i_linje": "100,0"
+    },
+    "0405594274208": {
+      "parti": "S",
+      "roster": {
+        "ja": 339,
+        "nej": 336,
+        "avstar": 111,
+        "franvarande": 12,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,5",
+        "nej": "42,1",
+        "avstar": "13,9",
+        "franvarande": "1,5"
+      },
+      "i_linje": 786,
+      "jamforbara": 786,
+      "andel_i_linje": "100,0"
+    },
+    "0406831930624": {
+      "parti": "SD",
+      "roster": {
+        "ja": 610,
+        "nej": 7,
+        "avstar": 2,
+        "franvarande": 179,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "76,4",
+        "nej": "0,9",
+        "avstar": "0,3",
+        "franvarande": "22,4"
+      },
+      "i_linje": 619,
+      "jamforbara": 619,
+      "andel_i_linje": "100,0"
+    },
+    "0407081382317": {
+      "parti": "S",
+      "roster": {
+        "ja": 327,
+        "nej": 316,
+        "avstar": 99,
+        "franvarande": 56,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,0",
+        "nej": "39,6",
+        "avstar": "12,4",
+        "franvarande": "7,0"
+      },
+      "i_linje": 742,
+      "jamforbara": 742,
+      "andel_i_linje": "100,0"
+    },
+    "0409655917321": {
+      "parti": "L",
+      "roster": {
+        "ja": 760,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 37,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "95,2",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "4,6"
+      },
+      "i_linje": 761,
+      "jamforbara": 761,
+      "andel_i_linje": "100,0"
+    },
+    "0410231576416": {
+      "parti": "M",
+      "roster": {
+        "ja": 782,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 15,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,0",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "1,9"
+      },
+      "i_linje": 783,
+      "jamforbara": 783,
+      "andel_i_linje": "100,0"
+    },
+    "0410640630411": {
+      "parti": "M",
+      "roster": {
+        "ja": 748,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 49,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "93,7",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "6,1"
+      },
+      "i_linje": 749,
+      "jamforbara": 749,
+      "andel_i_linje": "100,0"
+    },
+    "0411459873625": {
+      "parti": "V",
+      "roster": {
+        "ja": 200,
+        "nej": 360,
+        "avstar": 138,
+        "franvarande": 100,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "25,1",
+        "nej": "45,1",
+        "avstar": "17,3",
+        "franvarande": "12,5"
+      },
+      "i_linje": 695,
+      "jamforbara": 698,
+      "andel_i_linje": "99,6"
+    },
+    "0412148992926": {
+      "parti": "S",
+      "roster": {
+        "ja": 338,
+        "nej": 322,
+        "avstar": 100,
+        "franvarande": 38,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,4",
+        "nej": "40,4",
+        "avstar": "12,5",
+        "franvarande": "4,8"
+      },
+      "i_linje": 760,
+      "jamforbara": 760,
+      "andel_i_linje": "100,0"
+    },
+    "0412502344925": {
+      "parti": "S",
+      "roster": {
+        "ja": 328,
+        "nej": 323,
+        "avstar": 108,
+        "franvarande": 0,
+        "totalt": 759
+      },
+      "procent": {
+        "ja": "43,2",
+        "nej": "42,6",
+        "avstar": "14,2",
+        "franvarande": "0,0"
+      },
+      "i_linje": 759,
+      "jamforbara": 759,
+      "andel_i_linje": "100,0"
+    },
+    "0418929039326": {
+      "parti": "S",
+      "roster": {
+        "ja": 215,
+        "nej": 211,
+        "avstar": 79,
+        "franvarande": 103,
+        "totalt": 608
+      },
+      "procent": {
+        "ja": "35,4",
+        "nej": "34,7",
+        "avstar": "13,0",
+        "franvarande": "16,9"
+      },
+      "i_linje": 505,
+      "jamforbara": 505,
+      "andel_i_linje": "100,0"
+    },
+    "041911485722": {
+      "parti": "M",
+      "roster": {
+        "ja": 606,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 191,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "75,9",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "23,9"
+      },
+      "i_linje": 607,
+      "jamforbara": 607,
+      "andel_i_linje": "100,0"
+    },
+    "0425115010020": {
+      "parti": "S",
+      "roster": {
+        "ja": 341,
+        "nej": 337,
+        "avstar": 112,
+        "franvarande": 8,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,7",
+        "nej": "42,2",
+        "avstar": "14,0",
+        "franvarande": "1,0"
+      },
+      "i_linje": 786,
+      "jamforbara": 790,
+      "andel_i_linje": "99,5"
+    },
+    "0427321850912": {
+      "parti": "S",
+      "roster": {
+        "ja": 321,
+        "nej": 316,
+        "avstar": 102,
+        "franvarande": 59,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,2",
+        "nej": "39,6",
+        "avstar": "12,8",
+        "franvarande": "7,4"
+      },
+      "i_linje": 737,
+      "jamforbara": 739,
+      "andel_i_linje": "99,7"
+    },
+    "0427836082425": {
+      "parti": "C",
+      "roster": {
+        "ja": 59,
+        "nej": 29,
+        "avstar": 17,
+        "franvarande": 5,
+        "totalt": 110
+      },
+      "procent": {
+        "ja": "53,6",
+        "nej": "26,4",
+        "avstar": "15,5",
+        "franvarande": "4,5"
+      },
+      "i_linje": 103,
+      "jamforbara": 105,
+      "andel_i_linje": "98,1"
+    },
+    "0430865615328": {
+      "parti": "SD",
+      "roster": {
+        "ja": 674,
+        "nej": 6,
+        "avstar": 2,
+        "franvarande": 116,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "84,5",
+        "nej": "0,8",
+        "avstar": "0,3",
+        "franvarande": "14,5"
+      },
+      "i_linje": 682,
+      "jamforbara": 682,
+      "andel_i_linje": "100,0"
+    },
+    "0433422973328": {
+      "parti": "S",
+      "roster": {
+        "ja": 286,
+        "nej": 278,
+        "avstar": 91,
+        "franvarande": 143,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "35,8",
+        "nej": "34,8",
+        "avstar": "11,4",
+        "franvarande": "17,9"
+      },
+      "i_linje": 655,
+      "jamforbara": 655,
+      "andel_i_linje": "100,0"
+    },
+    "0440225263920": {
+      "parti": "S",
+      "roster": {
+        "ja": 316,
+        "nej": 299,
+        "avstar": 95,
+        "franvarande": 88,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "39,6",
+        "nej": "37,5",
+        "avstar": "11,9",
+        "franvarande": "11,0"
+      },
+      "i_linje": 709,
+      "jamforbara": 710,
+      "andel_i_linje": "99,9"
+    },
+    "0440673458216": {
+      "parti": "C",
+      "roster": {
+        "ja": 303,
+        "nej": 214,
+        "avstar": 116,
+        "franvarande": 165,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,0",
+        "nej": "26,8",
+        "avstar": "14,5",
+        "franvarande": "20,7"
+      },
+      "i_linje": 632,
+      "jamforbara": 633,
+      "andel_i_linje": "99,8"
+    },
+    "0442073683012": {
+      "parti": "S",
+      "roster": {
+        "ja": 343,
+        "nej": 338,
+        "avstar": 112,
+        "franvarande": 5,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,0",
+        "nej": "42,4",
+        "avstar": "14,0",
+        "franvarande": "0,6"
+      },
+      "i_linje": 793,
+      "jamforbara": 793,
+      "andel_i_linje": "100,0"
+    },
+    "0448210130417": {
+      "parti": "SD",
+      "roster": {
+        "ja": 178,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 179
+      },
+      "procent": {
+        "ja": "99,4",
+        "nej": "0,6",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 179,
+      "jamforbara": 179,
+      "andel_i_linje": "100,0"
+    },
+    "0448973586529": {
+      "parti": "S",
+      "roster": {
+        "ja": 347,
+        "nej": 339,
+        "avstar": 112,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,5",
+        "nej": "42,5",
+        "avstar": "14,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0452755722723": {
+      "parti": "SD",
+      "roster": {
+        "ja": 687,
+        "nej": 6,
+        "avstar": 2,
+        "franvarande": 103,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,1",
+        "nej": "0,8",
+        "avstar": "0,3",
+        "franvarande": "12,9"
+      },
+      "i_linje": 695,
+      "jamforbara": 695,
+      "andel_i_linje": "100,0"
+    },
+    "0456522027421": {
+      "parti": "S",
+      "roster": {
+        "ja": 329,
+        "nej": 319,
+        "avstar": 101,
+        "franvarande": 49,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,2",
+        "nej": "40,0",
+        "avstar": "12,7",
+        "franvarande": "6,1"
+      },
+      "i_linje": 749,
+      "jamforbara": 749,
+      "andel_i_linje": "100,0"
+    },
+    "0456680171315": {
+      "parti": "SD",
+      "roster": {
+        "ja": 718,
+        "nej": 9,
+        "avstar": 2,
+        "franvarande": 69,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "90,0",
+        "nej": "1,1",
+        "avstar": "0,3",
+        "franvarande": "8,6"
+      },
+      "i_linje": 729,
+      "jamforbara": 729,
+      "andel_i_linje": "100,0"
+    },
+    "04571388712": {
+      "parti": "M",
+      "roster": {
+        "ja": 687,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 110,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,1",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "13,8"
+      },
+      "i_linje": 688,
+      "jamforbara": 688,
+      "andel_i_linje": "100,0"
+    },
+    "0457722435319": {
+      "parti": "S",
+      "roster": {
+        "ja": 323,
+        "nej": 320,
+        "avstar": 104,
+        "franvarande": 51,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,5",
+        "nej": "40,1",
+        "avstar": "13,0",
+        "franvarande": "6,4"
+      },
+      "i_linje": 744,
+      "jamforbara": 747,
+      "andel_i_linje": "99,6"
+    },
+    "0466653728712": {
+      "parti": "S",
+      "roster": {
+        "ja": 284,
+        "nej": 285,
+        "avstar": 90,
+        "franvarande": 139,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "35,6",
+        "nej": "35,7",
+        "avstar": "11,3",
+        "franvarande": "17,4"
+      },
+      "i_linje": 657,
+      "jamforbara": 659,
+      "andel_i_linje": "99,7"
+    },
+    "0468956880528": {
+      "parti": "SD",
+      "roster": {
+        "ja": 770,
+        "nej": 10,
+        "avstar": 2,
+        "franvarande": 16,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "96,5",
+        "nej": "1,3",
+        "avstar": "0,3",
+        "franvarande": "2,0"
+      },
+      "i_linje": 782,
+      "jamforbara": 782,
+      "andel_i_linje": "100,0"
+    },
+    "0469084171710": {
+      "parti": "MP",
+      "roster": {
+        "ja": 214,
+        "nej": 355,
+        "avstar": 186,
+        "franvarande": 43,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "26,8",
+        "nej": "44,5",
+        "avstar": "23,3",
+        "franvarande": "5,4"
+      },
+      "i_linje": 755,
+      "jamforbara": 755,
+      "andel_i_linje": "100,0"
+    },
+    "0469384565811": {
+      "parti": "SD",
+      "roster": {
+        "ja": 741,
+        "nej": 8,
+        "avstar": 0,
+        "franvarande": 49,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "92,9",
+        "nej": "1,0",
+        "avstar": "0,0",
+        "franvarande": "6,1"
+      },
+      "i_linje": 749,
+      "jamforbara": 749,
+      "andel_i_linje": "100,0"
+    },
+    "0472349361027": {
+      "parti": "S",
+      "roster": {
+        "ja": 306,
+        "nej": 302,
+        "avstar": 106,
+        "franvarande": 28,
+        "totalt": 742
+      },
+      "procent": {
+        "ja": "41,2",
+        "nej": "40,7",
+        "avstar": "14,3",
+        "franvarande": "3,8"
+      },
+      "i_linje": 714,
+      "jamforbara": 714,
+      "andel_i_linje": "100,0"
+    },
+    "0473783431010": {
+      "parti": "S",
+      "roster": {
+        "ja": 289,
+        "nej": 290,
+        "avstar": 95,
+        "franvarande": 124,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "36,2",
+        "nej": "36,3",
+        "avstar": "11,9",
+        "franvarande": "15,5"
+      },
+      "i_linje": 672,
+      "jamforbara": 674,
+      "andel_i_linje": "99,7"
+    },
+    "0474290584024": {
+      "parti": "S",
+      "roster": {
+        "ja": 302,
+        "nej": 308,
+        "avstar": 106,
+        "franvarande": 82,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "37,8",
+        "nej": "38,6",
+        "avstar": "13,3",
+        "franvarande": "10,3"
+      },
+      "i_linje": 716,
+      "jamforbara": 716,
+      "andel_i_linje": "100,0"
+    },
+    "0475643059428": {
+      "parti": "C",
+      "roster": {
+        "ja": 33,
+        "nej": 14,
+        "avstar": 1,
+        "franvarande": 8,
+        "totalt": 56
+      },
+      "procent": {
+        "ja": "58,9",
+        "nej": "25,0",
+        "avstar": "1,8",
+        "franvarande": "14,3"
+      },
+      "i_linje": 48,
+      "jamforbara": 48,
+      "andel_i_linje": "100,0"
+    },
+    "0475778011711": {
+      "parti": "S",
+      "roster": {
+        "ja": 322,
+        "nej": 301,
+        "avstar": 96,
+        "franvarande": 79,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,4",
+        "nej": "37,7",
+        "avstar": "12,0",
+        "franvarande": "9,9"
+      },
+      "i_linje": 717,
+      "jamforbara": 719,
+      "andel_i_linje": "99,7"
+    },
+    "0481460392727": {
+      "parti": "V",
+      "roster": {
+        "ja": 188,
+        "nej": 365,
+        "avstar": 150,
+        "franvarande": 95,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "23,6",
+        "nej": "45,7",
+        "avstar": "18,8",
+        "franvarande": "11,9"
+      },
+      "i_linje": 698,
+      "jamforbara": 703,
+      "andel_i_linje": "99,3"
+    },
+    "0482689573825": {
+      "parti": "S",
+      "roster": {
+        "ja": 277,
+        "nej": 265,
+        "avstar": 81,
+        "franvarande": 175,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "34,7",
+        "nej": "33,2",
+        "avstar": "10,2",
+        "franvarande": "21,9"
+      },
+      "i_linje": 623,
+      "jamforbara": 623,
+      "andel_i_linje": "100,0"
+    },
+    "048561486727": {
+      "parti": "V",
+      "roster": {
+        "ja": 168,
+        "nej": 332,
+        "avstar": 129,
+        "franvarande": 169,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "21,1",
+        "nej": "41,6",
+        "avstar": "16,2",
+        "franvarande": "21,2"
+      },
+      "i_linje": 628,
+      "jamforbara": 629,
+      "andel_i_linje": "99,8"
+    },
+    "0492644357418": {
+      "parti": "SD",
+      "roster": {
+        "ja": 714,
+        "nej": 7,
+        "avstar": 2,
+        "franvarande": 75,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "89,5",
+        "nej": "0,9",
+        "avstar": "0,3",
+        "franvarande": "9,4"
+      },
+      "i_linje": 723,
+      "jamforbara": 723,
+      "andel_i_linje": "100,0"
+    },
+    "0494242537816": {
+      "parti": "KD",
+      "roster": {
+        "ja": 681,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 116,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "85,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "14,5"
+      },
+      "i_linje": 682,
+      "jamforbara": 682,
+      "andel_i_linje": "100,0"
+    },
+    "0494843794418": {
+      "parti": "C",
+      "roster": {
+        "ja": 332,
+        "nej": 236,
+        "avstar": 123,
+        "franvarande": 107,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,6",
+        "nej": "29,6",
+        "avstar": "15,4",
+        "franvarande": "13,4"
+      },
+      "i_linje": 687,
+      "jamforbara": 691,
+      "andel_i_linje": "99,4"
+    },
+    "0496341906327": {
+      "parti": "S",
+      "roster": {
+        "ja": 329,
+        "nej": 319,
+        "avstar": 100,
+        "franvarande": 50,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,2",
+        "nej": "40,0",
+        "avstar": "12,5",
+        "franvarande": "6,3"
+      },
+      "i_linje": 748,
+      "jamforbara": 748,
+      "andel_i_linje": "100,0"
+    },
+    "0497217816024": {
+      "parti": "S",
+      "roster": {
+        "ja": 345,
+        "nej": 340,
+        "avstar": 113,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,2",
+        "nej": "42,6",
+        "avstar": "14,2",
+        "franvarande": "0,0"
+      },
+      "i_linje": 796,
+      "jamforbara": 798,
+      "andel_i_linje": "99,7"
+    },
+    "0499755198526": {
+      "parti": "S",
+      "roster": {
+        "ja": 294,
+        "nej": 293,
+        "avstar": 95,
+        "franvarande": 116,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "36,8",
+        "nej": "36,7",
+        "avstar": "11,9",
+        "franvarande": "14,5"
+      },
+      "i_linje": 680,
+      "jamforbara": 682,
+      "andel_i_linje": "99,7"
+    },
+    "0502490570219": {
+      "parti": "M",
+      "roster": {
+        "ja": 796,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 1,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "99,7",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "0,1"
+      },
+      "i_linje": 797,
+      "jamforbara": 797,
+      "andel_i_linje": "100,0"
+    },
+    "0502688311316": {
+      "parti": "S",
+      "roster": {
+        "ja": 340,
+        "nej": 332,
+        "avstar": 111,
+        "franvarande": 15,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,6",
+        "nej": "41,6",
+        "avstar": "13,9",
+        "franvarande": "1,9"
+      },
+      "i_linje": 782,
+      "jamforbara": 783,
+      "andel_i_linje": "99,9"
+    },
+    "0503029811325": {
+      "parti": "M",
+      "roster": {
+        "ja": 729,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 68,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "91,4",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "8,5"
+      },
+      "i_linje": 730,
+      "jamforbara": 730,
+      "andel_i_linje": "100,0"
+    },
+    "0504851635310": {
+      "parti": "MP",
+      "roster": {
+        "ja": 187,
+        "nej": 324,
+        "avstar": 155,
+        "franvarande": 132,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "23,4",
+        "nej": "40,6",
+        "avstar": "19,4",
+        "franvarande": "16,5"
+      },
+      "i_linje": 663,
+      "jamforbara": 666,
+      "andel_i_linje": "99,5"
+    },
+    "0506482805418": {
+      "parti": "S",
+      "roster": {
+        "ja": 314,
+        "nej": 310,
+        "avstar": 106,
+        "franvarande": 68,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "39,3",
+        "nej": "38,8",
+        "avstar": "13,3",
+        "franvarande": "8,5"
+      },
+      "i_linje": 729,
+      "jamforbara": 730,
+      "andel_i_linje": "99,9"
+    },
+    "0506541436524": {
+      "parti": "S",
+      "roster": {
+        "ja": 337,
+        "nej": 327,
+        "avstar": 103,
+        "franvarande": 31,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,2",
+        "nej": "41,0",
+        "avstar": "12,9",
+        "franvarande": "3,9"
+      },
+      "i_linje": 767,
+      "jamforbara": 767,
+      "andel_i_linje": "100,0"
+    },
+    "0509415296421": {
+      "parti": "KD",
+      "roster": {
+        "ja": 637,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 160,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "79,8",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "20,1"
+      },
+      "i_linje": 638,
+      "jamforbara": 638,
+      "andel_i_linje": "100,0"
+    },
+    "0509830681123": {
+      "parti": "S",
+      "roster": {
+        "ja": 327,
+        "nej": 318,
+        "avstar": 96,
+        "franvarande": 57,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,0",
+        "nej": "39,8",
+        "avstar": "12,0",
+        "franvarande": "7,1"
+      },
+      "i_linje": 741,
+      "jamforbara": 741,
+      "andel_i_linje": "100,0"
+    },
+    "0512009811316": {
+      "parti": "S",
+      "roster": {
+        "ja": 265,
+        "nej": 283,
+        "avstar": 103,
+        "franvarande": 2,
+        "totalt": 653
+      },
+      "procent": {
+        "ja": "40,6",
+        "nej": "43,3",
+        "avstar": "15,8",
+        "franvarande": "0,3"
+      },
+      "i_linje": 648,
+      "jamforbara": 651,
+      "andel_i_linje": "99,5"
+    },
+    "051207517226": {
+      "parti": "SD",
+      "roster": {
+        "ja": 298,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 499,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "37,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "62,5"
+      },
+      "i_linje": 299,
+      "jamforbara": 299,
+      "andel_i_linje": "100,0"
+    },
+    "0512645510895": {
+      "parti": "S",
+      "roster": {
+        "ja": 347,
+        "nej": 339,
+        "avstar": 112,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,5",
+        "nej": "42,5",
+        "avstar": "14,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0515213566019": {
+      "parti": "S",
+      "roster": {
+        "ja": 323,
+        "nej": 320,
+        "avstar": 106,
+        "franvarande": 49,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,5",
+        "nej": "40,1",
+        "avstar": "13,3",
+        "franvarande": "6,1"
+      },
+      "i_linje": 747,
+      "jamforbara": 749,
+      "andel_i_linje": "99,7"
+    },
+    "0516528386117": {
+      "parti": "S",
+      "roster": {
+        "ja": 336,
+        "nej": 332,
+        "avstar": 111,
+        "franvarande": 19,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,1",
+        "nej": "41,6",
+        "avstar": "13,9",
+        "franvarande": "2,4"
+      },
+      "i_linje": 777,
+      "jamforbara": 779,
+      "andel_i_linje": "99,7"
+    },
+    "0519740099915": {
+      "parti": "M",
+      "roster": {
+        "ja": 797,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "99,9",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0521260619925": {
+      "parti": "S",
+      "roster": {
+        "ja": 305,
+        "nej": 301,
+        "avstar": 94,
+        "franvarande": 98,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,2",
+        "nej": "37,7",
+        "avstar": "11,8",
+        "franvarande": "12,3"
+      },
+      "i_linje": 699,
+      "jamforbara": 700,
+      "andel_i_linje": "99,9"
+    },
+    "0522054204918": {
+      "parti": "M",
+      "roster": {
+        "ja": 642,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 155,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "80,5",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "19,4"
+      },
+      "i_linje": 643,
+      "jamforbara": 643,
+      "andel_i_linje": "100,0"
+    },
+    "0522240580423": {
+      "parti": "-",
+      "roster": {
+        "ja": 753,
+        "nej": 3,
+        "avstar": 0,
+        "franvarande": 42,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "94,4",
+        "nej": "0,4",
+        "avstar": "0,0",
+        "franvarande": "5,3"
+      },
+      "i_linje": 362,
+      "jamforbara": 362,
+      "andel_i_linje": "100,0"
+    },
+    "0523902030928": {
+      "parti": "S",
+      "roster": {
+        "ja": 289,
+        "nej": 276,
+        "avstar": 83,
+        "franvarande": 150,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "36,2",
+        "nej": "34,6",
+        "avstar": "10,4",
+        "franvarande": "18,8"
+      },
+      "i_linje": 646,
+      "jamforbara": 648,
+      "andel_i_linje": "99,7"
+    },
+    "0525562399327": {
+      "parti": "M",
+      "roster": {
+        "ja": 708,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 89,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "88,7",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "11,2"
+      },
+      "i_linje": 709,
+      "jamforbara": 709,
+      "andel_i_linje": "100,0"
+    },
+    "0526748040023": {
+      "parti": "SD",
+      "roster": {
+        "ja": 680,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 105,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "85,2",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "13,2"
+      },
+      "i_linje": 693,
+      "jamforbara": 693,
+      "andel_i_linje": "100,0"
+    },
+    "0526772256714": {
+      "parti": "SD",
+      "roster": {
+        "ja": 51,
+        "nej": 5,
+        "avstar": 0,
+        "franvarande": 11,
+        "totalt": 67
+      },
+      "procent": {
+        "ja": "76,1",
+        "nej": "7,5",
+        "avstar": "0,0",
+        "franvarande": "16,4"
+      },
+      "i_linje": 56,
+      "jamforbara": 56,
+      "andel_i_linje": "100,0"
+    },
+    "0530425150220": {
+      "parti": "S",
+      "roster": {
+        "ja": 266,
+        "nej": 263,
+        "avstar": 72,
+        "franvarande": 197,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "33,3",
+        "nej": "33,0",
+        "avstar": "9,0",
+        "franvarande": "24,7"
+      },
+      "i_linje": 592,
+      "jamforbara": 601,
+      "andel_i_linje": "98,5"
+    },
+    "0533104339313": {
+      "parti": "M",
+      "roster": {
+        "ja": 786,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 11,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,5",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "1,4"
+      },
+      "i_linje": 787,
+      "jamforbara": 787,
+      "andel_i_linje": "100,0"
+    },
+    "0537400268911": {
+      "parti": "S",
+      "roster": {
+        "ja": 306,
+        "nej": 302,
+        "avstar": 88,
+        "franvarande": 102,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,3",
+        "nej": "37,8",
+        "avstar": "11,0",
+        "franvarande": "12,8"
+      },
+      "i_linje": 696,
+      "jamforbara": 696,
+      "andel_i_linje": "100,0"
+    },
+    "0538387395826": {
+      "parti": "M",
+      "roster": {
+        "ja": 721,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 76,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "90,4",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "9,5"
+      },
+      "i_linje": 722,
+      "jamforbara": 722,
+      "andel_i_linje": "100,0"
+    },
+    "0545733815610": {
+      "parti": "SD",
+      "roster": {
+        "ja": 647,
+        "nej": 8,
+        "avstar": 3,
+        "franvarande": 140,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "81,1",
+        "nej": "1,0",
+        "avstar": "0,4",
+        "franvarande": "17,5"
+      },
+      "i_linje": 658,
+      "jamforbara": 658,
+      "andel_i_linje": "100,0"
+    },
+    "0546731406922": {
+      "parti": "MP",
+      "roster": {
+        "ja": 204,
+        "nej": 347,
+        "avstar": 174,
+        "franvarande": 73,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "25,6",
+        "nej": "43,5",
+        "avstar": "21,8",
+        "franvarande": "9,1"
+      },
+      "i_linje": 720,
+      "jamforbara": 725,
+      "andel_i_linje": "99,3"
+    },
+    "055257333723": {
+      "parti": "SD",
+      "roster": {
+        "ja": 785,
+        "nej": 9,
+        "avstar": 3,
+        "franvarande": 1,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,4",
+        "nej": "1,1",
+        "avstar": "0,4",
+        "franvarande": "0,1"
+      },
+      "i_linje": 797,
+      "jamforbara": 797,
+      "andel_i_linje": "100,0"
+    },
+    "0554852839719": {
+      "parti": "S",
+      "roster": {
+        "ja": 335,
+        "nej": 333,
+        "avstar": 111,
+        "franvarande": 19,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,0",
+        "nej": "41,7",
+        "avstar": "13,9",
+        "franvarande": "2,4"
+      },
+      "i_linje": 776,
+      "jamforbara": 779,
+      "andel_i_linje": "99,6"
+    },
+    "0557180142229": {
+      "parti": "SD",
+      "roster": {
+        "ja": 693,
+        "nej": 7,
+        "avstar": 3,
+        "franvarande": 95,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,8",
+        "nej": "0,9",
+        "avstar": "0,4",
+        "franvarande": "11,9"
+      },
+      "i_linje": 703,
+      "jamforbara": 703,
+      "andel_i_linje": "100,0"
+    },
+    "0564126739422": {
+      "parti": "M",
+      "roster": {
+        "ja": 119,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 119
+      },
+      "procent": {
+        "ja": "100,0",
+        "nej": "0,0",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 119,
+      "jamforbara": 119,
+      "andel_i_linje": "100,0"
+    },
+    "0575283695521": {
+      "parti": "M",
+      "roster": {
+        "ja": 651,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 146,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "81,6",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "18,3"
+      },
+      "i_linje": 652,
+      "jamforbara": 652,
+      "andel_i_linje": "100,0"
+    },
+    "0576122429317": {
+      "parti": "L",
+      "roster": {
+        "ja": 687,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 110,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,1",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "13,8"
+      },
+      "i_linje": 688,
+      "jamforbara": 688,
+      "andel_i_linje": "100,0"
+    },
+    "0584183916016": {
+      "parti": "MP",
+      "roster": {
+        "ja": 174,
+        "nej": 225,
+        "avstar": 155,
+        "franvarande": 0,
+        "totalt": 554
+      },
+      "procent": {
+        "ja": "31,4",
+        "nej": "40,6",
+        "avstar": "28,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 552,
+      "jamforbara": 554,
+      "andel_i_linje": "99,6"
+    },
+    "0587736055221": {
+      "parti": "C",
+      "roster": {
+        "ja": 305,
+        "nej": 233,
+        "avstar": 120,
+        "franvarande": 140,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,2",
+        "nej": "29,2",
+        "avstar": "15,0",
+        "franvarande": "17,5"
+      },
+      "i_linje": 653,
+      "jamforbara": 658,
+      "andel_i_linje": "99,2"
+    },
+    "0588282566419": {
+      "parti": "M",
+      "roster": {
+        "ja": 785,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 12,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,4",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "1,5"
+      },
+      "i_linje": 786,
+      "jamforbara": 786,
+      "andel_i_linje": "100,0"
+    },
+    "0589561178823": {
+      "parti": "S",
+      "roster": {
+        "ja": 298,
+        "nej": 295,
+        "avstar": 89,
+        "franvarande": 116,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "37,3",
+        "nej": "37,0",
+        "avstar": "11,2",
+        "franvarande": "14,5"
+      },
+      "i_linje": 682,
+      "jamforbara": 682,
+      "andel_i_linje": "100,0"
+    },
+    "0591020192311": {
+      "parti": "SD",
+      "roster": {
+        "ja": 785,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,4",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0591055036519": {
+      "parti": "L",
+      "roster": {
+        "ja": 737,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 60,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "92,4",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "7,5"
+      },
+      "i_linje": 738,
+      "jamforbara": 738,
+      "andel_i_linje": "100,0"
+    },
+    "0592345073323": {
+      "parti": "M",
+      "roster": {
+        "ja": 670,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 127,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "84,0",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "15,9"
+      },
+      "i_linje": 671,
+      "jamforbara": 671,
+      "andel_i_linje": "100,0"
+    },
+    "0599661454115": {
+      "parti": "S",
+      "roster": {
+        "ja": 29,
+        "nej": 23,
+        "avstar": 4,
+        "franvarande": 0,
+        "totalt": 56
+      },
+      "procent": {
+        "ja": "51,8",
+        "nej": "41,1",
+        "avstar": "7,1",
+        "franvarande": "0,0"
+      },
+      "i_linje": 56,
+      "jamforbara": 56,
+      "andel_i_linje": "100,0"
+    },
+    "0600069352021": {
+      "parti": "M",
+      "roster": {
+        "ja": 288,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 90,
+        "totalt": 379
+      },
+      "procent": {
+        "ja": "76,0",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "23,7"
+      },
+      "i_linje": 289,
+      "jamforbara": 289,
+      "andel_i_linje": "100,0"
+    },
+    "0602744999917": {
+      "parti": "C",
+      "roster": {
+        "ja": 239,
+        "nej": 170,
+        "avstar": 77,
+        "franvarande": 312,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "29,9",
+        "nej": "21,3",
+        "avstar": "9,6",
+        "franvarande": "39,1"
+      },
+      "i_linje": 484,
+      "jamforbara": 486,
+      "andel_i_linje": "99,6"
+    },
+    "0603366539729": {
+      "parti": "L",
+      "roster": {
+        "ja": 654,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 143,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "82,0",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "17,9"
+      },
+      "i_linje": 655,
+      "jamforbara": 655,
+      "andel_i_linje": "100,0"
+    },
+    "0604604418610": {
+      "parti": "MP",
+      "roster": {
+        "ja": 194,
+        "nej": 313,
+        "avstar": 155,
+        "franvarande": 136,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "24,3",
+        "nej": "39,2",
+        "avstar": "19,4",
+        "franvarande": "17,0"
+      },
+      "i_linje": 659,
+      "jamforbara": 662,
+      "andel_i_linje": "99,5"
+    },
+    "0604811710522": {
+      "parti": "M",
+      "roster": {
+        "ja": 674,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 123,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "84,5",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "15,4"
+      },
+      "i_linje": 675,
+      "jamforbara": 675,
+      "andel_i_linje": "100,0"
+    },
+    "0606863154419": {
+      "parti": "MP",
+      "roster": {
+        "ja": 197,
+        "nej": 335,
+        "avstar": 168,
+        "franvarande": 98,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "24,7",
+        "nej": "42,0",
+        "avstar": "21,1",
+        "franvarande": "12,3"
+      },
+      "i_linje": 699,
+      "jamforbara": 700,
+      "andel_i_linje": "99,9"
+    },
+    "0607691439013": {
+      "parti": "M",
+      "roster": {
+        "ja": 665,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 132,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "83,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "16,5"
+      },
+      "i_linje": 666,
+      "jamforbara": 666,
+      "andel_i_linje": "100,0"
+    },
+    "0610162335824": {
+      "parti": "S",
+      "roster": {
+        "ja": 321,
+        "nej": 325,
+        "avstar": 110,
+        "franvarande": 42,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,2",
+        "nej": "40,7",
+        "avstar": "13,8",
+        "franvarande": "5,3"
+      },
+      "i_linje": 756,
+      "jamforbara": 756,
+      "andel_i_linje": "100,0"
+    },
+    "0611350076611": {
+      "parti": "M",
+      "roster": {
+        "ja": 721,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 76,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "90,4",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "9,5"
+      },
+      "i_linje": 722,
+      "jamforbara": 722,
+      "andel_i_linje": "100,0"
+    },
+    "0612916684825": {
+      "parti": "S",
+      "roster": {
+        "ja": 283,
+        "nej": 282,
+        "avstar": 80,
+        "franvarande": 153,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "35,5",
+        "nej": "35,3",
+        "avstar": "10,0",
+        "franvarande": "19,2"
+      },
+      "i_linje": 644,
+      "jamforbara": 645,
+      "andel_i_linje": "99,8"
+    },
+    "0613297818326": {
+      "parti": "S",
+      "roster": {
+        "ja": 293,
+        "nej": 276,
+        "avstar": 73,
+        "franvarande": 156,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "36,7",
+        "nej": "34,6",
+        "avstar": "9,1",
+        "franvarande": "19,5"
+      },
+      "i_linje": 642,
+      "jamforbara": 642,
+      "andel_i_linje": "100,0"
+    },
+    "0615175917521": {
+      "parti": "SD",
+      "roster": {
+        "ja": 688,
+        "nej": 10,
+        "avstar": 2,
+        "franvarande": 98,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,2",
+        "nej": "1,3",
+        "avstar": "0,3",
+        "franvarande": "12,3"
+      },
+      "i_linje": 700,
+      "jamforbara": 700,
+      "andel_i_linje": "100,0"
+    },
+    "0616721755222": {
+      "parti": "M",
+      "roster": {
+        "ja": 243,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 243
+      },
+      "procent": {
+        "ja": "100,0",
+        "nej": "0,0",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 243,
+      "jamforbara": 243,
+      "andel_i_linje": "100,0"
+    },
+    "0619928872229": {
+      "parti": "S",
+      "roster": {
+        "ja": 309,
+        "nej": 313,
+        "avstar": 99,
+        "franvarande": 77,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,7",
+        "nej": "39,2",
+        "avstar": "12,4",
+        "franvarande": "9,6"
+      },
+      "i_linje": 721,
+      "jamforbara": 721,
+      "andel_i_linje": "100,0"
+    },
+    "0624040854527": {
+      "parti": "MP",
+      "roster": {
+        "ja": 54,
+        "nej": 151,
+        "avstar": 39,
+        "franvarande": 0,
+        "totalt": 244
+      },
+      "procent": {
+        "ja": "22,1",
+        "nej": "61,9",
+        "avstar": "16,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 242,
+      "jamforbara": 244,
+      "andel_i_linje": "99,2"
+    },
+    "0627450126815": {
+      "parti": "V",
+      "roster": {
+        "ja": 229,
+        "nej": 405,
+        "avstar": 163,
+        "franvarande": 1,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "28,7",
+        "nej": "50,8",
+        "avstar": "20,4",
+        "franvarande": "0,1"
+      },
+      "i_linje": 796,
+      "jamforbara": 797,
+      "andel_i_linje": "99,9"
+    },
+    "0628005785225": {
+      "parti": "M",
+      "roster": {
+        "ja": 777,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 20,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "97,4",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "2,5"
+      },
+      "i_linje": 778,
+      "jamforbara": 778,
+      "andel_i_linje": "100,0"
+    },
+    "0630820052511": {
+      "parti": "S",
+      "roster": {
+        "ja": 334,
+        "nej": 335,
+        "avstar": 112,
+        "franvarande": 17,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,9",
+        "nej": "42,0",
+        "avstar": "14,0",
+        "franvarande": "2,1"
+      },
+      "i_linje": 779,
+      "jamforbara": 781,
+      "andel_i_linje": "99,7"
+    },
+    "0635943298419": {
+      "parti": "KD",
+      "roster": {
+        "ja": 742,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 54,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "93,0",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "6,8"
+      },
+      "i_linje": 744,
+      "jamforbara": 744,
+      "andel_i_linje": "100,0"
+    },
+    "0638497389621": {
+      "parti": "SD",
+      "roster": {
+        "ja": 688,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 97,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,2",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "12,2"
+      },
+      "i_linje": 701,
+      "jamforbara": 701,
+      "andel_i_linje": "100,0"
+    },
+    "0641953830512": {
+      "parti": "SD",
+      "roster": {
+        "ja": 762,
+        "nej": 9,
+        "avstar": 2,
+        "franvarande": 25,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "95,5",
+        "nej": "1,1",
+        "avstar": "0,3",
+        "franvarande": "3,1"
+      },
+      "i_linje": 773,
+      "jamforbara": 773,
+      "andel_i_linje": "100,0"
+    },
+    "0648224557612": {
+      "parti": "S",
+      "roster": {
+        "ja": 326,
+        "nej": 325,
+        "avstar": 109,
+        "franvarande": 38,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,9",
+        "nej": "40,7",
+        "avstar": "13,7",
+        "franvarande": "4,8"
+      },
+      "i_linje": 760,
+      "jamforbara": 760,
+      "andel_i_linje": "100,0"
+    },
+    "065105536026": {
+      "parti": "S",
+      "roster": {
+        "ja": 335,
+        "nej": 324,
+        "avstar": 108,
+        "franvarande": 31,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,0",
+        "nej": "40,6",
+        "avstar": "13,5",
+        "franvarande": "3,9"
+      },
+      "i_linje": 767,
+      "jamforbara": 767,
+      "andel_i_linje": "100,0"
+    },
+    "0652497579621": {
+      "parti": "S",
+      "roster": {
+        "ja": 307,
+        "nej": 296,
+        "avstar": 92,
+        "franvarande": 103,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,5",
+        "nej": "37,1",
+        "avstar": "11,5",
+        "franvarande": "12,9"
+      },
+      "i_linje": 695,
+      "jamforbara": 695,
+      "andel_i_linje": "100,0"
+    },
+    "0653578338415": {
+      "parti": "S",
+      "roster": {
+        "ja": 348,
+        "nej": 338,
+        "avstar": 112,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,6",
+        "nej": "42,4",
+        "avstar": "14,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 797,
+      "jamforbara": 798,
+      "andel_i_linje": "99,9"
+    },
+    "0653904370212": {
+      "parti": "S",
+      "roster": {
+        "ja": 337,
+        "nej": 321,
+        "avstar": 98,
+        "franvarande": 42,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,2",
+        "nej": "40,2",
+        "avstar": "12,3",
+        "franvarande": "5,3"
+      },
+      "i_linje": 755,
+      "jamforbara": 756,
+      "andel_i_linje": "99,9"
+    },
+    "065701062615": {
+      "parti": "SD",
+      "roster": {
+        "ja": 785,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,4",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "066036027425": {
+      "parti": "M",
+      "roster": {
+        "ja": 722,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 75,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "90,5",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "9,4"
+      },
+      "i_linje": 723,
+      "jamforbara": 723,
+      "andel_i_linje": "100,0"
+    },
+    "0662032691523": {
+      "parti": "S",
+      "roster": {
+        "ja": 60,
+        "nej": 47,
+        "avstar": 5,
+        "franvarande": 33,
+        "totalt": 145
+      },
+      "procent": {
+        "ja": "41,4",
+        "nej": "32,4",
+        "avstar": "3,4",
+        "franvarande": "22,8"
+      },
+      "i_linje": 112,
+      "jamforbara": 112,
+      "andel_i_linje": "100,0"
+    },
+    "0663840649717": {
+      "parti": "SD",
+      "roster": {
+        "ja": 30,
+        "nej": 4,
+        "avstar": 0,
+        "franvarande": 11,
+        "totalt": 45
+      },
+      "procent": {
+        "ja": "66,7",
+        "nej": "8,9",
+        "avstar": "0,0",
+        "franvarande": "24,4"
+      },
+      "i_linje": 34,
+      "jamforbara": 34,
+      "andel_i_linje": "100,0"
+    },
+    "0665485817222": {
+      "parti": "C",
+      "roster": {
+        "ja": 293,
+        "nej": 231,
+        "avstar": 140,
+        "franvarande": 54,
+        "totalt": 718
+      },
+      "procent": {
+        "ja": "40,8",
+        "nej": "32,2",
+        "avstar": "19,5",
+        "franvarande": "7,5"
+      },
+      "i_linje": 661,
+      "jamforbara": 664,
+      "andel_i_linje": "99,5"
+    },
+    "0667220767927": {
+      "parti": "S",
+      "roster": {
+        "ja": 323,
+        "nej": 317,
+        "avstar": 101,
+        "franvarande": 57,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,5",
+        "nej": "39,7",
+        "avstar": "12,7",
+        "franvarande": "7,1"
+      },
+      "i_linje": 741,
+      "jamforbara": 741,
+      "andel_i_linje": "100,0"
+    },
+    "0671571847522": {
+      "parti": "SD",
+      "roster": {
+        "ja": 683,
+        "nej": 9,
+        "avstar": 3,
+        "franvarande": 103,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "85,6",
+        "nej": "1,1",
+        "avstar": "0,4",
+        "franvarande": "12,9"
+      },
+      "i_linje": 695,
+      "jamforbara": 695,
+      "andel_i_linje": "100,0"
+    },
+    "0678597762924": {
+      "parti": "SD",
+      "roster": {
+        "ja": 782,
+        "nej": 9,
+        "avstar": 2,
+        "franvarande": 5,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,0",
+        "nej": "1,1",
+        "avstar": "0,3",
+        "franvarande": "0,6"
+      },
+      "i_linje": 793,
+      "jamforbara": 793,
+      "andel_i_linje": "100,0"
+    },
+    "0682989845822": {
+      "parti": "V",
+      "roster": {
+        "ja": 198,
+        "nej": 353,
+        "avstar": 143,
+        "franvarande": 104,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "24,8",
+        "nej": "44,2",
+        "avstar": "17,9",
+        "franvarande": "13,0"
+      },
+      "i_linje": 690,
+      "jamforbara": 694,
+      "andel_i_linje": "99,4"
+    },
+    "068822158616": {
+      "parti": "M",
+      "roster": {
+        "ja": 658,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 139,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "82,5",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "17,4"
+      },
+      "i_linje": 659,
+      "jamforbara": 659,
+      "andel_i_linje": "100,0"
+    },
+    "0692076685824": {
+      "parti": "MP",
+      "roster": {
+        "ja": 211,
+        "nej": 360,
+        "avstar": 179,
+        "franvarande": 48,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "26,4",
+        "nej": "45,1",
+        "avstar": "22,4",
+        "franvarande": "6,0"
+      },
+      "i_linje": 742,
+      "jamforbara": 750,
+      "andel_i_linje": "98,9"
+    },
+    "0694917698222": {
+      "parti": "SD",
+      "roster": {
+        "ja": 409,
+        "nej": 5,
+        "avstar": 2,
+        "franvarande": 203,
+        "totalt": 619
+      },
+      "procent": {
+        "ja": "66,1",
+        "nej": "0,8",
+        "avstar": "0,3",
+        "franvarande": "32,8"
+      },
+      "i_linje": 416,
+      "jamforbara": 416,
+      "andel_i_linje": "100,0"
+    },
+    "069534526423": {
+      "parti": "KD",
+      "roster": {
+        "ja": 767,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 29,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "96,1",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "3,6"
+      },
+      "i_linje": 769,
+      "jamforbara": 769,
+      "andel_i_linje": "100,0"
+    },
+    "07012286624": {
+      "parti": "-",
+      "roster": {
+        "ja": 45,
+        "nej": 454,
+        "avstar": 262,
+        "franvarande": 37,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "5,6",
+        "nej": "56,9",
+        "avstar": "32,8",
+        "franvarande": "4,6"
+      },
+      "i_linje": 0,
+      "jamforbara": 0,
+      "andel_i_linje": ""
+    },
+    "0706528359123": {
+      "parti": "S",
+      "roster": {
+        "ja": 290,
+        "nej": 305,
+        "avstar": 100,
+        "franvarande": 103,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "36,3",
+        "nej": "38,2",
+        "avstar": "12,5",
+        "franvarande": "12,9"
+      },
+      "i_linje": 694,
+      "jamforbara": 695,
+      "andel_i_linje": "99,9"
+    },
+    "0709911904721": {
+      "parti": "M",
+      "roster": {
+        "ja": 761,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 36,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "95,4",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "4,5"
+      },
+      "i_linje": 762,
+      "jamforbara": 762,
+      "andel_i_linje": "100,0"
+    },
+    "0710595759638": {
+      "parti": "S",
+      "roster": {
+        "ja": 334,
+        "nej": 322,
+        "avstar": 101,
+        "franvarande": 41,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,9",
+        "nej": "40,4",
+        "avstar": "12,7",
+        "franvarande": "5,1"
+      },
+      "i_linje": 757,
+      "jamforbara": 757,
+      "andel_i_linje": "100,0"
+    },
+    "071293048118": {
+      "parti": "M",
+      "roster": {
+        "ja": 795,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 2,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "99,6",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "0,3"
+      },
+      "i_linje": 796,
+      "jamforbara": 796,
+      "andel_i_linje": "100,0"
+    },
+    "0714968014016": {
+      "parti": "L",
+      "roster": {
+        "ja": 725,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 72,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "90,9",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "9,0"
+      },
+      "i_linje": 726,
+      "jamforbara": 726,
+      "andel_i_linje": "100,0"
+    },
+    "0717363246311": {
+      "parti": "SD",
+      "roster": {
+        "ja": 702,
+        "nej": 8,
+        "avstar": 2,
+        "franvarande": 86,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "88,0",
+        "nej": "1,0",
+        "avstar": "0,3",
+        "franvarande": "10,8"
+      },
+      "i_linje": 712,
+      "jamforbara": 712,
+      "andel_i_linje": "100,0"
+    },
+    "0720250789315": {
+      "parti": "S",
+      "roster": {
+        "ja": 288,
+        "nej": 283,
+        "avstar": 91,
+        "franvarande": 136,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "36,1",
+        "nej": "35,5",
+        "avstar": "11,4",
+        "franvarande": "17,0"
+      },
+      "i_linje": 659,
+      "jamforbara": 662,
+      "andel_i_linje": "99,5"
+    },
+    "0721509806321": {
+      "parti": "V",
+      "roster": {
+        "ja": 159,
+        "nej": 302,
+        "avstar": 113,
+        "franvarande": 224,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "19,9",
+        "nej": "37,8",
+        "avstar": "14,2",
+        "franvarande": "28,1"
+      },
+      "i_linje": 569,
+      "jamforbara": 574,
+      "andel_i_linje": "99,1"
+    },
+    "0722683622001": {
+      "parti": "M",
+      "roster": {
+        "ja": 418,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 1,
+        "totalt": 419
+      },
+      "procent": {
+        "ja": "99,8",
+        "nej": "0,0",
+        "avstar": "0,0",
+        "franvarande": "0,2"
+      },
+      "i_linje": 418,
+      "jamforbara": 418,
+      "andel_i_linje": "100,0"
+    },
+    "0723133822026": {
+      "parti": "M",
+      "roster": {
+        "ja": 779,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 18,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "97,6",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "2,3"
+      },
+      "i_linje": 780,
+      "jamforbara": 780,
+      "andel_i_linje": "100,0"
+    },
+    "0727772954327": {
+      "parti": "M",
+      "roster": {
+        "ja": 771,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 26,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "96,6",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "3,3"
+      },
+      "i_linje": 772,
+      "jamforbara": 772,
+      "andel_i_linje": "100,0"
+    },
+    "0729710260118": {
+      "parti": "M",
+      "roster": {
+        "ja": 757,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 40,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "94,9",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "5,0"
+      },
+      "i_linje": 758,
+      "jamforbara": 758,
+      "andel_i_linje": "100,0"
+    },
+    "0737666060225": {
+      "parti": "S",
+      "roster": {
+        "ja": 322,
+        "nej": 314,
+        "avstar": 107,
+        "franvarande": 55,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,4",
+        "nej": "39,3",
+        "avstar": "13,4",
+        "franvarande": "6,9"
+      },
+      "i_linje": 742,
+      "jamforbara": 743,
+      "andel_i_linje": "99,9"
+    },
+    "0737824098113": {
+      "parti": "KD",
+      "roster": {
+        "ja": 717,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 80,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "89,8",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "10,0"
+      },
+      "i_linje": 718,
+      "jamforbara": 718,
+      "andel_i_linje": "100,0"
+    },
+    "0742883909221": {
+      "parti": "M",
+      "roster": {
+        "ja": 749,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 48,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "93,9",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "6,0"
+      },
+      "i_linje": 750,
+      "jamforbara": 750,
+      "andel_i_linje": "100,0"
+    },
+    "074310796828": {
+      "parti": "M",
+      "roster": {
+        "ja": 797,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "99,9",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0744993950910": {
+      "parti": "S",
+      "roster": {
+        "ja": 320,
+        "nej": 311,
+        "avstar": 101,
+        "franvarande": 66,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,1",
+        "nej": "39,0",
+        "avstar": "12,7",
+        "franvarande": "8,3"
+      },
+      "i_linje": 730,
+      "jamforbara": 732,
+      "andel_i_linje": "99,7"
+    },
+    "0749416304126": {
+      "parti": "M",
+      "roster": {
+        "ja": 680,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 117,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "85,2",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "14,7"
+      },
+      "i_linje": 681,
+      "jamforbara": 681,
+      "andel_i_linje": "100,0"
+    },
+    "0750092881021": {
+      "parti": "M",
+      "roster": {
+        "ja": 670,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 127,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "84,0",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "15,9"
+      },
+      "i_linje": 671,
+      "jamforbara": 671,
+      "andel_i_linje": "100,0"
+    },
+    "075747847023": {
+      "parti": "S",
+      "roster": {
+        "ja": 317,
+        "nej": 310,
+        "avstar": 98,
+        "franvarande": 73,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "39,7",
+        "nej": "38,8",
+        "avstar": "12,3",
+        "franvarande": "9,1"
+      },
+      "i_linje": 724,
+      "jamforbara": 725,
+      "andel_i_linje": "99,9"
+    },
+    "0760500234712": {
+      "parti": "S",
+      "roster": {
+        "ja": 328,
+        "nej": 316,
+        "avstar": 97,
+        "franvarande": 57,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,1",
+        "nej": "39,6",
+        "avstar": "12,2",
+        "franvarande": "7,1"
+      },
+      "i_linje": 741,
+      "jamforbara": 741,
+      "andel_i_linje": "100,0"
+    },
+    "0764422217512": {
+      "parti": "M",
+      "roster": {
+        "ja": 787,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 10,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,6",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "1,3"
+      },
+      "i_linje": 788,
+      "jamforbara": 788,
+      "andel_i_linje": "100,0"
+    },
+    "0764949934324": {
+      "parti": "M",
+      "roster": {
+        "ja": 704,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 93,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "88,2",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "11,7"
+      },
+      "i_linje": 705,
+      "jamforbara": 705,
+      "andel_i_linje": "100,0"
+    },
+    "0766496753128": {
+      "parti": "L",
+      "roster": {
+        "ja": 585,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 212,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "73,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "26,6"
+      },
+      "i_linje": 586,
+      "jamforbara": 586,
+      "andel_i_linje": "100,0"
+    },
+    "0768554866215": {
+      "parti": "-",
+      "roster": {
+        "ja": 544,
+        "nej": 9,
+        "avstar": 1,
+        "franvarande": 244,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "68,2",
+        "nej": "1,1",
+        "avstar": "0,1",
+        "franvarande": "30,6"
+      },
+      "i_linje": 285,
+      "jamforbara": 285,
+      "andel_i_linje": "100,0"
+    },
+    "0770363683317": {
+      "parti": "C",
+      "roster": {
+        "ja": 264,
+        "nej": 195,
+        "avstar": 105,
+        "franvarande": 124,
+        "totalt": 688
+      },
+      "procent": {
+        "ja": "38,4",
+        "nej": "28,3",
+        "avstar": "15,3",
+        "franvarande": "18,0"
+      },
+      "i_linje": 563,
+      "jamforbara": 564,
+      "andel_i_linje": "99,8"
+    },
+    "0773497241728": {
+      "parti": "SD",
+      "roster": {
+        "ja": 589,
+        "nej": 9,
+        "avstar": 3,
+        "franvarande": 197,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "73,8",
+        "nej": "1,1",
+        "avstar": "0,4",
+        "franvarande": "24,7"
+      },
+      "i_linje": 601,
+      "jamforbara": 601,
+      "andel_i_linje": "100,0"
+    },
+    "0776705932527": {
+      "parti": "V",
+      "roster": {
+        "ja": 183,
+        "nej": 351,
+        "avstar": 132,
+        "franvarande": 132,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "22,9",
+        "nej": "44,0",
+        "avstar": "16,5",
+        "franvarande": "16,5"
+      },
+      "i_linje": 664,
+      "jamforbara": 666,
+      "andel_i_linje": "99,7"
+    },
+    "0779329190517": {
+      "parti": "M",
+      "roster": {
+        "ja": 783,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 14,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,1",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "1,8"
+      },
+      "i_linje": 784,
+      "jamforbara": 784,
+      "andel_i_linje": "100,0"
+    },
+    "0780214960516": {
+      "parti": "S",
+      "roster": {
+        "ja": 295,
+        "nej": 284,
+        "avstar": 91,
+        "franvarande": 128,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "37,0",
+        "nej": "35,6",
+        "avstar": "11,4",
+        "franvarande": "16,0"
+      },
+      "i_linje": 669,
+      "jamforbara": 670,
+      "andel_i_linje": "99,9"
+    },
+    "0783069490115": {
+      "parti": "S",
+      "roster": {
+        "ja": 343,
+        "nej": 335,
+        "avstar": 109,
+        "franvarande": 11,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,0",
+        "nej": "42,0",
+        "avstar": "13,7",
+        "franvarande": "1,4"
+      },
+      "i_linje": 787,
+      "jamforbara": 787,
+      "andel_i_linje": "100,0"
+    },
+    "07921826010": {
+      "parti": "S",
+      "roster": {
+        "ja": 308,
+        "nej": 305,
+        "avstar": 92,
+        "franvarande": 93,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,6",
+        "nej": "38,2",
+        "avstar": "11,5",
+        "franvarande": "11,7"
+      },
+      "i_linje": 704,
+      "jamforbara": 705,
+      "andel_i_linje": "99,9"
+    },
+    "0792733370419": {
+      "parti": "KD",
+      "roster": {
+        "ja": 610,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 186,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "76,4",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "23,3"
+      },
+      "i_linje": 612,
+      "jamforbara": 612,
+      "andel_i_linje": "100,0"
+    },
+    "0793372891224": {
+      "parti": "M",
+      "roster": {
+        "ja": 687,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 81,
+        "totalt": 769
+      },
+      "procent": {
+        "ja": "89,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "10,5"
+      },
+      "i_linje": 688,
+      "jamforbara": 688,
+      "andel_i_linje": "100,0"
+    },
+    "0796312429425": {
+      "parti": "M",
+      "roster": {
+        "ja": 739,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 58,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "92,6",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "7,3"
+      },
+      "i_linje": 740,
+      "jamforbara": 740,
+      "andel_i_linje": "100,0"
+    },
+    "0800956862429": {
+      "parti": "L",
+      "roster": {
+        "ja": 628,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 99,
+        "totalt": 728
+      },
+      "procent": {
+        "ja": "86,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "13,6"
+      },
+      "i_linje": 629,
+      "jamforbara": 629,
+      "andel_i_linje": "100,0"
+    },
+    "0802091197024": {
+      "parti": "V",
+      "roster": {
+        "ja": 219,
+        "nej": 394,
+        "avstar": 154,
+        "franvarande": 31,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "27,4",
+        "nej": "49,4",
+        "avstar": "19,3",
+        "franvarande": "3,9"
+      },
+      "i_linje": 767,
+      "jamforbara": 767,
+      "andel_i_linje": "100,0"
+    },
+    "0802546764724": {
+      "parti": "S",
+      "roster": {
+        "ja": 329,
+        "nej": 307,
+        "avstar": 89,
+        "franvarande": 73,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,2",
+        "nej": "38,5",
+        "avstar": "11,2",
+        "franvarande": "9,1"
+      },
+      "i_linje": 725,
+      "jamforbara": 725,
+      "andel_i_linje": "100,0"
+    },
+    "0803753212716": {
+      "parti": "SD",
+      "roster": {
+        "ja": 666,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 119,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "83,5",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "14,9"
+      },
+      "i_linje": 679,
+      "jamforbara": 679,
+      "andel_i_linje": "100,0"
+    },
+    "0803790353229": {
+      "parti": "S",
+      "roster": {
+        "ja": 302,
+        "nej": 300,
+        "avstar": 105,
+        "franvarande": 11,
+        "totalt": 718
+      },
+      "procent": {
+        "ja": "42,1",
+        "nej": "41,8",
+        "avstar": "14,6",
+        "franvarande": "1,5"
+      },
+      "i_linje": 706,
+      "jamforbara": 707,
+      "andel_i_linje": "99,9"
+    },
+    "0810201628512": {
+      "parti": "M",
+      "roster": {
+        "ja": 780,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 17,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "97,7",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "2,1"
+      },
+      "i_linje": 781,
+      "jamforbara": 781,
+      "andel_i_linje": "100,0"
+    },
+    "0810852280213": {
+      "parti": "M",
+      "roster": {
+        "ja": 773,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 24,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "96,9",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "3,0"
+      },
+      "i_linje": 774,
+      "jamforbara": 774,
+      "andel_i_linje": "100,0"
+    },
+    "0819601620927": {
+      "parti": "MP",
+      "roster": {
+        "ja": 200,
+        "nej": 351,
+        "avstar": 167,
+        "franvarande": 80,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "25,1",
+        "nej": "44,0",
+        "avstar": "20,9",
+        "franvarande": "10,0"
+      },
+      "i_linje": 708,
+      "jamforbara": 718,
+      "andel_i_linje": "98,6"
+    },
+    "0822010116020": {
+      "parti": "S",
+      "roster": {
+        "ja": 97,
+        "nej": 83,
+        "avstar": 10,
+        "franvarande": 0,
+        "totalt": 190
+      },
+      "procent": {
+        "ja": "51,1",
+        "nej": "43,7",
+        "avstar": "5,3",
+        "franvarande": "0,0"
+      },
+      "i_linje": 190,
+      "jamforbara": 190,
+      "andel_i_linje": "100,0"
+    },
+    "0825441263617": {
+      "parti": "V",
+      "roster": {
+        "ja": 218,
+        "nej": 378,
+        "avstar": 157,
+        "franvarande": 45,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "27,3",
+        "nej": "47,4",
+        "avstar": "19,7",
+        "franvarande": "5,6"
+      },
+      "i_linje": 753,
+      "jamforbara": 753,
+      "andel_i_linje": "100,0"
+    },
+    "0828001951212": {
+      "parti": "KD",
+      "roster": {
+        "ja": 691,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 105,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,6",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "13,2"
+      },
+      "i_linje": 693,
+      "jamforbara": 693,
+      "andel_i_linje": "100,0"
+    },
+    "0828721176319": {
+      "parti": "M",
+      "roster": {
+        "ja": 775,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 22,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "97,1",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "2,8"
+      },
+      "i_linje": 776,
+      "jamforbara": 776,
+      "andel_i_linje": "100,0"
+    },
+    "0831039938224": {
+      "parti": "SD",
+      "roster": {
+        "ja": 752,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 33,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "94,2",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "4,1"
+      },
+      "i_linje": 765,
+      "jamforbara": 765,
+      "andel_i_linje": "100,0"
+    },
+    "0831636664429": {
+      "parti": "SD",
+      "roster": {
+        "ja": 667,
+        "nej": 6,
+        "avstar": 1,
+        "franvarande": 124,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "83,6",
+        "nej": "0,8",
+        "avstar": "0,1",
+        "franvarande": "15,5"
+      },
+      "i_linje": 674,
+      "jamforbara": 674,
+      "andel_i_linje": "100,0"
+    },
+    "0832311880029": {
+      "parti": "M",
+      "roster": {
+        "ja": 738,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 59,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "92,5",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "7,4"
+      },
+      "i_linje": 739,
+      "jamforbara": 739,
+      "andel_i_linje": "100,0"
+    },
+    "0834510274913": {
+      "parti": "M",
+      "roster": {
+        "ja": 693,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 104,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,8",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "13,0"
+      },
+      "i_linje": 694,
+      "jamforbara": 694,
+      "andel_i_linje": "100,0"
+    },
+    "0835066063627": {
+      "parti": "SD",
+      "roster": {
+        "ja": 178,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 179
+      },
+      "procent": {
+        "ja": "99,4",
+        "nej": "0,6",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 179,
+      "jamforbara": 179,
+      "andel_i_linje": "100,0"
+    },
+    "0836001490919": {
+      "parti": "C",
+      "roster": {
+        "ja": 319,
+        "nej": 240,
+        "avstar": 142,
+        "franvarande": 97,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,0",
+        "nej": "30,1",
+        "avstar": "17,8",
+        "franvarande": "12,2"
+      },
+      "i_linje": 698,
+      "jamforbara": 701,
+      "andel_i_linje": "99,6"
+    },
+    "0837394708917": {
+      "parti": "C",
+      "roster": {
+        "ja": 348,
+        "nej": 248,
+        "avstar": 128,
+        "franvarande": 74,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,6",
+        "nej": "31,1",
+        "avstar": "16,0",
+        "franvarande": "9,3"
+      },
+      "i_linje": 724,
+      "jamforbara": 724,
+      "andel_i_linje": "100,0"
+    },
+    "0838085832923": {
+      "parti": "M",
+      "roster": {
+        "ja": 716,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 81,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "89,7",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "10,2"
+      },
+      "i_linje": 717,
+      "jamforbara": 717,
+      "andel_i_linje": "100,0"
+    },
+    "083953568015": {
+      "parti": "M",
+      "roster": {
+        "ja": 797,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "99,9",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0845133742919": {
+      "parti": "KD",
+      "roster": {
+        "ja": 790,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 6,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "99,0",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "0,8"
+      },
+      "i_linje": 792,
+      "jamforbara": 792,
+      "andel_i_linje": "100,0"
+    },
+    "084624777218": {
+      "parti": "C",
+      "roster": {
+        "ja": 368,
+        "nej": 262,
+        "avstar": 153,
+        "franvarande": 15,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "46,1",
+        "nej": "32,8",
+        "avstar": "19,2",
+        "franvarande": "1,9"
+      },
+      "i_linje": 773,
+      "jamforbara": 783,
+      "andel_i_linje": "98,7"
+    },
+    "0847676507229": {
+      "parti": "C",
+      "roster": {
+        "ja": 318,
+        "nej": 227,
+        "avstar": 114,
+        "franvarande": 139,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "39,8",
+        "nej": "28,4",
+        "avstar": "14,3",
+        "franvarande": "17,4"
+      },
+      "i_linje": 658,
+      "jamforbara": 659,
+      "andel_i_linje": "99,8"
+    },
+    "0852475703226": {
+      "parti": "-",
+      "roster": {
+        "ja": 41,
+        "nej": 442,
+        "avstar": 254,
+        "franvarande": 61,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "5,1",
+        "nej": "55,4",
+        "avstar": "31,8",
+        "franvarande": "7,6"
+      },
+      "i_linje": 0,
+      "jamforbara": 0,
+      "andel_i_linje": ""
+    },
+    "0853395328224": {
+      "parti": "S",
+      "roster": {
+        "ja": 304,
+        "nej": 296,
+        "avstar": 89,
+        "franvarande": 109,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,1",
+        "nej": "37,1",
+        "avstar": "11,2",
+        "franvarande": "13,7"
+      },
+      "i_linje": 687,
+      "jamforbara": 689,
+      "andel_i_linje": "99,7"
+    },
+    "0855286184126": {
+      "parti": "S",
+      "roster": {
+        "ja": 327,
+        "nej": 313,
+        "avstar": 96,
+        "franvarande": 62,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,0",
+        "nej": "39,2",
+        "avstar": "12,0",
+        "franvarande": "7,8"
+      },
+      "i_linje": 736,
+      "jamforbara": 736,
+      "andel_i_linje": "100,0"
+    },
+    "0859909330720": {
+      "parti": "S",
+      "roster": {
+        "ja": 302,
+        "nej": 297,
+        "avstar": 91,
+        "franvarande": 108,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "37,8",
+        "nej": "37,2",
+        "avstar": "11,4",
+        "franvarande": "13,5"
+      },
+      "i_linje": 690,
+      "jamforbara": 690,
+      "andel_i_linje": "100,0"
+    },
+    "0860364634014": {
+      "parti": "S",
+      "roster": {
+        "ja": 344,
+        "nej": 337,
+        "avstar": 112,
+        "franvarande": 5,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,1",
+        "nej": "42,2",
+        "avstar": "14,0",
+        "franvarande": "0,6"
+      },
+      "i_linje": 792,
+      "jamforbara": 793,
+      "andel_i_linje": "99,9"
+    },
+    "0861521539920": {
+      "parti": "SD",
+      "roster": {
+        "ja": 505,
+        "nej": 2,
+        "avstar": 1,
+        "franvarande": 174,
+        "totalt": 682
+      },
+      "procent": {
+        "ja": "74,0",
+        "nej": "0,3",
+        "avstar": "0,1",
+        "franvarande": "25,5"
+      },
+      "i_linje": 508,
+      "jamforbara": 508,
+      "andel_i_linje": "100,0"
+    },
+    "0866055333028": {
+      "parti": "M",
+      "roster": {
+        "ja": 739,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 58,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "92,6",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "7,3"
+      },
+      "i_linje": 740,
+      "jamforbara": 740,
+      "andel_i_linje": "100,0"
+    },
+    "086684470825": {
+      "parti": "SD",
+      "roster": {
+        "ja": 731,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 54,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "91,6",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "6,8"
+      },
+      "i_linje": 744,
+      "jamforbara": 744,
+      "andel_i_linje": "100,0"
+    },
+    "0869100760228": {
+      "parti": "M",
+      "roster": {
+        "ja": 29,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 29
+      },
+      "procent": {
+        "ja": "100,0",
+        "nej": "0,0",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 29,
+      "jamforbara": 29,
+      "andel_i_linje": "100,0"
+    },
+    "0875221317013": {
+      "parti": "S",
+      "roster": {
+        "ja": 299,
+        "nej": 300,
+        "avstar": 102,
+        "franvarande": 97,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "37,5",
+        "nej": "37,6",
+        "avstar": "12,8",
+        "franvarande": "12,2"
+      },
+      "i_linje": 700,
+      "jamforbara": 701,
+      "andel_i_linje": "99,9"
+    },
+    "0877778793323": {
+      "parti": "S",
+      "roster": {
+        "ja": 287,
+        "nej": 288,
+        "avstar": 95,
+        "franvarande": 128,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "36,0",
+        "nej": "36,1",
+        "avstar": "11,9",
+        "franvarande": "16,0"
+      },
+      "i_linje": 670,
+      "jamforbara": 670,
+      "andel_i_linje": "100,0"
+    },
+    "0879782396219": {
+      "parti": "S",
+      "roster": {
+        "ja": 333,
+        "nej": 319,
+        "avstar": 98,
+        "franvarande": 48,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,7",
+        "nej": "40,0",
+        "avstar": "12,3",
+        "franvarande": "6,0"
+      },
+      "i_linje": 749,
+      "jamforbara": 750,
+      "andel_i_linje": "99,9"
+    },
+    "0880018341619": {
+      "parti": "SD",
+      "roster": {
+        "ja": 740,
+        "nej": 9,
+        "avstar": 3,
+        "franvarande": 46,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "92,7",
+        "nej": "1,1",
+        "avstar": "0,4",
+        "franvarande": "5,8"
+      },
+      "i_linje": 752,
+      "jamforbara": 752,
+      "andel_i_linje": "100,0"
+    },
+    "0880137451720": {
+      "parti": "MP",
+      "roster": {
+        "ja": 157,
+        "nej": 307,
+        "avstar": 138,
+        "franvarande": 196,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "19,7",
+        "nej": "38,5",
+        "avstar": "17,3",
+        "franvarande": "24,6"
+      },
+      "i_linje": 599,
+      "jamforbara": 602,
+      "andel_i_linje": "99,5"
+    },
+    "0888807074321": {
+      "parti": "MP",
+      "roster": {
+        "ja": 141,
+        "nej": 262,
+        "avstar": 103,
+        "franvarande": 292,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "17,7",
+        "nej": "32,8",
+        "avstar": "12,9",
+        "franvarande": "36,6"
+      },
+      "i_linje": 503,
+      "jamforbara": 506,
+      "andel_i_linje": "99,4"
+    },
+    "0890152141226": {
+      "parti": "V",
+      "roster": {
+        "ja": 189,
+        "nej": 366,
+        "avstar": 144,
+        "franvarande": 99,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "23,7",
+        "nej": "45,9",
+        "avstar": "18,0",
+        "franvarande": "12,4"
+      },
+      "i_linje": 699,
+      "jamforbara": 699,
+      "andel_i_linje": "100,0"
+    },
+    "0899169869710": {
+      "parti": "L",
+      "roster": {
+        "ja": 693,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 104,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,8",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "13,0"
+      },
+      "i_linje": 694,
+      "jamforbara": 694,
+      "andel_i_linje": "100,0"
+    },
+    "0903081277919": {
+      "parti": "C",
+      "roster": {
+        "ja": 309,
+        "nej": 233,
+        "avstar": 126,
+        "franvarande": 130,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,7",
+        "nej": "29,2",
+        "avstar": "15,8",
+        "franvarande": "16,3"
+      },
+      "i_linje": 668,
+      "jamforbara": 668,
+      "andel_i_linje": "100,0"
+    },
+    "0904448094023": {
+      "parti": "MP",
+      "roster": {
+        "ja": 215,
+        "nej": 358,
+        "avstar": 184,
+        "franvarande": 41,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "26,9",
+        "nej": "44,9",
+        "avstar": "23,1",
+        "franvarande": "5,1"
+      },
+      "i_linje": 757,
+      "jamforbara": 757,
+      "andel_i_linje": "100,0"
+    },
+    "0905254899611": {
+      "parti": "S",
+      "roster": {
+        "ja": 286,
+        "nej": 285,
+        "avstar": 85,
+        "franvarande": 142,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "35,8",
+        "nej": "35,7",
+        "avstar": "10,7",
+        "franvarande": "17,8"
+      },
+      "i_linje": 655,
+      "jamforbara": 656,
+      "andel_i_linje": "99,8"
+    },
+    "0910803550317": {
+      "parti": "S",
+      "roster": {
+        "ja": 345,
+        "nej": 338,
+        "avstar": 112,
+        "franvarande": 3,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "43,2",
+        "nej": "42,4",
+        "avstar": "14,0",
+        "franvarande": "0,4"
+      },
+      "i_linje": 794,
+      "jamforbara": 795,
+      "andel_i_linje": "99,9"
+    },
+    "0911067396229": {
+      "parti": "S",
+      "roster": {
+        "ja": 319,
+        "nej": 308,
+        "avstar": 101,
+        "franvarande": 70,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,0",
+        "nej": "38,6",
+        "avstar": "12,7",
+        "franvarande": "8,8"
+      },
+      "i_linje": 728,
+      "jamforbara": 728,
+      "andel_i_linje": "100,0"
+    },
+    "0911916463828": {
+      "parti": "S",
+      "roster": {
+        "ja": 295,
+        "nej": 280,
+        "avstar": 78,
+        "franvarande": 145,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "37,0",
+        "nej": "35,1",
+        "avstar": "9,8",
+        "franvarande": "18,2"
+      },
+      "i_linje": 653,
+      "jamforbara": 653,
+      "andel_i_linje": "100,0"
+    },
+    "091303475611": {
+      "parti": "SD",
+      "roster": {
+        "ja": 761,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 24,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "95,4",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "3,0"
+      },
+      "i_linje": 774,
+      "jamforbara": 774,
+      "andel_i_linje": "100,0"
+    },
+    "0920901966627": {
+      "parti": "V",
+      "roster": {
+        "ja": 212,
+        "nej": 375,
+        "avstar": 146,
+        "franvarande": 65,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "26,6",
+        "nej": "47,0",
+        "avstar": "18,3",
+        "franvarande": "8,1"
+      },
+      "i_linje": 732,
+      "jamforbara": 733,
+      "andel_i_linje": "99,9"
+    },
+    "0922497728524": {
+      "parti": "S",
+      "roster": {
+        "ja": 336,
+        "nej": 323,
+        "avstar": 108,
+        "franvarande": 31,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,1",
+        "nej": "40,5",
+        "avstar": "13,5",
+        "franvarande": "3,9"
+      },
+      "i_linje": 767,
+      "jamforbara": 767,
+      "andel_i_linje": "100,0"
+    },
+    "0926002991620": {
+      "parti": "SD",
+      "roster": {
+        "ja": 785,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 0,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "98,4",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "0,0"
+      },
+      "i_linje": 798,
+      "jamforbara": 798,
+      "andel_i_linje": "100,0"
+    },
+    "0926214745119": {
+      "parti": "S",
+      "roster": {
+        "ja": 303,
+        "nej": 292,
+        "avstar": 88,
+        "franvarande": 115,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,0",
+        "nej": "36,6",
+        "avstar": "11,0",
+        "franvarande": "14,4"
+      },
+      "i_linje": 682,
+      "jamforbara": 683,
+      "andel_i_linje": "99,9"
+    },
+    "0926477102420": {
+      "parti": "L",
+      "roster": {
+        "ja": 681,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 116,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "85,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "14,5"
+      },
+      "i_linje": 682,
+      "jamforbara": 682,
+      "andel_i_linje": "100,0"
+    },
+    "0930305890123": {
+      "parti": "-",
+      "roster": {
+        "ja": 781,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 4,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "97,9",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "0,5"
+      },
+      "i_linje": 76,
+      "jamforbara": 76,
+      "andel_i_linje": "100,0"
+    },
+    "0932000030511": {
+      "parti": "M",
+      "roster": {
+        "ja": 675,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 122,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "84,6",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "15,3"
+      },
+      "i_linje": 676,
+      "jamforbara": 676,
+      "andel_i_linje": "100,0"
+    },
+    "0937688366013": {
+      "parti": "S",
+      "roster": {
+        "ja": 317,
+        "nej": 306,
+        "avstar": 90,
+        "franvarande": 85,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "39,7",
+        "nej": "38,3",
+        "avstar": "11,3",
+        "franvarande": "10,7"
+      },
+      "i_linje": 711,
+      "jamforbara": 713,
+      "andel_i_linje": "99,7"
+    },
+    "0939158389321": {
+      "parti": "V",
+      "roster": {
+        "ja": 184,
+        "nej": 345,
+        "avstar": 143,
+        "franvarande": 126,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "23,1",
+        "nej": "43,2",
+        "avstar": "17,9",
+        "franvarande": "15,8"
+      },
+      "i_linje": 672,
+      "jamforbara": 672,
+      "andel_i_linje": "100,0"
+    },
+    "0940980416614": {
+      "parti": "M",
+      "roster": {
+        "ja": 706,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 91,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "88,5",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "11,4"
+      },
+      "i_linje": 707,
+      "jamforbara": 707,
+      "andel_i_linje": "100,0"
+    },
+    "094145171913": {
+      "parti": "SD",
+      "roster": {
+        "ja": 49,
+        "nej": 3,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 52
+      },
+      "procent": {
+        "ja": "94,2",
+        "nej": "5,8",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 52,
+      "jamforbara": 52,
+      "andel_i_linje": "100,0"
+    },
+    "0947134226212": {
+      "parti": "S",
+      "roster": {
+        "ja": 29,
+        "nej": 25,
+        "avstar": 4,
+        "franvarande": 22,
+        "totalt": 80
+      },
+      "procent": {
+        "ja": "36,3",
+        "nej": "31,3",
+        "avstar": "5,0",
+        "franvarande": "27,5"
+      },
+      "i_linje": 58,
+      "jamforbara": 58,
+      "andel_i_linje": "100,0"
+    },
+    "0947572086414": {
+      "parti": "C",
+      "roster": {
+        "ja": 331,
+        "nej": 246,
+        "avstar": 143,
+        "franvarande": 78,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,5",
+        "nej": "30,8",
+        "avstar": "17,9",
+        "franvarande": "9,8"
+      },
+      "i_linje": 720,
+      "jamforbara": 720,
+      "andel_i_linje": "100,0"
+    },
+    "0951905661227": {
+      "parti": "C",
+      "roster": {
+        "ja": 359,
+        "nej": 255,
+        "avstar": 151,
+        "franvarande": 33,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "45,0",
+        "nej": "32,0",
+        "avstar": "18,9",
+        "franvarande": "4,1"
+      },
+      "i_linje": 765,
+      "jamforbara": 765,
+      "andel_i_linje": "100,0"
+    },
+    "0955748436811": {
+      "parti": "SD",
+      "roster": {
+        "ja": 740,
+        "nej": 10,
+        "avstar": 3,
+        "franvarande": 45,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "92,7",
+        "nej": "1,3",
+        "avstar": "0,4",
+        "franvarande": "5,6"
+      },
+      "i_linje": 753,
+      "jamforbara": 753,
+      "andel_i_linje": "100,0"
+    },
+    "0961483563503": {
+      "parti": "V",
+      "roster": {
+        "ja": 144,
+        "nej": 279,
+        "avstar": 114,
+        "franvarande": 229,
+        "totalt": 766
+      },
+      "procent": {
+        "ja": "18,8",
+        "nej": "36,4",
+        "avstar": "14,9",
+        "franvarande": "29,9"
+      },
+      "i_linje": 529,
+      "jamforbara": 537,
+      "andel_i_linje": "98,5"
+    },
+    "0963046628824": {
+      "parti": "SD",
+      "roster": {
+        "ja": 769,
+        "nej": 10,
+        "avstar": 2,
+        "franvarande": 17,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "96,4",
+        "nej": "1,3",
+        "avstar": "0,3",
+        "franvarande": "2,1"
+      },
+      "i_linje": 781,
+      "jamforbara": 781,
+      "andel_i_linje": "100,0"
+    },
+    "0964730940415": {
+      "parti": "S",
+      "roster": {
+        "ja": 323,
+        "nej": 306,
+        "avstar": 98,
+        "franvarande": 71,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,5",
+        "nej": "38,3",
+        "avstar": "12,3",
+        "franvarande": "8,9"
+      },
+      "i_linje": 727,
+      "jamforbara": 727,
+      "andel_i_linje": "100,0"
+    },
+    "0966063008623": {
+      "parti": "SD",
+      "roster": {
+        "ja": 749,
+        "nej": 9,
+        "avstar": 3,
+        "franvarande": 37,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "93,9",
+        "nej": "1,1",
+        "avstar": "0,4",
+        "franvarande": "4,6"
+      },
+      "i_linje": 761,
+      "jamforbara": 761,
+      "andel_i_linje": "100,0"
+    },
+    "0970259744617": {
+      "parti": "M",
+      "roster": {
+        "ja": 559,
+        "nej": 0,
+        "avstar": 1,
+        "franvarande": 238,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "70,1",
+        "nej": "0,0",
+        "avstar": "0,1",
+        "franvarande": "29,8"
+      },
+      "i_linje": 559,
+      "jamforbara": 560,
+      "andel_i_linje": "99,8"
+    },
+    "0970709885516": {
+      "parti": "S",
+      "roster": {
+        "ja": 295,
+        "nej": 287,
+        "avstar": 89,
+        "franvarande": 127,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "37,0",
+        "nej": "36,0",
+        "avstar": "11,2",
+        "franvarande": "15,9"
+      },
+      "i_linje": 671,
+      "jamforbara": 671,
+      "andel_i_linje": "100,0"
+    },
+    "0972636989226": {
+      "parti": "S",
+      "roster": {
+        "ja": 303,
+        "nej": 299,
+        "avstar": 89,
+        "franvarande": 107,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "38,0",
+        "nej": "37,5",
+        "avstar": "11,2",
+        "franvarande": "13,4"
+      },
+      "i_linje": 691,
+      "jamforbara": 691,
+      "andel_i_linje": "100,0"
+    },
+    "0973350087929": {
+      "parti": "L",
+      "roster": {
+        "ja": 671,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 126,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "84,1",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "15,8"
+      },
+      "i_linje": 672,
+      "jamforbara": 672,
+      "andel_i_linje": "100,0"
+    },
+    "0973782197017": {
+      "parti": "KD",
+      "roster": {
+        "ja": 663,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 133,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "83,1",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "16,7"
+      },
+      "i_linje": 665,
+      "jamforbara": 665,
+      "andel_i_linje": "100,0"
+    },
+    "0977592683711": {
+      "parti": "KD",
+      "roster": {
+        "ja": 660,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 137,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "82,7",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "17,2"
+      },
+      "i_linje": 661,
+      "jamforbara": 661,
+      "andel_i_linje": "100,0"
+    },
+    "0980092192122": {
+      "parti": "L",
+      "roster": {
+        "ja": 693,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 104,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "86,8",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "13,0"
+      },
+      "i_linje": 694,
+      "jamforbara": 694,
+      "andel_i_linje": "100,0"
+    },
+    "098329342620": {
+      "parti": "M",
+      "roster": {
+        "ja": 720,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 77,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "90,2",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "9,6"
+      },
+      "i_linje": 721,
+      "jamforbara": 721,
+      "andel_i_linje": "100,0"
+    },
+    "0983984918111": {
+      "parti": "S",
+      "roster": {
+        "ja": 325,
+        "nej": 313,
+        "avstar": 100,
+        "franvarande": 60,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "40,7",
+        "nej": "39,2",
+        "avstar": "12,5",
+        "franvarande": "7,5"
+      },
+      "i_linje": 734,
+      "jamforbara": 738,
+      "andel_i_linje": "99,5"
+    },
+    "098412828516": {
+      "parti": "S",
+      "roster": {
+        "ja": 191,
+        "nej": 176,
+        "avstar": 31,
+        "franvarande": 400,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "23,9",
+        "nej": "22,1",
+        "avstar": "3,9",
+        "franvarande": "50,1"
+      },
+      "i_linje": 397,
+      "jamforbara": 398,
+      "andel_i_linje": "99,7"
+    },
+    "0984153507725": {
+      "parti": "M",
+      "roster": {
+        "ja": 601,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 196,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "75,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "24,6"
+      },
+      "i_linje": 602,
+      "jamforbara": 602,
+      "andel_i_linje": "100,0"
+    },
+    "0985426914829": {
+      "parti": "C",
+      "roster": {
+        "ja": 330,
+        "nej": 241,
+        "avstar": 132,
+        "franvarande": 95,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "41,4",
+        "nej": "30,2",
+        "avstar": "16,5",
+        "franvarande": "11,9"
+      },
+      "i_linje": 700,
+      "jamforbara": 703,
+      "andel_i_linje": "99,6"
+    },
+    "0985943148917": {
+      "parti": "SD",
+      "roster": {
+        "ja": 597,
+        "nej": 5,
+        "avstar": 1,
+        "franvarande": 195,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "74,8",
+        "nej": "0,6",
+        "avstar": "0,1",
+        "franvarande": "24,4"
+      },
+      "i_linje": 603,
+      "jamforbara": 603,
+      "andel_i_linje": "100,0"
+    },
+    "0986091320811": {
+      "parti": "C",
+      "roster": {
+        "ja": 335,
+        "nej": 239,
+        "avstar": 127,
+        "franvarande": 97,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "42,0",
+        "nej": "29,9",
+        "avstar": "15,9",
+        "franvarande": "12,2"
+      },
+      "i_linje": 700,
+      "jamforbara": 701,
+      "andel_i_linje": "99,9"
+    },
+    "099099202224": {
+      "parti": "L",
+      "roster": {
+        "ja": 70,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 0,
+        "totalt": 70
+      },
+      "procent": {
+        "ja": "100,0",
+        "nej": "0,0",
+        "avstar": "0,0",
+        "franvarande": "0,0"
+      },
+      "i_linje": 70,
+      "jamforbara": 70,
+      "andel_i_linje": "100,0"
+    },
+    "0992473266516": {
+      "parti": "KD",
+      "roster": {
+        "ja": 739,
+        "nej": 2,
+        "avstar": 0,
+        "franvarande": 57,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "92,6",
+        "nej": "0,3",
+        "avstar": "0,0",
+        "franvarande": "7,1"
+      },
+      "i_linje": 741,
+      "jamforbara": 741,
+      "andel_i_linje": "100,0"
+    },
+    "0992867772421": {
+      "parti": "MP",
+      "roster": {
+        "ja": 203,
+        "nej": 358,
+        "avstar": 179,
+        "franvarande": 58,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "25,4",
+        "nej": "44,9",
+        "avstar": "22,4",
+        "franvarande": "7,3"
+      },
+      "i_linje": 735,
+      "jamforbara": 740,
+      "andel_i_linje": "99,3"
+    },
+    "0999976269027": {
+      "parti": "MP",
+      "roster": {
+        "ja": 188,
+        "nej": 329,
+        "avstar": 158,
+        "franvarande": 123,
+        "totalt": 798
+      },
+      "procent": {
+        "ja": "23,6",
+        "nej": "41,2",
+        "avstar": "19,8",
+        "franvarande": "15,4"
+      },
+      "i_linje": 671,
+      "jamforbara": 675,
+      "andel_i_linje": "99,4"
+    }
+  },
+  "partier": {
+    "C": {
+      "ledamoter": 27,
+      "roster": {
+        "ja": 7955,
+        "nej": 5728,
+        "avstar": 3184,
+        "franvarande": 2285,
+        "totalt": 19152
+      },
+      "procent": {
+        "ja": "41,5",
+        "nej": "29,9",
+        "avstar": "16,6",
+        "franvarande": "11,9"
+      },
+      "i_linje": 16815,
+      "jamforbara": 16867,
+      "andel_i_linje": "99,7",
+      "enig": 761,
+      "voteringar": 798,
+      "andel_enig": "95,4"
+    },
+    "KD": {
+      "ledamoter": 20,
+      "roster": {
+        "ja": 13461,
+        "nej": 33,
+        "avstar": 1,
+        "franvarande": 1667,
+        "totalt": 15162
+      },
+      "procent": {
+        "ja": "88,8",
+        "nej": "0,2",
+        "avstar": "0,0",
+        "franvarande": "11,0"
+      },
+      "i_linje": 13494,
+      "jamforbara": 13495,
+      "andel_i_linje": "100,0",
+      "enig": 797,
+      "voteringar": 798,
+      "andel_enig": "99,9"
+    },
+    "L": {
+      "ledamoter": 18,
+      "roster": {
+        "ja": 10890,
+        "nej": 16,
+        "avstar": 0,
+        "franvarande": 1862,
+        "totalt": 12768
+      },
+      "procent": {
+        "ja": "85,3",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "14,6"
+      },
+      "i_linje": 10906,
+      "jamforbara": 10906,
+      "andel_i_linje": "100,0",
+      "enig": 798,
+      "voteringar": 798,
+      "andel_enig": "100,0"
+    },
+    "M": {
+      "ledamoter": 73,
+      "roster": {
+        "ja": 48117,
+        "nej": 66,
+        "avstar": 2,
+        "franvarande": 5289,
+        "totalt": 53474
+      },
+      "procent": {
+        "ja": "90,0",
+        "nej": "0,1",
+        "avstar": "0,0",
+        "franvarande": "9,9"
+      },
+      "i_linje": 48182,
+      "jamforbara": 48185,
+      "andel_i_linje": "100,0",
+      "enig": 795,
+      "voteringar": 798,
+      "andel_enig": "99,6"
+    },
+    "MP": {
+      "ledamoter": 20,
+      "roster": {
+        "ja": 3543,
+        "nej": 6093,
+        "avstar": 2995,
+        "franvarande": 1733,
+        "totalt": 14364
+      },
+      "procent": {
+        "ja": "24,7",
+        "nej": "42,4",
+        "avstar": "20,9",
+        "franvarande": "12,1"
+      },
+      "i_linje": 12569,
+      "jamforbara": 12631,
+      "andel_i_linje": "99,5",
+      "enig": 758,
+      "voteringar": 798,
+      "andel_enig": "95,0"
+    },
+    "S": {
+      "ledamoter": 112,
+      "roster": {
+        "ja": 33448,
+        "nej": 32673,
+        "avstar": 10397,
+        "franvarande": 8070,
+        "totalt": 84588
+      },
+      "procent": {
+        "ja": "39,5",
+        "nej": "38,6",
+        "avstar": "12,3",
+        "franvarande": "9,5"
+      },
+      "i_linje": 76424,
+      "jamforbara": 76518,
+      "andel_i_linje": "99,9",
+      "enig": 727,
+      "voteringar": 798,
+      "andel_enig": "91,1"
+    },
+    "SD": {
+      "ledamoter": 78,
+      "roster": {
+        "ja": 49891,
+        "nej": 622,
+        "avstar": 178,
+        "franvarande": 5608,
+        "totalt": 56299
+      },
+      "procent": {
+        "ja": "88,6",
+        "nej": "1,1",
+        "avstar": "0,3",
+        "franvarande": "10,0"
+      },
+      "i_linje": 50687,
+      "jamforbara": 50691,
+      "andel_i_linje": "100,0",
+      "enig": 796,
+      "voteringar": 798,
+      "andel_enig": "99,7"
+    },
+    "V": {
+      "ledamoter": 25,
+      "roster": {
+        "ja": 4180,
+        "nej": 7635,
+        "avstar": 3031,
+        "franvarande": 2444,
+        "totalt": 17290
+      },
+      "procent": {
+        "ja": "24,2",
+        "nej": "44,2",
+        "avstar": "17,5",
+        "franvarande": "14,1"
+      },
+      "i_linje": 14784,
+      "jamforbara": 14846,
+      "andel_i_linje": "99,6",
+      "enig": 759,
+      "voteringar": 798,
+      "andel_enig": "95,1"
+    }
+  }
+}

@@ -1,0 +1,1345 @@
+{
+  "rm": "2026/27",
+  "voteringar": [
+    {
+      "id": "3C26FA04-DAA4-4E03-B135-C55FD0B8567F",
+      "datum": "2026-10-15",
+      "beteckning": "1015-1",
+      "punkt": 0,
+      "avser": "frågan",
+      "rubrik": "",
+      "titel": "Omröstning: Prövning av talmannens förslag till statsminister den 15 oktober",
+      "forslag": "",
+      "dok_id": "",
+      "utfall": {
+        "C": {
+          "ja": 0,
+          "nej": 25,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "KD": {
+          "ja": 0,
+          "nej": 22,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "L": {
+          "ja": 0,
+          "nej": 19,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "M": {
+          "ja": 0,
+          "nej": 70,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 21,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "S": {
+          "ja": 99,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "SD": {
+          "ja": 0,
+          "nej": 62,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "V": {
+          "ja": 0,
+          "nej": 29,
+          "avstar": 0,
+          "franvarande": 1
+        }
+      },
+      "totalt": {
+        "ja": 99,
+        "nej": 248,
+        "avstar": 0,
+        "franvarande": 2
+      }
+    },
+    {
+      "id": "1B990602-1D92-432B-A378-E867376E0A6B",
+      "datum": "2026-11-03",
+      "beteckning": "1103-1",
+      "punkt": 0,
+      "avser": "frågan",
+      "rubrik": "",
+      "titel": "Omröstning: Prövning av talmannens förslag till statsminister den 3 november",
+      "forslag": "",
+      "dok_id": "",
+      "utfall": {
+        "C": {
+          "ja": 25,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "KD": {
+          "ja": 0,
+          "nej": 22,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "L": {
+          "ja": 0,
+          "nej": 19,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "M": {
+          "ja": 0,
+          "nej": 70,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 22,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "S": {
+          "ja": 0,
+          "nej": 99,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "SD": {
+          "ja": 0,
+          "nej": 62,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "V": {
+          "ja": 0,
+          "nej": 30,
+          "avstar": 0,
+          "franvarande": 0
+        }
+      },
+      "totalt": {
+        "ja": 25,
+        "nej": 324,
+        "avstar": 0,
+        "franvarande": 0
+      }
+    },
+    {
+      "id": "D41FD97A-5F61-4320-A5AE-B64AF39D8CBC",
+      "datum": "2026-11-04",
+      "beteckning": "FöU2",
+      "punkt": 2,
+      "avser": "sakfrågan",
+      "rubrik": "Villkor för förlängd värnplikt för tidigare yrkes- och reservofficerare",
+      "titel": "Personalförsörjning av det militära försvaret",
+      "forslag": "Riksdagen avslår motion\n\n2026/27:9 av Nooshi Dadgostar m.fl. (V).",
+      "dok_id": "HE01FöU2",
+      "utfall": {
+        "C": {
+          "ja": 25,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "KD": {
+          "ja": 19,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "L": {
+          "ja": 19,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "M": {
+          "ja": 70,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "MP": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "S": {
+          "ja": 99,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "SD": {
+          "ja": 61,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "V": {
+          "ja": 0,
+          "nej": 30,
+          "avstar": 0,
+          "franvarande": 0
+        }
+      },
+      "totalt": {
+        "ja": 315,
+        "nej": 30,
+        "avstar": 0,
+        "franvarande": 4
+      }
+    },
+    {
+      "id": "F21A5C48-FA78-4414-9602-4495A63C75DE",
+      "datum": "2026-11-04",
+      "beteckning": "KU4",
+      "punkt": 1,
+      "avser": "sakfrågan",
+      "rubrik": "Vilande förslag",
+      "titel": "Stärkt skydd för demokratin och domstolarnas oberoende (vilande grundlagsförslag)",
+      "forslag": "Riksdagen antar slutligt det vilande förslaget i bilaga 2 till lag om ändring i regeringsformen och lag om ändring i riksdagsordningen.",
+      "dok_id": "HE01KU4",
+      "utfall": {
+        "C": {
+          "ja": 25,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "KD": {
+          "ja": 19,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "L": {
+          "ja": 19,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "M": {
+          "ja": 70,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "MP": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "S": {
+          "ja": 99,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "SD": {
+          "ja": 0,
+          "nej": 61,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "V": {
+          "ja": 30,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        }
+      },
+      "totalt": {
+        "ja": 284,
+        "nej": 61,
+        "avstar": 0,
+        "franvarande": 4
+      }
+    },
+    {
+      "id": "5DE56842-83CE-4DD2-B5FF-CF4C54E1EC09",
+      "datum": "2026-11-11",
+      "beteckning": "KU6",
+      "punkt": 1,
+      "avser": "sakfrågan",
+      "rubrik": "Vilande förslag",
+      "titel": "Stärkt konstitutionell beredskap (vilande grundlagsförslag m.m.)",
+      "forslag": "Riksdagen antar slutligt det vilande förslaget i bilaga 2 till lag om ändring i regeringsformen och lag om ändring i riksdagsordningen i de delar det avser huvudbestämmelser och rubriker före huvud­bestämmelser.",
+      "dok_id": "HE01KU6",
+      "utfall": {
+        "C": {
+          "ja": 23,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "KD": {
+          "ja": 21,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "L": {
+          "ja": 19,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "M": {
+          "ja": 69,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 21,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "S": {
+          "ja": 99,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "SD": {
+          "ja": 61,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "V": {
+          "ja": 30,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        }
+      },
+      "totalt": {
+        "ja": 322,
+        "nej": 21,
+        "avstar": 0,
+        "franvarande": 6
+      }
+    },
+    {
+      "id": "E80584EC-68E4-4618-9765-34DFE3C3B525",
+      "datum": "2026-11-11",
+      "beteckning": "KU6",
+      "punkt": 3,
+      "avser": "sakfrågan",
+      "rubrik": "Ändring i en huvudbestämmelse i riksdagsordningen",
+      "titel": "Stärkt konstitutionell beredskap (vilande grundlagsförslag m.m.)",
+      "forslag": "Riksdagen antar utskottets förslag i bilaga 3 till lag om ändring i riksdagsordningen.",
+      "dok_id": "HE01KU6",
+      "utfall": {
+        "C": {
+          "ja": 23,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "KD": {
+          "ja": 21,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "L": {
+          "ja": 19,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "M": {
+          "ja": 69,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "MP": {
+          "ja": 19,
+          "nej": 1,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 99,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "SD": {
+          "ja": 61,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "V": {
+          "ja": 30,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        }
+      },
+      "totalt": {
+        "ja": 341,
+        "nej": 1,
+        "avstar": 0,
+        "franvarande": 7
+      }
+    },
+    {
+      "id": "A4FFC05D-04B4-4139-A9EB-A0ED698B0443",
+      "datum": "2026-11-11",
+      "beteckning": "KU9",
+      "punkt": 1,
+      "avser": "sakfrågan",
+      "rubrik": "Vilande förslag",
+      "titel": "En grundlagsskyddad aborträtt samt utökade möjligheter att begränsa föreningsfriheten och rätten till medborgarskap (vilande grundlagsförslag)",
+      "forslag": "Riksdagen antar slutligt det vilande förslaget i bilaga 2 till lag om ändring i regeringsformen.",
+      "dok_id": "HE01KU9",
+      "utfall": {
+        "C": {
+          "ja": 23,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "KD": {
+          "ja": 21,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "L": {
+          "ja": 19,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "M": {
+          "ja": 69,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 21,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "S": {
+          "ja": 99,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "SD": {
+          "ja": 61,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "V": {
+          "ja": 0,
+          "nej": 30,
+          "avstar": 0,
+          "franvarande": 0
+        }
+      },
+      "totalt": {
+        "ja": 292,
+        "nej": 51,
+        "avstar": 0,
+        "franvarande": 6
+      }
+    },
+    {
+      "id": "AAFED836-B59B-4B51-A085-505D44E3AE4D",
+      "datum": "2026-11-18",
+      "beteckning": "AU3",
+      "punkt": 2,
+      "avser": "sakfrågan",
+      "rubrik": "Principen om likabehandling vid myndigheters beslut",
+      "titel": "Riksrevisionens rapport om statens arbete för att motverka risker för etnisk diskriminering vid myndigheters beslut",
+      "forslag": "Riksdagen avslår motion\n\n2026/27:29 av Magnus Persson m.fl. (SD).",
+      "dok_id": "HE01AU3",
+      "utfall": {
+        "C": {
+          "ja": 23,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "KD": {
+          "ja": 21,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 68,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "MP": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 96,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "SD": {
+          "ja": 0,
+          "nej": 61,
+          "avstar": 0,
+          "franvarande": 1
+        },
+        "V": {
+          "ja": 26,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 4
+        }
+      },
+      "totalt": {
+        "ja": 271,
+        "nej": 61,
+        "avstar": 0,
+        "franvarande": 17
+      }
+    },
+    {
+      "id": "EF32EEF2-7A08-421D-80E9-487AEACBEC37",
+      "datum": "2026-11-25",
+      "beteckning": "CU2",
+      "punkt": 2,
+      "avser": "sakfrågan",
+      "rubrik": "Begrepp och kriterier i lagstiftningen",
+      "titel": "Stärkt trygghet i bostadsrätter",
+      "forslag": "Riksdagen avslår motion\n\n2026/27:34 av Hanna Lindqvist m.fl. (MP) yrkandena 1 och 5.",
+      "dok_id": "HE01CU2",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 62,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 8
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 88,
+          "nej": 1,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 55,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "V": {
+          "ja": 0,
+          "nej": 27,
+          "avstar": 0,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 264,
+        "nej": 48,
+        "avstar": 0,
+        "franvarande": 37
+      }
+    },
+    {
+      "id": "97AF6351-33EC-4C97-A33E-E94E81C4D690",
+      "datum": "2026-11-25",
+      "beteckning": "CU2",
+      "punkt": 3,
+      "avser": "sakfrågan",
+      "rubrik": "Lagstiftningens framtida utformning i övrigt m.m.",
+      "titel": "Stärkt trygghet i bostadsrätter",
+      "forslag": "Riksdagen avslår motion\n\n2026/27:34 av Hanna Lindqvist m.fl. (MP) yrkandena 2-4.",
+      "dok_id": "HE01CU2",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 89,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 53,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 9
+        },
+        "V": {
+          "ja": 27,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 291,
+        "nej": 20,
+        "avstar": 0,
+        "franvarande": 38
+      }
+    },
+    {
+      "id": "F6B74393-2B7F-47FD-A3D7-4ED641E6776B",
+      "datum": "2026-11-25",
+      "beteckning": "JuU9",
+      "punkt": 2,
+      "avser": "sakfrågan",
+      "rubrik": "Skydd och stöd till offer för människohandel",
+      "titel": "Ett nytt brott och andra åtgärder mot människohandel",
+      "forslag": "Riksdagen avslår motion\n\n2026/27:27 av Carina Örgård m.fl. (V) yrkande 1.",
+      "dok_id": "HE01JuU9",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 89,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 55,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "V": {
+          "ja": 0,
+          "nej": 26,
+          "avstar": 0,
+          "franvarande": 4
+        }
+      },
+      "totalt": {
+        "ja": 266,
+        "nej": 46,
+        "avstar": 0,
+        "franvarande": 37
+      }
+    },
+    {
+      "id": "CB04DA35-9E17-4158-8EE6-D59BDE67D402",
+      "datum": "2026-11-25",
+      "beteckning": "JuU9",
+      "punkt": 3,
+      "avser": "sakfrågan",
+      "rubrik": "Nationell kontaktpunkt enligt direktivet",
+      "titel": "Ett nytt brott och andra åtgärder mot människohandel",
+      "forslag": "Riksdagen avslår motionerna\n\n2026/27:22 av Alexander Christiansson m.fl. (SD) och\n\n2026/27:27 av Carina Örgård m.fl. (V) yrkande 2.",
+      "dok_id": "HE01JuU9",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 0,
+          "avstar": 20,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 89,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 0,
+          "nej": 54,
+          "avstar": 1,
+          "franvarande": 7
+        },
+        "V": {
+          "ja": 1,
+          "nej": 0,
+          "avstar": 26,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 212,
+        "nej": 54,
+        "avstar": 47,
+        "franvarande": 36
+      }
+    },
+    {
+      "id": "B4397699-5B2D-4585-8107-059508F80F7B",
+      "datum": "2026-11-25",
+      "beteckning": "KrU3",
+      "punkt": 2,
+      "avser": "sakfrågan",
+      "rubrik": "Framtida finansiering av svensk film",
+      "titel": "Ny politisk inriktning för ett starkare filmland",
+      "forslag": "Riksdagen avslår motion\n\n2026/27:35 av Leila Ali Elmi m.fl. (MP) yrkandena 1-3.",
+      "dok_id": "HE01KrU3",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 89,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 55,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "V": {
+          "ja": 3,
+          "nej": 1,
+          "avstar": 23,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 269,
+        "nej": 21,
+        "avstar": 23,
+        "franvarande": 36
+      }
+    },
+    {
+      "id": "91EBF5B0-E95C-42DB-A2F4-499E158A98E9",
+      "datum": "2026-11-25",
+      "beteckning": "KrU3",
+      "punkt": 3,
+      "avser": "sakfrågan",
+      "rubrik": "Stödgivning till film",
+      "titel": "Ny politisk inriktning för ett starkare filmland",
+      "forslag": "Riksdagen avslår motion\n\n2026/27:35 av Leila Ali Elmi m.fl. (MP) yrkande 5.",
+      "dok_id": "HE01KrU3",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 89,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 55,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "V": {
+          "ja": 1,
+          "nej": 0,
+          "avstar": 26,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 267,
+        "nej": 20,
+        "avstar": 26,
+        "franvarande": 36
+      }
+    },
+    {
+      "id": "68DF2A4B-1362-4317-91C9-93DB45371F2D",
+      "datum": "2026-11-25",
+      "beteckning": "SoU3",
+      "punkt": 2,
+      "avser": "sakfrågan",
+      "rubrik": "Förtydligande av lagen",
+      "titel": "En förändrad abortlag",
+      "forslag": "Riksdagen ställer sig bakom det som utskottet anför om förtydligande av lagen och tillkännager detta för regeringen.\nDärmed bifaller riksdagen delvis motionerna\n\n2025/26:4196 av Karin Rågsjö m.fl. (V),\n\n2025/26:4198 av Nils Seye Larsen m.fl. (MP) yrkande 1 och\n\n2026/27:14 av Christofer Bergenblock och Helena Vilhelmsson (båda C) yrkande 2.",
+      "dok_id": "HE01SoU3",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 0,
+          "nej": 17,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 0,
+          "nej": 62,
+          "avstar": 1,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 18,
+          "nej": 1,
+          "avstar": 1,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 89,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 1,
+          "nej": 54,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "V": {
+          "ja": 26,
+          "nej": 1,
+          "avstar": 0,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 156,
+        "nej": 155,
+        "avstar": 2,
+        "franvarande": 36
+      }
+    },
+    {
+      "id": "198C54F6-8324-4E75-8447-EF6473E66A9A",
+      "datum": "2026-11-25",
+      "beteckning": "SoU3",
+      "punkt": 3,
+      "avser": "sakfrågan",
+      "rubrik": "Utländska kvinnors rätt till abort",
+      "titel": "En förändrad abortlag",
+      "forslag": "Riksdagen ställer sig bakom det som utskottet anför om utländska kvinnors rätt till abort och tillkännager detta för regeringen.\nDärmed bifaller riksdagen motion\n\n2026/27:14 av Christofer Bergenblock och Helena Vilhelmsson (båda C) yrkande 1.",
+      "dok_id": "HE01SoU3",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 0,
+          "nej": 17,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 0,
+          "nej": 63,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 89,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 0,
+          "nej": 55,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "V": {
+          "ja": 27,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 158,
+        "nej": 155,
+        "avstar": 0,
+        "franvarande": 36
+      }
+    },
+    {
+      "id": "7FB43D2B-8153-4CCF-A955-C34FE9CC5AFC",
+      "datum": "2026-11-30",
+      "beteckning": "1130-1",
+      "punkt": 0,
+      "avser": "frågan",
+      "rubrik": "",
+      "titel": "Omröstning: Prövning av talmannens förslag till statsminister den 30 november",
+      "forslag": "",
+      "dok_id": "",
+      "utfall": {
+        "C": {
+          "ja": 16,
+          "nej": 7,
+          "avstar": 2,
+          "franvarande": 0
+        },
+        "KD": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "L": {
+          "ja": 19,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "M": {
+          "ja": 70,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 22,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "S": {
+          "ja": 0,
+          "nej": 99,
+          "avstar": 0,
+          "franvarande": 0
+        },
+        "SD": {
+          "ja": 0,
+          "nej": 0,
+          "avstar": 61,
+          "franvarande": 1
+        },
+        "V": {
+          "ja": 0,
+          "nej": 30,
+          "avstar": 0,
+          "franvarande": 0
+        }
+      },
+      "totalt": {
+        "ja": 127,
+        "nej": 158,
+        "avstar": 63,
+        "franvarande": 1
+      }
+    },
+    {
+      "id": "B3B9CE2C-AA2A-4C52-847C-362DB4C7A6C8",
+      "datum": "2026-12-02",
+      "beteckning": "UFöU1",
+      "punkt": 2,
+      "avser": "sakfrågan",
+      "rubrik": "Överlåtelse av vissa förvaltningsuppgifter till Nato inom ramen för Natos framskjutna närvaro i Finland",
+      "titel": "Svenskt bidrag till Natos avskräckning och försvar under 2027",
+      "forslag": "Riksdagen beslutar att under 2027 överlåta vissa förvaltningsuppgifter till Nato. De förvaltningsuppgifter som överlåts innebär att Nato, inom ramen för Natos framskjutna närvaro i Finland och i enlighet med internationell rätt, på svenskt territorium får vidta militära försvars­åtgärder för att hindra kränkningar av svenskt och allierades territorium och möta väpnade angrepp mot Sverige och allierade.\nDärmed bifaller riksdagen proposition 2026/27:6 punkt 2.",
+      "dok_id": "HE01UFöU1",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 19,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 89,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 54,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 8
+        },
+        "V": {
+          "ja": 26,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 4
+        }
+      },
+      "totalt": {
+        "ja": 310,
+        "nej": 0,
+        "avstar": 0,
+        "franvarande": 39
+      }
+    },
+    {
+      "id": "2B4AFFA3-88C7-40FE-8A41-2FF843F04239",
+      "datum": "2026-12-09",
+      "beteckning": "FiU1",
+      "punkt": 1,
+      "avser": "sakfrågan",
+      "rubrik": "Riktlinjerna för den ekonomiska politiken och budgetpolitiken",
+      "titel": "Statens budget 2027 – Rambeslutet",
+      "forslag": "Riksdagen godkänner de riktlinjer för den ekonomiska politiken och budgetpolitiken som regeringen föreslår.\nDärmed bifaller riksdagen proposition 2026/27:1 finansplanen punkt 1 och avslår motionerna\n\n2026/27:2924 av Jimmie Åkesson (SD) yrkande 1,\n\n2026/27:2926 av Nooshi Dadgostar m.fl. (V) yrkandena 1, 8-24, 28-36 och 39-42,\n\n2026/27:2940 av Amanda Lind m.fl. (MP) yrkandena 1, 5 och 7,\n\n2026/27:2942 av Magdalena Andersson m.fl. (S) yrkande 1,\n\n2026/27:2977 av Emma Nohrén m.fl. (MP) yrkande 3 och\n\n2026/27:2981 av Mattias Karlsson m.fl. (M, KD, L) yrkande 1.",
+      "dok_id": "HE01FiU1",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 16,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 0,
+          "nej": 89,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 54,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 8
+        },
+        "V": {
+          "ja": 0,
+          "nej": 27,
+          "avstar": 0,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 175,
+        "nej": 136,
+        "avstar": 0,
+        "franvarande": 38
+      }
+    },
+    {
+      "id": "D4FE171F-0762-4773-BD03-D1FB4BAD243E",
+      "datum": "2026-12-09",
+      "beteckning": "FiU1",
+      "punkt": 2,
+      "avser": "sakfrågan",
+      "rubrik": "Rambeslutet - utgiftstak, utgiftsramar och inkomsterna i statens budget",
+      "titel": "Statens budget 2027 – Rambeslutet",
+      "forslag": "a) Utgiftstak för staten 2029\nRiksdagen fastställer utgiftstaket för staten, inklusive ålderspensionssystemet vid sidan av statens budget till 2 105 miljarder kronor för 2029.\nDärmed bifaller riksdagen proposition 2026/27:1 finansplanen punkt 2 och avslår motion\n\n2026/27:2926 av Nooshi Dadgostar m.fl. (V) yrkande 2.\n\nb) Utgiftsramar för utgiftsområdena 2027\nRiksdagen beslutar om fördelning av utgifter på utgiftsområden för 2027 enligt utskottets förslag i bilaga 4.\nDärmed bifaller riksdagen delvis proposition 2026/27:1 finansplanen punkt 5 och motionerna\n\n2026/27:2924 av Jimmie Åkesson (SD) yrkande 2,\n\n2026/27:2926 av Nooshi Dadgostar m.fl. (V) yrkande 5,\n\n2026/27:2940 av Amanda Lind m.fl. (MP) yrkande 2,\n\n2026/27:2942 av Magdalena Andersson m.fl. (S) yrkande 4 och\n\n2026/27:2981 av Mattias Karlsson m.fl. (M, KD, L) yrkande 2.\n\nc) Övriga utgifter i statens budget 2027\nRiksdagen godkänner beräkningen av förändringen av anslagsbehållningar, Riksgäldskontorets nettoutlåning och den kassamässiga korrigeringen för 2027 enligt regeringens förslag.\nDärmed bifaller riksdagen proposition 2026/27:1 finansplanen punkterna 6, 10 och 11.\n\nd) Beräkningen av inkomster i statens budget 2027\nRiksdagen godkänner beräkningen av inkomster i statens budget för 2027 enligt utskottets förslag i bilaga 4.\nDärmed bifaller riksdagen delvis proposition 2026/27:1 finansplanen punkt 3 och motionerna\n\n2026/27:2924 av Jimmie Åkesson (SD) yrkande 4 i denna del,\n\n2026/27:2940 av Amanda Lind m.fl. (MP) yrkande 3 i denna del,\n\n2026/27:2942 av Magdalena Andersson m.fl. (S) yrkande 2 i denna del och\n\n2026/27:2981 av Mattias Karlsson m.fl. (M, KD, L) yrkande 4 i denna del och\n\navslår motion\n\n2026/27:2926 av Nooshi Dadgostar m.fl. (V) yrkande 3 i denna del.\n\ne) Ändringar i skatte- och avgiftsregler i proposition 2026/27:1\nRiksdagen antar regeringens förslag till lag om ändring i inkomstskattelagen (1999:1229).\nDärmed bifaller riksdagen proposition 2026/27:1 finansplanen punkt 15 och avslår motionerna\n\n2026/27:2924 av Jimmie Åkesson (SD) yrkande 4 i denna del,\n\n2026/27:2926 av Nooshi Dadgostar m.fl. (V) yrkandena 3 i denna del, 43 och 44,\n\n2026/27:2940 av Amanda Lind m.fl. (MP) yrkande 3 i denna del,\n\n2026/27:2942 av Magdalena Andersson m.fl. (S) yrkandena 2 i denna del och 7-9 samt\n\n2026/27:2981 av Mattias Karlsson m.fl. (M, KD, L) yrkandena 4 i denna del, 6, 7 och 9-16.\n\nf) Nedsättning av skatten på jordbruksdiesel\nRiksdagen antar utskottets förslag i bilaga 8 till\n1. lag om ändring i lagen (1994:1776) om skatt på energi (punkt 1),\n2. lag om ändring i lagen (1994:1776) om skatt på energi (punkt 2),\n3. lag om ändring i lagen (2025:1359) om ändring i lagen (1994:1776) om skatt på energi (punkt 3).\nDärmed bifaller riksdagen motionerna\n\n2026/27:2942 av Magdalena Andersson m.fl. (S) yrkande 6 och\n\n2026/27:2981 av Mattias Karlsson m.fl. (M, KD, L) yrkande 8.\n\ng) Ålderspensionssystemets utgifter 2027\nRiksdagen godkänner beräkningen av utgifterna för ålderspensionssystemet vid sidan av statens budget för 2027 enligt regeringens förslag.\nDärmed bifaller riksdagen proposition 2026/27:1 finansplanen punkt 7.\n\nh) Preliminära utgiftsramar och beräkningar av inkomster i statens budget 2028 och 2029\nRiksdagen godkänner preliminära utgiftsramar och preliminära beräkningar av inkomster i statens budget för 2028 och 2029 som riktlinje för regeringens budgetarbete enligt regeringens förslag.\nDärmed bifaller riksdagen proposition 2026/27:1 finansplanen punkterna 4 och 8 samt avslår motionerna\n\n2026/27:2924 av Jimmie Åkesson (SD) yrkandena 3 och 5,\n\n2026/27:2926 av Nooshi Dadgostar m.fl. (V) yrkandena 4 och 6,\n\n2026/27:2942 av Magdalena Andersson m.fl. (S) yrkandena 3 och 5,\n\n2026/27:2951 av Thomas Ragnarsson m.fl. (M, KD, L) yrkandena 2, 5-8, 11 och 12,\n\n2026/27:2952 av Viktor Wärnick m.fl. (M, KD, L) yrkandena 2 och 3,\n\n2026/27:2953 av Fredrik Ahlstedt m.fl. (M, KD, L),\n\n2026/27:2954 av Jörgen Berglund m.fl. (M, KD, L),\n\n2026/27:2955 av Fredrik Ahlstedt m.fl. (M, KD, L),\n\n2026/27:2956 av Mikael Damsgaard m.fl. (M, KD, L) yrkandena 2-9,\n\n2026/27:2957 av Boriana Åberg m.fl. (M, KD, L) yrkandena 2-5,\n\n2026/27:2958 av Edward Riedl m.fl. (M, KD, L) yrkandena 2 och 3,\n\n2026/27:2959 av Mats Green m.fl. (M, KD, L),\n\n2026/27:2960 av Jesper Skalberg Karlsson m.fl. (M, KD, L) yrkande 3,\n\n2026/27:2961 av Jesper Skalberg Karlsson m.fl. (M, KD, L) yrkandena 2, 3 och 6,\n\n2026/27:2962 av Oskar Svärd m.fl. (M, KD, L) yrkandena 2-6,\n\n2026/27:2963 av Oskar Svärd m.fl. (M, KD, L) yrkandena 2-6 och 8,\n\n2026/27:2964 av David Josefsson m.fl. (M, KD, L),\n\n2026/27:2965 av Kristina Axén Olin m.fl. (M, KD, L) yrkandena 5 och 6,\n\n2026/27:2966 av Maria Stockhaus m.fl. (M, KD, L) yrkandena 2 och 3,\n\n2026/27:2967 av Josefin Malmqvist m.fl. (M, KD, L) yrkandena 2-8,\n\n2026/27:2968 av Josefin Malmqvist m.fl. (M, KD, L),\n\n2026/27:2969 av Oliver Rosengren m.fl. (M, KD, L) yrkandena 2-4,\n\n2026/27:2970 av Oliver Rosengren m.fl. (M, KD, L),\n\n2026/27:2971 av Viktor Wärnick m.fl. (M, KD, L),\n\n2026/27:2972 av Viktor Wärnick m.fl. (M, KD, L) och\n\n2026/27:2981 av Mattias Karlsson m.fl. (M, KD, L) yrkandena 3 och 5.",
+      "dok_id": "HE01FiU1",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 0,
+          "nej": 89,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 54,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 8
+        },
+        "V": {
+          "ja": 0,
+          "nej": 27,
+          "avstar": 0,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 176,
+        "nej": 136,
+        "avstar": 0,
+        "franvarande": 37
+      }
+    }
+  ]
+}
