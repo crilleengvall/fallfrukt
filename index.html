@@ -5,32 +5,50 @@ description: Fallfrukt ställer vad politiker sagt mot hur de röstat i riksdage
 ---
 {%- assign senaste = site.granskningar | sort: "date" | reverse -%}
 <div class="start">
-  <section class="intro" aria-labelledby="start-rubrik">
-    <h1 id="start-rubrik">Ord mot handling</h1>
-    <p class="ingress">Ord är lätta att slipa. En röst i riksdagen går inte att ta tillbaka. Fallfrukt ställer vad politiker har sagt mot hur de faktiskt har röstat, med samma metod för alla partier och med källa till varje uppgift.</p>
-    <ul class="metod">
-      <li><span class="markor markor--lov" aria-hidden="true"></span><strong>Löv</strong> är det som sägs: uttalanden, löften och debattinlägg, med länk till källan.</li>
-      <li><span class="markor markor--frukt" aria-hidden="true"></span><strong>Frukt</strong> är det som görs: röster i riksdagen, hämtade direkt ur riksdagens öppna data.</li>
-      <li><span class="markor markor--omdome" aria-hidden="true"></span><strong>Bedömningen</strong> står för sig, skild från fakta och med motivering.</li>
-    </ul>
+  {%- assign antal_vot = 0 %}{% for par in site.data.voteringar %}{% assign antal_vot = antal_vot | plus: par[1].voteringar.size %}{% endfor %}
+  {%- assign antal_led = site.data.ledamoter | where: "tjanstgor", true | size %}
+  <section class="hero" aria-labelledby="start-rubrik">
+    <div class="hero__text">
+      <p class="overrubrik overrubrik--stor">Ord mot handling i svensk politik</p>
+      <h1 id="start-rubrik" class="hero__rubrik">Löften faller. Röster står kvar.</h1>
+      <p class="ingress">Fallfrukt ställer vad politiker har sagt mot hur de faktiskt har röstat i riksdagen. Samma metod för alla partier, källa till varje uppgift.</p>
+      <dl class="fakta fakta--tal">
+        <div><dt>Granskningar</dt><dd>{{ site.granskningar.size }}</dd></div>
+        <div><dt>Voteringar</dt><dd>{{ antal_vot }}</dd></div>
+        <div><dt>Ledamöter</dt><dd>{{ antal_led }}</dd></div>
+      </dl>
+      <p class="knapprad">
+        {%- if senaste.size > 0 %}<a class="knapp" href="{{ senaste.first.url | relative_url | escape }}">{% include ikon.html namn="pil" %}Senaste granskningen</a>{% endif %}
+        <a class="knapp knapp--lank" href="{{ '/om/' | relative_url }}">Så granskar vi</a>
+      </p>
+    </div>
+    <img class="hero__bild" src="{{ '/assets/img/valv.svg' | relative_url }}" width="520" height="659" alt="">
   </section>
 
   <section aria-labelledby="senaste-rubrik">
-    <h2 id="senaste-rubrik">Senaste granskningarna</h2>
+    <div class="sektionsrubrik"><h2 id="senaste-rubrik">Senaste granskningarna</h2><a href="{{ '/granskningar/' | relative_url }}">Alla granskningar</a></div>
     {%- if senaste.size > 0 %}
     {% assign urval = senaste | slice: 0, 6 %}
     {% include granskningslista.html lista=urval %}
-    <p><a href="{{ '/granskningar/' | relative_url }}">Alla granskningar</a></p>
     {%- else %}
     <p>Inga granskningar är publicerade ännu.</p>
     {%- endif %}
   </section>
 
+  <section aria-labelledby="metod-rubrik">
+    <h2 id="metod-rubrik" class="visuellt-dold">Så fungerar granskningarna</h2>
+    <ul class="metod">
+      <li class="metod__steg metod__steg--sagt">{% include ikon.html namn="sagt" %}<h3>Det som sägs</h3><p>Uttalanden, löften och debattinlägg. Alltid med datum, sammanhang och länk till källan.</p></li>
+      <li class="metod__steg metod__steg--gjort">{% include ikon.html namn="gjort" %}<h3>Det som görs</h3><p>Röster i riksdagen, direkt ur riksdagens öppna data, med vad ett ja eller nej innebar i sak.</p></li>
+      <li class="metod__steg metod__steg--bedomning">{% include ikon.html namn="bedomning" %}<h3>Bedömningen, för sig</h3><p>Vårt omdöme står alltid för sig, skilt från fakta och med motivering.</p></li>
+    </ul>
+  </section>
+
   <section aria-labelledby="fragor-rubrik">
     <h2 id="fragor-rubrik">Sakfrågor</h2>
-    <ul class="lanklista">
+    <ul class="partilankar">
     {%- for f in site.fragor %}
-      <li><a href="{{ f.url | relative_url | escape }}">{{ f.title | escape }}</a>{% if f.exempel %} <span class="forklaring-inline">(exempel)</span>{% endif %}</li>
+      <li><a href="{{ f.url | relative_url | escape }}"><span>{{ f.title | escape }}</span>{% if f.exempel %}<span class="partilankar__kod">Exempel</span>{% endif %}</a></li>
     {%- endfor %}
     </ul>
   </section>
@@ -40,7 +58,7 @@ description: Fallfrukt ställer vad politiker sagt mot hur de röstat i riksdage
     <ul class="partilankar">
     {%- assign partier = site.data.partier | sort: "namn" %}
     {%- for p in partier %}{% assign antal = site.data.ledamoter | where: "parti", p.kod | where: "tjanstgor", true | size %}{% if antal > 0 and p.kod != "-" %}
-      <li><a href="{{ '/parti/' | append: p.slug | append: '/' | relative_url | escape }}"><span class="partilankar__kod">{{ p.kod | escape }}</span> {{ p.namn | escape }}</a></li>
+      <li><a href="{{ '/parti/' | append: p.slug | append: '/' | relative_url | escape }}"><span>{{ p.namn | escape }}</span><span class="partilankar__kod">{{ p.kod | escape }}</span></a></li>
     {%- endif %}{% endfor %}
     </ul>
     <p><a href="{{ '/ledamoter/' | relative_url }}">Alla ledamöter</a></p>

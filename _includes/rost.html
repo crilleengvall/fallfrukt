@@ -1,7 +1,7 @@
 {%- case include.rost -%}
-{%- when "Ja" -%}<span class="rost rost--ja">Ja</span>
-{%- when "Nej" -%}<span class="rost rost--nej">Nej</span>
-{%- when "Avstår" -%}<span class="rost rost--avstar">Avstår</span>
+{%- when "Ja" -%}<span class="rost rost--ja">{% include ikon.html namn="ja" %}Ja</span>
+{%- when "Nej" -%}<span class="rost rost--nej">{% include ikon.html namn="nej" %}Nej</span>
+{%- when "Avstår" -%}<span class="rost rost--avstar">{% include ikon.html namn="avstar" %}Avstår</span>
 {%- when "Frånvarande" -%}<span class="rost rost--franvarande">Frånvarande</span>
 {%- else -%}–
 {%- endcase -%}

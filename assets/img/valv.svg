@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b5ca8"/><stop offset="0.45" stop-color="#4a6dba"/></linearGradient>
+    <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe5f5"/><stop offset="1" stop-color="#a9cbe6"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0.72" stop-color="#102826" stop-opacity="0"/><stop offset="0.97" stop-color="#102826" stop-opacity="1"/></linearGradient>
+    <clipPath id="open"><path d="M120 760V300a200 200 0 0 1 400 0v460z"/></clipPath>
+    <clipPath id="crown"><path d="M232 452c-18-22-10-56 18-64 2-32 36-52 66-42 18-24 60-20 72 6 30 0 50 28 40 56 18 20 10 54-18 60-14 20-48 22-66 8-20 16-56 14-68-2-24 6-42-4-44-22z"/></clipPath>
+  </defs>
+  <path d="M40 760V300a260 260 0 0 1 520 0v460z" fill="#9cc47a"/>
+  <path d="M40 760V300a260 260 0 0 1 130-225.2L320 100a200 200 0 0 0-200 200v460z" fill="#cfdb8c"/>
+  <g clip-path="url(#open)">
+    <rect x="100" y="80" width="440" height="700" fill="url(#sky)"/>
+    <path d="M340 236c26 0 40-14 66-18 24-4 38 8 62 5 26-3 40-18 60-22v35z" fill="#f5f9fc"/>
+    <path d="M120 350c60-40 130-38 190-10 50 24 100 40 150 34 26-3 46-12 60-20v406H120z" fill="url(#haze)"/>
+    <path d="M120 410c24-14 50-16 76-8 26 8 46 8 70 2 30-8 58-4 82 10 22 12 48 14 74 12v28H120z" fill="#f5f9fc"/>
+    <path d="M286 196l8 6 8-6M318 176l6 5 6-5" fill="none" stroke="#2d4b8f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M120 498c40-14 84-22 128-14 44 8 78 16 120 8 50-10 102-22 152-14v282H120z" fill="#8db59a"/>
+    <path d="M120 548c54-10 110-12 168-2 64 11 116 14 176 2 22-4 40-8 56-8v220H120z" fill="#4f805e"/>
+    <ellipse cx="338" cy="555" rx="64" ry="7" fill="#3e6b4e"/>
+    <path d="M322 558c4-28 6-58 3-92h14c-3 34-1 64 6 92z" fill="#3b2a1f"/>
+    <path d="M331 494c10-12 22-22 38-30l4 6c-14 8-26 18-35 30z M330 506c-10-10-22-18-36-22l-2 6c13 4 24 12 33 21z" fill="#3b2a1f"/>
+    <path d="M232 452c-18-22-10-56 18-64 2-32 36-52 66-42 18-24 60-20 72 6 30 0 50 28 40 56 18 20 10 54-18 60-14 20-48 22-66 8-20 16-56 14-68-2-24 6-42-4-44-22z" fill="#62a26f"/>
+    <g clip-path="url(#crown)">
+      <path transform="translate(18 24)" d="M232 452c-18-22-10-56 18-64 2-32 36-52 66-42 18-24 60-20 72 6 30 0 50 28 40 56 18 20 10 54-18 60-14 20-48 22-66 8-20 16-56 14-68-2-24 6-42-4-44-22z" fill="#3f7a52"/>
+      <path transform="translate(42 58)" d="M232 452c-18-22-10-56 18-64 2-32 36-52 66-42 18-24 60-20 72 6 30 0 50 28 40 56 18 20 10 54-18 60-14 20-48 22-66 8-20 16-56 14-68-2-24 6-42-4-44-22z" fill="#2e6142"/>
+    </g>
+    <path d="M120 620c70-18 150-16 230-4 60 9 120 8 170-4v148H120z" fill="#2d5b4b"/>
+    <path d="M120 676c90-12 180-8 260 2 50 6 100 4 140-4v86H120z" fill="#1c403c"/>
+  </g>
+  <rect width="600" height="760" fill="url(#fade)"/>
+</svg>

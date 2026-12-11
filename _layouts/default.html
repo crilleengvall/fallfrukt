@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1917">
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
 {% seo %}
@@ -15,7 +16,7 @@
 <a class="hoppa" href="#innehall">Hoppa till innehållet</a>
 <header class="sidhuvud">
   <div class="ram sidhuvud__inre">
-    <a class="logga" href="{{ '/' | relative_url }}"><span class="logga__frukt" aria-hidden="true"></span>Fallfrukt</a>
+    <a class="logga" href="{{ '/' | relative_url }}">{% include logga.html %}Fallfrukt</a>
     <nav aria-label="Huvudmeny">
       <ul class="meny">
         <li><a href="{{ '/granskningar/' | relative_url }}"{% if page.url contains '/granskning' %} aria-current="page"{% endif %}>Granskningar</a></li>

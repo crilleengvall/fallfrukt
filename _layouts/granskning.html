@@ -5,7 +5,8 @@ layout: default
 {%- assign b = site.data.bedomningar[page.bedomning] -%}
 <article class="granskning">
   {% include exempel.html sida=page %}
-  <header class="sidrubrik">
+  <header class="sidrubrik sidrubrik--bild">
+    <div class="sidrubrik__text">
     <p class="overrubrik">{% if page.typ == "omsvangning" %}Omsvängning{% else %}Granskning{% endif %}</p>
     <h1>{{ page.title | escape }}</h1>
     <dl class="fakta">
@@ -14,22 +15,26 @@ layout: default
       <div><dt>Sakfråga</dt><dd><a href="{{ f.url | relative_url | escape }}">{{ f.title | escape }}</a></dd></div>{% endif %}
       <div><dt>Publicerad</dt><dd><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time></dd></div>
     </dl>
+    </div>
+    <img class="sidrubrik__bild" src="{{ '/assets/img/valv.svg' | relative_url }}" width="300" height="380" alt="">
   </header>
 
   <section aria-labelledby="fakta-rubrik">
     <h2 id="fakta-rubrik">Fakta: vad som sades och vad som gjordes</h2>
-    <p class="teckenforklaring"><span class="markor markor--lov" aria-hidden="true"></span> Sagt (uttalande) <span class="markor markor--frukt" aria-hidden="true"></span> Gjort (handling)</p>
+    <p class="teckenforklaring"><span class="teckenforklaring__sagt">{% include ikon.html namn="sagt" %}Sagt: uttalanden</span> <span class="teckenforklaring__gjort">{% include ikon.html namn="gjort" %}Gjort: handlingar</span></p>
     <ol class="tidslinje">
     {%- for e in page.tidslinje %}
       {%- if e.slag == "uttalande" %}
-      <li class="tidslinje__steg tidslinje__steg--lov">
+      <li class="tidslinje__steg tidslinje__steg--sagt">
+        <span class="tidslinje__ikon" aria-hidden="true">{% include ikon.html namn="sagt" %}</span>
         <p class="tidslinje__meta"><span class="tidslinje__slag">Sagt</span> <time datetime="{{ e.datum }}">{{ e.datum }}</time>{% if e.sammanhang %} · {{ e.sammanhang | escape }}{% endif %}</p>
         <blockquote class="citat"><p>{{ e.citat | escape | newline_to_br }}</p></blockquote>
         <p class="kalla">Källa: <a href="{{ e.kalla_url | escape }}">{% if e.kalla_namn %}{{ e.kalla_namn | escape }}{% else %}{{ e.kalla_url | escape }}{% endif %}</a></p>
       </li>
       {%- else %}
       {%- assign v = e.votering %}
-      <li class="tidslinje__steg tidslinje__steg--frukt">
+      <li class="tidslinje__steg tidslinje__steg--gjort">
+        <span class="tidslinje__ikon" aria-hidden="true">{% include ikon.html namn="gjort" %}</span>
         <p class="tidslinje__meta"><span class="tidslinje__slag">Gjort</span> <time datetime="{{ e.datum }}">{{ e.datum }}</time>{% if v %} · Votering i riksdagen{% endif %}</p>
         {%- if v %}
         <p class="handling__rubrik"><a href="{{ e.url | relative_url | escape }}">{{ v.rubrik | default: v.titel | escape }}</a> <span class="beteckning">{{ v.rm | escape }}:{{ v.beteckning | escape }}{% if v.punkt > 0 %}, punkt {{ v.punkt }}{% endif %}</span></p>
