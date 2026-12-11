@@ -3,8 +3,46 @@ layout: default
 title: Ord mot handling i svensk politik
 description: Fallfrukt ställer vad politiker sagt mot hur de röstat i riksdagen. Samma metod för alla partier, med källa till varje uppgift.
 ---
-<article class="sida">
-  <h1>Ord mot handling</h1>
-  <p class="ingress">Ord är lätta att slipa. Röster i riksdagen går inte att ta tillbaka. Fallfrukt ställer vad politiker sagt mot hur de faktiskt röstat, med samma metod för alla partier och med källa till varje uppgift.</p>
-  <p>Startsidan byggs ut i nästa steg. Så länge kan du bläddra bland <a href="{{ '/ledamoter/' | relative_url }}">ledamöterna</a> och <a href="{{ '/partier/' | relative_url }}">partierna</a>.</p>
-</article>
+{%- assign senaste = site.granskningar | sort: "date" | reverse -%}
+<div class="start">
+  <section class="intro" aria-labelledby="start-rubrik">
+    <h1 id="start-rubrik">Ord mot handling</h1>
+    <p class="ingress">Ord är lätta att slipa. En röst i riksdagen går inte att ta tillbaka. Fallfrukt ställer vad politiker har sagt mot hur de faktiskt har röstat, med samma metod för alla partier och med källa till varje uppgift.</p>
+    <ul class="metod">
+      <li><span class="markor markor--lov" aria-hidden="true"></span><strong>Löv</strong> är det som sägs: uttalanden, löften och debattinlägg, med länk till källan.</li>
+      <li><span class="markor markor--frukt" aria-hidden="true"></span><strong>Frukt</strong> är det som görs: röster i riksdagen, hämtade direkt ur riksdagens öppna data.</li>
+      <li><span class="markor markor--omdome" aria-hidden="true"></span><strong>Bedömningen</strong> står för sig, skild från fakta och med motivering.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="senaste-rubrik">
+    <h2 id="senaste-rubrik">Senaste granskningarna</h2>
+    {%- if senaste.size > 0 %}
+    {% assign urval = senaste | slice: 0, 6 %}
+    {% include granskningslista.html lista=urval %}
+    <p><a href="{{ '/granskningar/' | relative_url }}">Alla granskningar</a></p>
+    {%- else %}
+    <p>Inga granskningar är publicerade ännu.</p>
+    {%- endif %}
+  </section>
+
+  <section aria-labelledby="fragor-rubrik">
+    <h2 id="fragor-rubrik">Sakfrågor</h2>
+    <ul class="lanklista">
+    {%- for f in site.fragor %}
+      <li><a href="{{ f.url | relative_url | escape }}">{{ f.title | escape }}</a>{% if f.exempel %} <span class="forklaring-inline">(exempel)</span>{% endif %}</li>
+    {%- endfor %}
+    </ul>
+  </section>
+
+  <section aria-labelledby="partier-rubrik">
+    <h2 id="partier-rubrik">Partierna</h2>
+    <ul class="partilankar">
+    {%- assign partier = site.data.partier | sort: "namn" %}
+    {%- for p in partier %}{% assign antal = site.data.ledamoter | where: "parti", p.kod | where: "tjanstgor", true | size %}{% if antal > 0 and p.kod != "-" %}
+      <li><a href="{{ '/parti/' | append: p.slug | append: '/' | relative_url | escape }}"><span class="partilankar__kod">{{ p.kod | escape }}</span> {{ p.namn | escape }}</a></li>
+    {%- endif %}{% endfor %}
+    </ul>
+    <p><a href="{{ '/ledamoter/' | relative_url }}">Alla ledamöter</a></p>
+  </section>
+</div>

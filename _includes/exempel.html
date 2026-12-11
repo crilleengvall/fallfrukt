@@ -1,0 +1,6 @@
+{%- if include.sida.exempel %}
+<div class="exempel" role="note">
+  <p class="exempel__rubrik">Exempel – {% if include.sida.exempel_text %}{{ include.sida.exempel_text | escape }}{% else %}påhittat innehåll{% endif %}</p>
+  <p>{% if include.sida.exempel_text %}Sidan visar hur Fallfrukt fungerar.{% else %}Personen, partiet och uttalandena finns inte. Sidan visar bara hur en granskning ser ut.{% endif %}</p>
+</div>
+{%- endif %}

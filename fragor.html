@@ -1,0 +1,19 @@
+---
+layout: default
+title: Sakfrågor – partiernas röster över tid
+description: Sakfrågor där Fallfrukt följer hur partierna röstat i riksdagen över tid.
+permalink: /fragor/
+---
+<article class="sida">
+  <h1>Sakfrågor</h1>
+  <p class="ingress">En sakfråga samlar voteringar i samma fråga, så att det syns hur partierna röstat över tid.</p>
+  <ul class="kort-lista">
+  {%- for f in site.fragor %}
+    <li class="kort">
+      <p class="kort__typ">Sakfråga{% if f.exempel %} · <strong>Exempel</strong>{% endif %}</p>
+      <h2 class="kort__rubrik"><a href="{{ f.url | relative_url | escape }}">{{ f.title | escape }}</a></h2>
+      <p>{{ f.voteringar.size }} voteringar</p>
+    </li>
+  {%- endfor %}
+  </ul>
+</article>

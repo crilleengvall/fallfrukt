@@ -1,0 +1,25 @@
+# Fallfrukts omdömen. Etiketten visas alltid som text; färgen är bara ett tillägg.
+hallet:
+  etikett: Löftet höll
+  kort: Höll
+  beskrivning: Handlingen stämmer med det som sades.
+delvis:
+  etikett: Delvis
+  kort: Delvis
+  beskrivning: Handlingen stämmer med en del av det som sades, men inte allt.
+brutet:
+  etikett: Löftet bröts
+  kort: Bröts
+  beskrivning: Handlingen går emot det som sades.
+oklart:
+  etikett: Oklart
+  kort: Oklart
+  beskrivning: Underlaget räcker inte för en bedömning.
+bytt_hallning:
+  etikett: Bytt hållning öppet
+  kort: Bytt öppet
+  beskrivning: Hållningen har ändrats över tid, och det har sagts öppet.
+forneker:
+  etikett: Förnekar tidigare hållning
+  kort: Förnekar
+  beskrivning: Hållningen har ändrats över tid, men den tidigare hållningen förnekas.

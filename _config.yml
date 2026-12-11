@@ -20,12 +20,22 @@ collections:
     output: true
   partier:
     output: true
+  fragor:
+    output: true
+    permalink: /fraga/:name/
+  granskningar:
+    output: true
+    permalink: /granskning/:name/
 
 defaults:
   - scope: { type: ledamoter }
     values: { layout: ledamot, seo: { type: Person } }
   - scope: { type: partier }
     values: { layout: parti, seo: { type: Organization } }
+  - scope: { type: granskningar }
+    values: { layout: granskning, seo: { type: Article } }
+  - scope: { type: fragor }
+    values: { layout: fraga }
   - scope: { path: "" }
     values: { layout: sida }
 

@@ -52,9 +52,61 @@ den under en minut.
 
 `<rm>` skrivs i kompakt form, till exempel `202526`. `_data/` publiceras inte.
 
+| `_data/voteringsarkiv.json` | voteringar som granskningar/sakfrågor pekar på men som ligger i riksmöten som inte hämtas i sin helhet |
+
 Statistiken räknas i Go i stället för i Liquid, så att byggtiden inte växer
 med antal ledamöter gånger antal voteringar. Partilinjen definieras på
 sidan `/om/`.
+
+## Skriva granskningar och sakfrågor
+
+Granskningar ligger i `_granskningar/`, sakfrågor i `_fragor/`. De skrivs för
+hand. Bygget **avbryts** med ett tydligt felmeddelande om något fattas eller inte
+stämmer (`_plugins/fallfrukt.rb`):
+
+- `forklaring` krävs för varje votering: vad ett ja eller nej innebar i sak.
+  Ett ja betyder ofta "avslå motionen".
+- Rösten (`rost`) kontrolleras mot riksdagens data. För en ledamot ska den
+  vara ledamotens röst, för ett parti partiets linje. Utelämnas den hämtas den
+  ur datan.
+- Källänkar måste vara `https://`.
+- `bedomning` för `typ: lofte`: `hallet`, `delvis`, `brutet`, `oklart`.
+  För `typ: omsvangning`: `bytt_hallning`, `forneker`, `oklart`.
+
+```yaml
+---
+title: Lovade X, röstade nej
+date: 2026-12-11
+typ: lofte                      # eller omsvangning
+subjekt: { typ: ledamot, id: "0229760896014" }   # ledamot | parti (id = partikod) | minister
+fraga: karnkraft                # valfri, slug i _fragor/
+uttalande:                      # eller uttalanden: [ … ] (flera, för omsvängning)
+  citat: …
+  kalla_url: https://…
+  kalla_namn: Dagens Nyheter    # valfri
+  datum: 2025-09-15
+  sammanhang: Partiledardebatt  # valfri
+handling:                       # eller handlingar: [ … ]
+  typ: votering
+  votering_id: 00178723-112D-4742-8BE9-B606161A44DF
+  rost: Nej                     # valfri, kontrolleras mot datan
+  forklaring: Ja innebar att …
+bedomning: brutet
+motivering: …
+---
+```
+
+En votering som inte finns i de hämtade riksmötena hämtas till arkivet nästa
+gång hämtskriptet körs. För voteringar före 2002/03 måste riksmötet anges:
+`votering_id: "1995/96:JuU01M5H"`. Varje votering som någon granskning eller
+sakfråga pekar på får en egen sida under `/votering/<id>/`. Andra voteringar
+får ingen.
+
+Exempel markeras med `exempel: true`. Då visas en tydlig skylt, sidan får
+`noindex` och den kommer inte med i sitemapen. Exempelgranskningarna använder
+`subjekt: { typ: exempel, … }` så att ingen verklig person tillskrivs
+påhittade citat. Ta bort `exempel: true` från sakfrågan om kärnkraft när
+texten är granskad.
 
 ## Bygga och se sajten lokalt
 

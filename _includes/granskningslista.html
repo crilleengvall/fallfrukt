@@ -1,0 +1,10 @@
+<ul class="kort-lista">
+{%- for g in include.lista %}
+  <li class="kort">
+    <p class="kort__typ">{% if g.typ == "omsvangning" %}Omsvängning{% else %}Granskning{% endif %}{% if g.exempel %} · <strong>Exempel</strong>{% endif %}</p>
+    <h3 class="kort__rubrik"><a href="{{ g.url | relative_url | escape }}">{{ g.title | escape }}</a></h3>
+    <p class="kort__subjekt">{{ g.subjekt_info.namn | escape }}</p>
+    <p>{% include bedomning-etikett.html kod=g.bedomning kort=true %}</p>
+  </li>
+{%- endfor %}
+</ul>

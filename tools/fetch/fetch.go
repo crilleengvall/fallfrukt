@@ -111,6 +111,17 @@ func (f *Fetcher) Run(ctx context.Context, rms []Riksmote) error {
 		}
 	}
 
+	refs, refLed, err := f.referenser()
+	if err != nil {
+		return err
+	}
+	if err := f.runArkiv(ctx, refs); err != nil {
+		return err
+	}
+	for _, id := range refLed {
+		needIID[id] = true
+	}
+
 	ledamoter, err := f.ledamoter(ctx, existing, needIID)
 	if err != nil {
 		return err
@@ -183,7 +194,7 @@ func (f *Fetcher) runRiksmote(ctx context.Context, rm Riksmote) (iids, partier m
 	if _, err := readJSON(f.data("voteringar", rm.Compact()+".json"), &old); err != nil {
 		return nil, nil, err
 	}
-	if err := f.addMetadata(ctx, rm, vots, old.Voteringar); err != nil {
+	if err := f.addMetadata(ctx, rm, vots, old.Voteringar, false); err != nil {
 		return nil, nil, err
 	}
 
@@ -285,7 +296,7 @@ type betInfo struct {
 // addMetadata sätter rubrik, titel, förslag och dok_id. Redan hämtad
 // metadata återanvänds från förra körningen, så bara nya voteringar kostar
 // anrop mot riksdagen.
-func (f *Fetcher) addMetadata(ctx context.Context, rm Riksmote, vots map[string]*Votering, old []Votering) error {
+func (f *Fetcher) addMetadata(ctx context.Context, rm Riksmote, vots map[string]*Votering, old []Votering, tolerant bool) error {
 	cache := map[string]Votering{}
 	for _, v := range old {
 		cache[v.ID] = v
@@ -325,15 +336,20 @@ func (f *Fetcher) addMetadata(ctx context.Context, rm Riksmote, vots map[string]
 				if err != nil {
 					return err
 				}
-				t, d, err := parseVoteringDok(b)
-				if err != nil {
-					return err
+				d, err := parseVoteringDok(b)
+				if errors.Is(err, errTomVotering) && tolerant && v.Datum != "" {
+					// Äldre arkivvoteringar saknar dokument hos riksdagen.
+					v.Titel = fmt.Sprintf("Votering %s:%s punkt %d", rm, v.Beteckning, v.Punkt)
+					continue
 				}
-				if v.Titel, err = checkText("titel", t, maxRubrik, true); err != nil {
+				if err != nil {
+					return fmt.Errorf("votering %s: %w", v.ID, err)
+				}
+				if v.Titel, err = checkText("titel", d.Titel, maxRubrik, true); err != nil {
 					return fmt.Errorf("votering %s: %w", v.ID, err)
 				}
 				if v.Datum == "" {
-					if v.Datum, err = checkDatum(d); err != nil {
+					if v.Datum, err = checkDatum(d.Datum); err != nil {
 						return fmt.Errorf("votering %s: %w", v.ID, err)
 					}
 				}

@@ -7,6 +7,9 @@
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
 <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
 {% seo %}
+{%- if page.exempel %}
+<meta name="robots" content="noindex">
+{%- endif %}
 </head>
 <body>
 <a class="hoppa" href="#innehall">Hoppa till innehållet</a>
@@ -15,6 +18,8 @@
     <a class="logga" href="{{ '/' | relative_url }}"><span class="logga__frukt" aria-hidden="true"></span>Fallfrukt</a>
     <nav aria-label="Huvudmeny">
       <ul class="meny">
+        <li><a href="{{ '/granskningar/' | relative_url }}"{% if page.url contains '/granskning' %} aria-current="page"{% endif %}>Granskningar</a></li>
+        <li><a href="{{ '/fragor/' | relative_url }}"{% if page.url contains '/fraga' %} aria-current="page"{% endif %}>Sakfrågor</a></li>
         <li><a href="{{ '/ledamoter/' | relative_url }}"{% if page.url contains '/ledamot' %} aria-current="page"{% endif %}>Ledamöter</a></li>
         <li><a href="{{ '/partier/' | relative_url }}"{% if page.url contains '/parti' %} aria-current="page"{% endif %}>Partier</a></li>
         <li><a href="{{ '/om/' | relative_url }}"{% if page.url == '/om/' %} aria-current="page"{% endif %}>Om sajten</a></li>

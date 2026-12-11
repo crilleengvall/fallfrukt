@@ -1,0 +1,56 @@
+---
+layout: default
+---
+{%- assign v = page.votering -%}
+<article class="votering">
+  <header class="sidrubrik">
+    <p class="overrubrik">Votering i riksdagen</p>
+    <h1>{{ v.rubrik | default: v.titel | escape }}</h1>
+    <dl class="fakta">
+      <div><dt>Datum</dt><dd><time datetime="{{ v.datum }}">{{ v.datum }}</time></dd></div>
+      <div><dt>Ärende</dt><dd>{{ v.rm | escape }}:{{ v.beteckning | escape }}{% if v.punkt > 0 %}, punkt {{ v.punkt }}{% endif %}</dd></div>
+      {%- if v.rubrik != "" %}<div><dt>Betänkande</dt><dd>{{ v.titel | escape }}</dd></div>{% endif %}
+      {%- if v.avser == "motivfrågan" %}<div><dt>Gäller</dt><dd>Motiveringen, inte beslutet</dd></div>{% endif %}
+    </dl>
+  </header>
+
+  {%- if v.forslag != "" %}
+  <section aria-labelledby="forslag-rubrik">
+    <h2 id="forslag-rubrik">Vad ett ja betydde</h2>
+    <p>Ja betydde bifall till utskottets förslag. Nej betydde stöd för en reservation, alltså ett motförslag.</p>
+    <blockquote class="forslagstext"><p>{{ v.forslag | escape | newline_to_br }}</p></blockquote>
+  </section>
+  {%- endif %}
+
+  <section aria-labelledby="utfall-rubrik">
+    <h2 id="utfall-rubrik">Utfall per parti</h2>
+    <div class="tabellram" role="region" aria-labelledby="utfall-caption" tabindex="0">
+    <table>
+      <caption id="utfall-caption">Röster per parti</caption>
+      <thead><tr><th scope="col">Parti</th><th scope="col">Linje</th><th scope="col" class="tal">Ja</th><th scope="col" class="tal">Nej</th><th scope="col" class="tal">Avstår</th><th scope="col" class="tal">Frånvarande</th></tr></thead>
+      <tbody>
+      {%- for par in v.utfall %}{% assign kod = par[0] %}{% assign u = par[1] %}{% assign p = site.data.partier | where: "kod", kod | first %}
+      <tr>
+        <th scope="row">{% if p %}<a href="{{ '/parti/' | append: p.slug | append: '/' | relative_url | escape }}">{{ p.namn | escape }}</a>{% else %}{{ kod | escape }}{% endif %}</th>
+        <td>{% if kod == "-" %}<span class="forklaring">ingen partilinje</span>{% elsif page.linjer[kod] %}{% assign linje = page.linjer[kod] %}{% include rost.html rost=linje %}{% else %}<span class="rost rost--franvarande">Delat</span>{% endif %}</td>
+        <td class="tal">{{ u.ja }}</td><td class="tal">{{ u.nej }}</td><td class="tal">{{ u.avstar }}</td><td class="tal">{{ u.franvarande }}</td>
+      </tr>
+      {%- endfor %}
+      </tbody>
+      <tfoot><tr><th scope="row">Hela kammaren</th><td></td><td class="tal">{{ v.totalt.ja }}</td><td class="tal">{{ v.totalt.nej }}</td><td class="tal">{{ v.totalt.avstar }}</td><td class="tal">{{ v.totalt.franvarande }}</td></tr></tfoot>
+    </table>
+    </div>
+    {%- if v.dok_id != "" %}
+    <p>Källa: <a href="https://data.riksdagen.se/dokument/{{ v.dok_id | uri_escape | escape }}">betänkandet hos Sveriges riksdag</a>.</p>
+    {%- endif %}
+  </section>
+
+  <section aria-labelledby="ref-rubrik">
+    <h2 id="ref-rubrik">Används i</h2>
+    <ul>
+    {%- for r in page.refererad_av %}
+      <li><a href="{{ r.url | relative_url | escape }}">{{ r.title | escape }}</a>{% if r.exempel %} <span class="forklaring-inline">(exempel)</span>{% endif %}</li>
+    {%- endfor %}
+    </ul>
+  </section>
+</article>

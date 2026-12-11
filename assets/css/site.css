@@ -114,3 +114,85 @@ summary { cursor: pointer; color: var(--blad); }
   .sidhuvud nav, .hoppa { display: none; }
   body { background: #fff; }
 }
+
+/* ---- Milstolpe 3: granskningar, sakfrågor, startsida ---- */
+
+/* Markörer: löv (sagt), frukt (gjort), omdöme. Rena former, ingen bild. */
+.markor { display: inline-block; width: .85rem; height: .85rem; margin-right: .4rem; vertical-align: -.05rem; }
+.markor--lov { background: var(--blad); border-radius: 0 70% 0 70%; }
+.markor--frukt { background: var(--frukt); border-radius: 50%; }
+.markor--omdome { background: var(--text); border-radius: .15rem; transform: rotate(45deg) scale(.8); }
+.teckenforklaring { font-size: .9rem; color: var(--dampad); display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; align-items: center; }
+
+.exempel { border: 2px dashed #8a6d1a; background: #fff8e1; padding: .75rem 1rem; border-radius: .4rem; margin-bottom: 1.5rem; max-width: 48rem; }
+.exempel p { margin: .2rem 0; }
+.exempel__rubrik { font-weight: 700; color: #5a4706; text-transform: uppercase; letter-spacing: .05em; font-size: .9rem; }
+
+/* Tidslinje */
+.tidslinje { list-style: none; margin: 1.5rem 0; padding: 0 0 0 1.75rem; border-left: 3px solid var(--linje); max-width: 48rem; }
+.tidslinje__steg { position: relative; background: var(--yta); border: 1px solid var(--linje); border-radius: .4rem; padding: .75rem 1rem; margin: 0 0 1.25rem; }
+.tidslinje__steg::before { content: ""; position: absolute; left: -2.45rem; top: 1rem; width: 1.1rem; height: 1.1rem; border: 3px solid var(--papper); box-sizing: content-box; }
+.tidslinje__steg--lov::before { background: var(--blad); border-radius: 0 70% 0 70%; }
+.tidslinje__steg--frukt::before { background: var(--frukt); border-radius: 50%; }
+.tidslinje__steg--lov { border-left: 4px solid var(--blad); }
+.tidslinje__steg--frukt { border-left: 4px solid var(--frukt); }
+.tidslinje__meta { margin: 0 0 .5rem; font-size: .9rem; color: var(--dampad); }
+.tidslinje__slag { font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .8rem; color: var(--text); margin-right: .35rem; }
+.citat { margin: 0; padding: 0 0 0 1rem; border-left: 3px solid var(--linje); font-family: Charter, Georgia, serif; font-size: 1.15rem; }
+.citat p { margin: .25rem 0; }
+.citat p::before { content: "”"; } .citat p::after { content: "”"; }
+.kalla { font-size: .9rem; margin: .5rem 0 0; overflow-wrap: anywhere; }
+.handling__rubrik { margin: 0 0 .4rem; font-weight: 600; }
+.handling__rubrik .beteckning { font-weight: 400; }
+.handling__rost { margin: .4rem 0; }
+.handling__forklaring { background: var(--papper); border-radius: .3rem; padding: .25rem .75rem; margin-top: .5rem; }
+.handling__forklaring p { margin: .3rem 0; }
+.liten-rubrik { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--dampad); }
+
+/* Bedömning: visuellt skild från fakta. */
+.bedomning { margin: 2.5rem 0; max-width: 48rem; background: #23282a; color: #f4f4ef; border-radius: .5rem; padding: 1.25rem 1.5rem; }
+.bedomning h2 { margin-top: 0; font-size: 1.1rem; text-transform: uppercase; letter-spacing: .08em; color: #d9dccf; }
+.bedomning a { color: #cfe6cf; }
+.bedomning a:hover { color: #fff; }
+.bedomning__etikett { margin: 0 0 .25rem; }
+.bedomning__beskrivning { color: #d9dccf; margin-top: 0; }
+.bedomning__not { font-size: .9rem; color: #c6c9bf; border-top: 1px solid #4a5052; padding-top: .75rem; }
+.bedomning .bedomning-etikett { font-size: 1.25rem; }
+
+.bedomning-etikett { display: inline-block; font-weight: 700; padding: .15rem .6rem; border-radius: .25rem; border: 2px solid; background: #fff; }
+.bedomning-etikett--hallet { color: #1f4a25; border-color: #1f4a25; }
+.bedomning-etikett--delvis { color: #5a4706; border-color: #8a6d1a; }
+.bedomning-etikett--brutet { color: #7c2219; border-color: #7c2219; }
+.bedomning-etikett--oklart { color: #3f4544; border-color: #6b7270; }
+.bedomning-etikett--bytt_hallning { color: #1d3f6b; border-color: #1d3f6b; }
+.bedomning-etikett--forneker { color: #7c2219; border-color: #7c2219; border-style: double; border-width: 4px; }
+
+/* Kort */
+.kort-lista { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); }
+.kort { background: var(--yta); border: 1px solid var(--linje); border-top: 4px solid var(--frukt); border-radius: .4rem; padding: .9rem 1rem; }
+.kort p { margin: .3rem 0; }
+.kort__typ { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--dampad); }
+.kort__rubrik { font-size: 1.1rem; margin: .3rem 0 .5rem; }
+.kort__subjekt { color: var(--dampad); }
+
+/* Sakfrågematris */
+.matris th[scope="row"] { min-width: 16rem; max-width: 28rem; font-weight: 400; }
+.matris th[scope="row"] a { font-weight: 600; display: block; }
+.matris th[scope="row"] .datum { display: block; font-size: .85rem; color: var(--dampad); }
+.matris__forklaring { display: block; font-size: .85rem; margin-top: .3rem; color: var(--text); }
+.matris__parti, .matris__cell { text-align: center; }
+.forklaring-inline { font-size: .9rem; color: var(--dampad); }
+.forslagstext { margin: 1rem 0; padding: .5rem 1rem; background: var(--yta); border-left: 4px solid var(--blad); max-width: 44rem; }
+
+/* Startsida */
+.intro { max-width: 46rem; }
+.intro h1 { font-size: clamp(2.2rem, 1.6rem + 3vw, 3.4rem); }
+.metod { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: .6rem; }
+.metod li { background: var(--yta); border: 1px solid var(--linje); border-radius: .4rem; padding: .6rem .9rem; }
+.lanklista { padding-left: 1.2rem; }
+.lanklista li { margin: .3rem 0; }
+.partilankar { list-style: none; padding: 0; display: grid; gap: .5rem; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+.partilankar a { display: block; background: var(--yta); border: 1px solid var(--linje); border-radius: .4rem; padding: .6rem .8rem; text-decoration: none; color: var(--text); }
+.partilankar a:hover { border-color: var(--blad); }
+.partilankar__kod { display: inline-block; min-width: 2.4rem; font-weight: 700; color: var(--blad); }
+.brodtext { max-width: 44rem; }

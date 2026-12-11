@@ -139,21 +139,79 @@ func parseDokumentstatus(b []byte) (titel string, punkter []dsForslag, err error
 type votResp struct {
 	Votering *struct {
 		Dokument *struct {
-			Titel string `json:"titel"`
-			Datum string `json:"datum"`
+			Titel      string `json:"titel"`
+			Datum      string `json:"datum"`
+			RM         string `json:"rm"`
+			Beteckning string `json:"beteckning"`
 		} `json:"dokument"`
 	} `json:"votering"`
 }
 
-func parseVoteringDok(b []byte) (titel, datum string, err error) {
+type voteringDok struct{ Titel, Datum, RM, Beteckning string }
+
+// errTomVotering: API:et svarar 200 med tom kropp för id det inte känner,
+// t.ex. voteringar före 2002/03.
+var errTomVotering = errors.New("votering: tomt svar från riksdagen")
+
+func parseVoteringDok(b []byte) (voteringDok, error) {
+	if len(bytes.TrimSpace(b)) == 0 {
+		return voteringDok{}, errTomVotering
+	}
 	var r votResp
 	if err := json.Unmarshal(b, &r); err != nil {
-		return "", "", fmt.Errorf("votering: %w", err)
+		return voteringDok{}, fmt.Errorf("votering: %w", err)
 	}
 	if r.Votering == nil || r.Votering.Dokument == nil {
-		return "", "", errors.New("votering: saknar dokument")
+		return voteringDok{}, errTomVotering
 	}
-	return r.Votering.Dokument.Titel, r.Votering.Dokument.Datum, nil
+	d := r.Votering.Dokument
+	return voteringDok{d.Titel, d.Datum, d.RM, d.Beteckning}, nil
+}
+
+// ---- voteringlista (rader per ledamot; reserv när bulkfilen saknar en votering) ----
+
+type vlRad struct {
+	RM           string `json:"rm"`
+	Beteckning   string `json:"beteckning"`
+	Punkt        string `json:"punkt"`
+	VoteringID   string `json:"votering_id"`
+	IntressentID string `json:"intressent_id"`
+	Parti        string `json:"parti"`
+	Rost         string `json:"rost"`
+	Avser        string `json:"avser"`
+}
+
+type vlResp struct {
+	Voteringlista *struct {
+		Votering oneOrMany[vlRad] `json:"votering"`
+	} `json:"voteringlista"`
+}
+
+func parseVoteringlista(b []byte, rm Riksmote, datum string) ([]rostRad, error) {
+	var r vlResp
+	if err := json.Unmarshal(b, &r); err != nil {
+		return nil, fmt.Errorf("voteringlista: %w", err)
+	}
+	if r.Voteringlista == nil {
+		return nil, errors.New("voteringlista: saknar rotelementet")
+	}
+	col := map[string]int{}
+	for i, n := range modernKolumner {
+		col[n] = i
+	}
+	out := make([]rostRad, 0, len(r.Voteringlista.Votering))
+	for _, v := range r.Voteringlista.Votering {
+		rec := make([]string, len(modernKolumner))
+		rec[col["rm"]], rec[col["beteckning"]], rec[col["punkt"]] = v.RM, v.Beteckning, v.Punkt
+		rec[col["votering_id"]], rec[col["intressent_id"]], rec[col["parti"]] = v.VoteringID, v.IntressentID, v.Parti
+		rec[col["rost"]], rec[col["avser"]], rec[col["datum"]] = v.Rost, v.Avser, datum
+		rad, err := parseRad(rec, col, rm)
+		if err != nil {
+			return nil, fmt.Errorf("voteringlista: %w", err)
+		}
+		out = append(out, rad)
+	}
+	return out, nil
 }
 
 // ---- bulkfil med en rad per ledamot och votering ----

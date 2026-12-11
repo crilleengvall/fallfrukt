@@ -504,3 +504,111 @@ func TestPct(t *testing.T) {
 		}
 	}
 }
+
+func TestArkivHamtarRefereradeVoteringar(t *testing.T) {
+	root := t.TempDir()
+	os.MkdirAll(filepath.Join(root, "_granskningar"), 0o755)
+	os.WriteFile(filepath.Join(root, "_granskningar/test.md"), []byte(`---
+title: Test
+subjekt: { typ: ledamot, id: "0229760896014" }
+handlingar:
+  - typ: votering
+    votering_id: 00178723-112d-4742-8be9-b606161a44df   # gemener ska normaliseras
+    rost: Nej
+---
+Brödtext med votering_id: SKA-INTE-LASAS
+`), 0o644)
+
+	f, fake := newTestFetcher(t, root)
+	// Riksmötet 2030/31 saknas: arkivet måste hämta 2025/26-voteringen själv.
+	if err := f.Run(context.Background(), []Riksmote{Riksmote(2030)}); err != nil {
+		t.Fatal(err)
+	}
+	var a ArkivFil
+	mustReadJSON(t, filepath.Join(root, "_data/voteringsarkiv.json"), &a)
+	if len(a.Voteringar) != 1 {
+		t.Fatalf("väntade 1 arkivvotering, fick %d", len(a.Voteringar))
+	}
+	v := a.Voteringar[0]
+	if v.ID != "00178723-112D-4742-8BE9-B606161A44DF" || v.RM != "2025/26" || v.Rubrik != "Registerkontroller" || v.Roster["0229760896014"] != "Nej" {
+		t.Errorf("arkivvotering fel: %+v", v)
+	}
+	// Subjektet finns inte i personlistan och ska slås upp.
+	var led []Ledamot
+	mustReadJSON(t, filepath.Join(root, "_data/ledamoter.json"), &led)
+	found := false
+	for _, l := range led {
+		found = found || l.ID == "0229760896014"
+	}
+	if !found {
+		t.Error("granskningens subjekt ska finnas i ledamoter.json")
+	}
+
+	// Andra körningen: inget nytt hämtas för arkivet och inget ändras.
+	före := snapshot(t, root)
+	f2, fake2 := newTestFetcher(t, root)
+	if err := f2.Run(context.Background(), []Riksmote{Riksmote(2030)}); err != nil {
+		t.Fatal(err)
+	}
+	if n := fake2.count("/dataset/votering/votering-202526") + fake2.count("/votering/"); n != 0 {
+		t.Errorf("arkivet hämtades igen (%d anrop)", n)
+	}
+	for p, b := range snapshot(t, root) {
+		if före[p] != b {
+			t.Errorf("%s ändrades", p)
+		}
+	}
+	_ = fake
+
+	// När granskningen inte längre pekar på voteringen försvinner den ur arkivet.
+	os.WriteFile(filepath.Join(root, "_granskningar/test.md"), []byte("---\ntitle: Test\n---\n"), 0o644)
+	f3, _ := newTestFetcher(t, root)
+	if err := f3.Run(context.Background(), []Riksmote{Riksmote(2030)}); err != nil {
+		t.Fatal(err)
+	}
+	mustReadJSON(t, filepath.Join(root, "_data/voteringsarkiv.json"), &a)
+	if len(a.Voteringar) != 0 {
+		t.Errorf("orefererad votering ska tas bort ur arkivet")
+	}
+}
+
+func TestArkivHoppasOverKandaVoteringar(t *testing.T) {
+	root := t.TempDir()
+	os.MkdirAll(filepath.Join(root, "_fragor"), 0o755)
+	os.WriteFile(filepath.Join(root, "_fragor/x.md"), []byte("---\nvoteringar:\n  - { votering_id: 00178723-112D-4742-8BE9-B606161A44DF }\n---\n"), 0o644)
+	f, fake := newTestFetcher(t, root)
+	if err := f.Run(context.Background(), []Riksmote{rm2526}); err != nil {
+		t.Fatal(err)
+	}
+	var a ArkivFil
+	mustReadJSON(t, filepath.Join(root, "_data/voteringsarkiv.json"), &a)
+	if len(a.Voteringar) != 0 || fake.count("/dataset/") != 1 {
+		t.Errorf("votering i hämtat riksmöte ska inte arkiveras (%d, %d bulkanrop)", len(a.Voteringar), fake.count("/dataset/"))
+	}
+}
+
+func TestParseRef(t *testing.T) {
+	r, err := parseRef("1995/96:JuU01M5H")
+	if err != nil || r.ID != "JuU01M5H" || r.RM.String() != "1995/96" {
+		t.Errorf("fick %+v %v", r, err)
+	}
+	if _, err := parseRef("../../etc/passwd"); err == nil {
+		t.Error("ogiltigt id ska ge fel")
+	}
+	if _, err := parseRef("1995/97:JuU01M5H"); err == nil {
+		t.Error("ogiltigt riksmöte ska ge fel")
+	}
+}
+
+func TestParseVoteringlista(t *testing.T) {
+	b := []byte(`{"voteringlista":{"votering":[
+	 {"rm":"2015/16","beteckning":"0420-1","punkt":"0","votering_id":"4c6581ed-3142-4433-8dbc-1912d01b04d3","intressent_id":"014744660015","parti":"S","rost":"Ja","avser":"frågan"},
+	 {"rm":"2015/16","beteckning":"0420-1","punkt":"0","votering_id":"4C6581ED-3142-4433-8DBC-1912D01B04D3","intressent_id":"0229760896014","parti":"C","rost":"Nej","avser":"frågan"}]}}`)
+	rader, err := parseVoteringlista(b, Riksmote(2015), "2016-04-20")
+	if err != nil || len(rader) != 2 || rader[0].VotID != "4C6581ED-3142-4433-8DBC-1912D01B04D3" || rader[1].Datum != "2016-04-20" {
+		t.Fatalf("fick %+v %v", rader, err)
+	}
+	if _, err := parseVoteringlista([]byte(`{"voteringlista":{"votering":{"rm":"2015/16","beteckning":"x","punkt":"0","votering_id":"A","intressent_id":"1","parti":"S","rost":"Kanske","avser":""}}}`), Riksmote(2015), "2016-04-20"); err == nil {
+		t.Error("ogiltig röst ska ge fel")
+	}
+}

@@ -1,0 +1,2 @@
+{%- assign b = site.data.bedomningar[include.kod] -%}
+<span class="bedomning-etikett bedomning-etikett--{{ include.kod | escape }}">{% if include.kort %}{{ b.kort | escape }}{% else %}{{ b.etikett | escape }}{% endif %}</span>

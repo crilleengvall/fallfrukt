@@ -14,6 +14,16 @@ layout: default
     </dl>
   </header>
 
+  {%- assign g = site.granskningar | where_exp: "x", "x.subjekt_info.typ == 'parti' and x.subjekt_info.id == p.kod" %}
+  <section aria-labelledby="granskningar">
+    <h2 id="granskningar">Granskningar</h2>
+    {%- if g.size > 0 %}
+    {% include granskningslista.html lista=g %}
+    {%- else %}
+    <p>Det finns inga granskningar av {{ p.namn | escape }} ännu.</p>
+    {%- endif %}
+  </section>
+
   <section aria-labelledby="roster">
     <h2 id="roster">Röster i riksdagen</h2>
     {%- assign visade = 0 -%}

@@ -1,0 +1,61 @@
+---
+layout: default
+---
+{%- assign s = page.subjekt_info -%}
+{%- assign b = site.data.bedomningar[page.bedomning] -%}
+<article class="granskning">
+  {% include exempel.html sida=page %}
+  <header class="sidrubrik">
+    <p class="overrubrik">{% if page.typ == "omsvangning" %}Omsvängning{% else %}Granskning{% endif %}</p>
+    <h1>{{ page.title | escape }}</h1>
+    <dl class="fakta">
+      <div><dt>Gäller</dt><dd>{% if s.url %}<a href="{{ s.url | relative_url | escape }}">{{ s.namn | escape }}</a>{% else %}{{ s.namn | escape }}{% endif %}{% if s.typ == "ledamot" and s.parti %} ({{ s.parti | escape }}){% endif %}{% if s.roll %}, {{ s.roll | escape }}{% endif %}</dd></div>
+      {%- if page.fraga %}{% assign f = site.fragor | where_exp: "x", "x.slug == page.fraga" | first %}
+      <div><dt>Sakfråga</dt><dd><a href="{{ f.url | relative_url | escape }}">{{ f.title | escape }}</a></dd></div>{% endif %}
+      <div><dt>Publicerad</dt><dd><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time></dd></div>
+    </dl>
+  </header>
+
+  <section aria-labelledby="fakta-rubrik">
+    <h2 id="fakta-rubrik">Fakta: vad som sades och vad som gjordes</h2>
+    <p class="teckenforklaring"><span class="markor markor--lov" aria-hidden="true"></span> Sagt (uttalande) <span class="markor markor--frukt" aria-hidden="true"></span> Gjort (handling)</p>
+    <ol class="tidslinje">
+    {%- for e in page.tidslinje %}
+      {%- if e.slag == "uttalande" %}
+      <li class="tidslinje__steg tidslinje__steg--lov">
+        <p class="tidslinje__meta"><span class="tidslinje__slag">Sagt</span> <time datetime="{{ e.datum }}">{{ e.datum }}</time>{% if e.sammanhang %} · {{ e.sammanhang | escape }}{% endif %}</p>
+        <blockquote class="citat"><p>{{ e.citat | escape | newline_to_br }}</p></blockquote>
+        <p class="kalla">Källa: <a href="{{ e.kalla_url | escape }}">{% if e.kalla_namn %}{{ e.kalla_namn | escape }}{% else %}{{ e.kalla_url | escape }}{% endif %}</a></p>
+      </li>
+      {%- else %}
+      {%- assign v = e.votering %}
+      <li class="tidslinje__steg tidslinje__steg--frukt">
+        <p class="tidslinje__meta"><span class="tidslinje__slag">Gjort</span> <time datetime="{{ e.datum }}">{{ e.datum }}</time>{% if v %} · Votering i riksdagen{% endif %}</p>
+        {%- if v %}
+        <p class="handling__rubrik"><a href="{{ e.url | relative_url | escape }}">{{ v.rubrik | default: v.titel | escape }}</a> <span class="beteckning">{{ v.rm | escape }}:{{ v.beteckning | escape }}{% if v.punkt > 0 %}, punkt {{ v.punkt }}{% endif %}</span></p>
+        <p class="handling__rost">{{ s.namn | escape }}{% if s.typ == "parti" %}s linje{% endif %}: {% if e.rost %}{% include rost.html rost=e.rost %}{% else %}<span class="rost rost--franvarande">Delad</span>{% endif %}
+          {%- if e.parti_utfall %} <span class="forklaring">{% if s.typ == "ledamot" %}{{ s.parti | escape }} totalt: {% endif %}{% include utfall.html u=e.parti_utfall %}</span>{% endif %}</p>
+        {%- else %}
+        <p class="handling__rubrik"><a href="{{ e.kalla_url | escape }}">{{ e.rubrik | escape }}</a></p>
+        {%- endif %}
+        <div class="handling__forklaring"><p class="liten-rubrik">Vad det innebar i sak</p><p>{{ e.forklaring | escape | newline_to_br }}</p></div>
+      </li>
+      {%- endif %}
+    {%- endfor %}
+    </ol>
+  </section>
+
+  <aside class="bedomning bedomning--{{ page.bedomning | escape }}" aria-labelledby="bedomning-rubrik">
+    <h2 id="bedomning-rubrik">Fallfrukts bedömning</h2>
+    <p class="bedomning__etikett">{% include bedomning-etikett.html kod=page.bedomning %}</p>
+    <p class="bedomning__beskrivning">{{ b.beskrivning | escape }}</p>
+    <div class="bedomning__motivering"><p>{{ page.motivering | escape | newline_to_br }}</p></div>
+    <p class="bedomning__not">Bedömningen är ett omdöme och bygger på källorna ovan. Läs om <a href="{{ '/om/' | relative_url }}">metoden och hur du begär rättelse</a>.</p>
+  </aside>
+
+  {%- if content != "" %}
+  <section class="brodtext" aria-label="Fördjupning">
+  {{ content }}
+  </section>
+  {%- endif %}
+</article>

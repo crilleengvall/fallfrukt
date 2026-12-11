@@ -1,0 +1,16 @@
+---
+layout: default
+title: Granskningar – ord mot handling
+description: Alla Fallfrukts granskningar där vad politiker sagt ställs mot hur de röstat, med källor och bedömning.
+permalink: /granskningar/
+---
+{%- assign lista = site.granskningar | sort: "date" | reverse -%}
+<article class="sida">
+  <h1>Granskningar</h1>
+  <p class="ingress">Varje granskning ställer ett uttalande mot en handling. Fakta och källor kommer först. Fallfrukts bedömning står för sig, med motivering.</p>
+  {%- if lista.size > 0 %}
+  {% include granskningslista.html lista=lista %}
+  {%- else %}
+  <p>Inga granskningar är publicerade ännu.</p>
+  {%- endif %}
+</article>

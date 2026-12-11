@@ -1,0 +1,51 @@
+---
+layout: default
+---
+<article class="fraga">
+  {% include exempel.html sida=page %}
+  <header class="sidrubrik">
+    <p class="overrubrik">Sakfråga</p>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="ingress">{{ page.beskrivning | escape }}</p>
+  </header>
+
+  <section aria-labelledby="over-tid">
+    <h2 id="over-tid">Partiernas röster över tid</h2>
+    <p>Varje rad är en votering i riksdagen. Cellen visar partiets linje, alltså hur flest av partiets närvarande ledamöter röstade. Ja betyder bifall till utskottets förslag, och vad det innebar i sak står i raden.</p>
+    <div class="tabellram" role="region" aria-labelledby="matris-rubrik" tabindex="0">
+    <table class="matris">
+      <caption id="matris-rubrik">{{ page.title | escape }}: partiernas linje per votering</caption>
+      <thead><tr><th scope="col">Votering</th>{% for k in page.kolumner %}<th scope="col" class="matris__parti">{{ k | escape }}</th>{% endfor %}</tr></thead>
+      <tbody>
+      {%- for r in page.rader %}{% assign v = r.votering %}
+      <tr>
+        <th scope="row">
+          <span class="datum">{{ v.datum }}</span>
+          <a href="{{ r.url | relative_url | escape }}">{{ v.rubrik | default: v.titel | escape }}</a>
+          <span class="beteckning">{{ v.rm | escape }}:{{ v.beteckning | escape }}{% if v.punkt > 0 %}, punkt {{ v.punkt }}{% endif %}</span>
+          <span class="matris__forklaring">{{ r.forklaring | escape }}</span>
+        </th>
+        {%- for k in page.kolumner %}{% assign l = r.linjer[k] %}
+        <td class="matris__cell">{% if r.linjer contains k %}{% if l %}{% include rost.html rost=l %}{% else %}<span class="rost rost--franvarande">Delat</span>{% endif %}{% else %}<span class="forklaring">–</span>{% endif %}</td>
+        {%- endfor %}
+      </tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  {%- assign g = site.granskningar | where: "fraga", page.slug %}
+  {%- if g.size > 0 %}
+  <section aria-labelledby="granskningar-rubrik">
+    <h2 id="granskningar-rubrik">Granskningar i frågan</h2>
+    {% include granskningslista.html lista=g %}
+  </section>
+  {%- endif %}
+
+  {%- if content != "" %}
+  <section class="brodtext" aria-label="Bakgrund">
+  {{ content }}
+  </section>
+  {%- endif %}
+</article>

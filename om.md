@@ -32,6 +32,11 @@ källan. Ett omdöme härleds aldrig automatiskt ur röstdata.
   knapptryckning. Beslut som fattas med acklamation, alltså utan omröstning,
   syns inte här.
 
+## Exempel
+
+Sidor märkta **Exempel** visar hur Fallfrukt fungerar. Exempelgranskningarna
+har påhittade personer, partier och citat. De indexeras inte av sökmotorer.
+
 ## Källor
 
 All röstdata och alla uppgifter om ledamöter kommer från
