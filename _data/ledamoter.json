@@ -348,8 +348,8 @@
     "efternamn": "Mahdi",
     "parti": "V",
     "valkrets": "Malmö kommun",
-    "status": "Tjänstgörande riksdagsledamot",
-    "tjanstgor": true
+    "status": "Tjänstledig riksdagsledamot",
+    "tjanstgor": false
   },
   {
     "id": "02658325625",
@@ -4397,6 +4397,17 @@
     "parti": "S",
     "valkrets": "Skåne läns södra",
     "status": "Tjänstgörande riksdagsledamot",
+    "tjanstgor": true
+  },
+  {
+    "id": "0859463209017",
+    "slug": "morgan-svensson",
+    "namn": "Morgan Svensson",
+    "fornamn": "Morgan",
+    "efternamn": "Svensson",
+    "parti": "V",
+    "valkrets": "Malmö kommun",
+    "status": "Tjänstgörande ersättare",
     "tjanstgor": true
   },
   {
