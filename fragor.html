@@ -7,6 +7,7 @@ permalink: /fragor/
 <article class="sida">
   <h1>Sakfrågor</h1>
   <p class="ingress">En sakfråga samlar voteringar i samma fråga, så att det syns hur partierna röstat över tid.</p>
+  {%- if site.fragor.size > 0 %}
   <ul class="kort-lista">
   {%- for f in site.fragor %}
     <li class="kort">
@@ -16,4 +17,7 @@ permalink: /fragor/
     </li>
   {%- endfor %}
   </ul>
+  {%- else %}
+  <p>Inga sakfrågor är publicerade ännu.</p>
+  {%- endif %}
 </article>

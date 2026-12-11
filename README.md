@@ -102,11 +102,10 @@ gång hämtskriptet körs. För voteringar före 2002/03 måste riksmötet anges
 sakfråga pekar på får en egen sida under `/votering/<id>/`. Andra voteringar
 får ingen.
 
-Exempel markeras med `exempel: true`. Då visas en tydlig skylt på sidan.
-Exempel indexeras och finns i sitemapen precis som allt annat. Exempelgranskningarna använder
-`subjekt: { typ: exempel, … }` så att ingen verklig person tillskrivs
-påhittade citat. Ta bort `exempel: true` från sakfrågan om kärnkraft när
-texten är granskad.
+Publicera bara granskningar och sakfrågor vars text är kontrollerad: allt
+som ligger i `_granskningar/` och `_fragor/` indexeras. Fältet `exempel: true`
+finns kvar för ren testning lokalt och visar en tydlig skylt, men ska inte
+användas i det som pushas.
 
 ## Bygga och se sajten lokalt
 
@@ -133,8 +132,8 @@ JEKYLL_ENV=production bundle exec jekyll build
 npx @lhci/cli@0.17.0 autorun
 ```
 
-`lighthouserc.json` mäter startsidan, en ledamot, ett parti och en granskning
-i mobilläge, tre körningar var. Allt under 95 i någon av de fyra kategorierna
+`lighthouserc.json` mäter startsidan, en ledamot, ett parti och granskningslistan
+i mobilläge (byt listan mot den första riktiga granskningen när den finns), tre körningar var. Allt under 95 i någon av de fyra kategorierna
 fäller körningen. Rapporterna hamnar i `.lighthouseci/` och laddas inte upp
 någonstans.
 

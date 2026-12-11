@@ -46,11 +46,15 @@ description: Fallfrukt ställer vad politiker sagt mot hur de röstat i riksdage
 
   <section aria-labelledby="fragor-rubrik">
     <h2 id="fragor-rubrik">Sakfrågor</h2>
+    {%- if site.fragor.size > 0 %}
     <ul class="partilankar">
     {%- for f in site.fragor %}
       <li><a href="{{ f.url | relative_url | escape }}"><span>{{ f.title | escape }}</span>{% if f.exempel %}<span class="partilankar__kod">Exempel</span>{% endif %}</a></li>
     {%- endfor %}
     </ul>
+    {%- else %}
+    <p>Inga sakfrågor är publicerade ännu.</p>
+    {%- endif %}
   </section>
 
   <section aria-labelledby="partier-rubrik">
