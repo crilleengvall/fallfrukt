@@ -1,8 +1,8 @@
 #!/bin/sh
 # Kontrollerar säkerhetsheadrar och Content-Type mot en driftsatt sajt.
-# Användning: tools/kontrollera-headrar.sh [https://fallfrukt.com]
+# Användning: tools/kontrollera-headrar.sh [https://www.fallfrukt.com]
 set -eu
-BAS="${1:-https://fallfrukt.com}"
+BAS="${1:-https://www.fallfrukt.com}"
 fel=0
 
 krav() { # url header mönster
@@ -32,5 +32,7 @@ krav "$BAS/sitemap-bilder.xml" content-type "xml"
 krav "$BAS/assets/img/valv.svg" content-type "image/svg\+xml"
 krav "$BAS/robots.txt" content-type "text/plain"
 krav "http://${BAS#https://}/" location "^location: https://"
+# Utan www ska gå till www, med sökvägen kvar.
+krav "https://fallfrukt.com/om/" location "^location: https://www\.fallfrukt\.com/om/"
 
 exit $fel

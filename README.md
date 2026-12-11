@@ -182,20 +182,30 @@ Sajten byggs av Cloudflare Pages från `main`. Inställningar:
    }'
    ```
 
-3. Koppla domänen. Om fallfrukt.com ligger som zon i samma Cloudflare-konto
-   skapas DNS-posten automatiskt:
+3. Koppla domänerna. Huvudadressen är **www.fallfrukt.com** (`url` i
+   `_config.yml`). Båda namnen kopplas till projektet och får en proxad
+   CNAME till `fallfrukt.pages.dev`; en Redirect Rule i zonen skickar sedan
+   `fallfrukt.com/*` vidare till `https://www.fallfrukt.com/*` med 301.
 
    ```sh
+   cf pages projects domains create fallfrukt --name www.fallfrukt.com
    cf pages projects domains create fallfrukt --name fallfrukt.com
-   cf pages projects domains list fallfrukt
+   cf dns records create -z fallfrukt.com --type CNAME --name www --content fallfrukt.pages.dev --proxied
+   cf dns records create -z fallfrukt.com --type CNAME --name fallfrukt.com --content fallfrukt.pages.dev --proxied
    ```
+
+   Omdirigeringen (Rules → Redirect Rules i panelen, eller fasen
+   `http_request_dynamic_redirect` via API:t): uttryck
+   `(http.host eq "fallfrukt.com")`, mål
+   `concat("https://www.fallfrukt.com", http.request.uri.path)`, statuskod 301,
+   behåll query string.
 
 4. När första bygget är klart, kontrollera headrarna mot den driftsatta
    sajten och öppna några sidor med webbläsarens konsol öppen. CSP ska inte
    ge några fel.
 
    ```sh
-   tools/kontrollera-headrar.sh https://fallfrukt.com
+   tools/kontrollera-headrar.sh https://www.fallfrukt.com
    ```
 
 `_headers` sätter CSP, HSTS och övriga säkerhetsheadrar, och `_redirects`
