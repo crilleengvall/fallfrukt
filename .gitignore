@@ -7,3 +7,4 @@ vendor/
 .lighthouseci/
 .DS_Store
 /tools/fetch/fetch
+bygge.log

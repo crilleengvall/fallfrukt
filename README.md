@@ -102,8 +102,8 @@ gång hämtskriptet körs. För voteringar före 2002/03 måste riksmötet anges
 sakfråga pekar på får en egen sida under `/votering/<id>/`. Andra voteringar
 får ingen.
 
-Exempel markeras med `exempel: true`. Då visas en tydlig skylt, sidan får
-`noindex` och den kommer inte med i sitemapen. Exempelgranskningarna använder
+Exempel markeras med `exempel: true`. Då visas en tydlig skylt på sidan.
+Exempel indexeras och finns i sitemapen precis som allt annat. Exempelgranskningarna använder
 `subjekt: { typ: exempel, … }` så att ingen verklig person tillskrivs
 påhittade citat. Ta bort `exempel: true` från sakfrågan om kärnkraft när
 texten är granskad.
@@ -118,5 +118,88 @@ bundle install
 bundle exec jekyll serve --port 4010   # http://127.0.0.1:4010/
 bundle exec jekyll build               # till _site/, ska gå utan varningar
 ```
+
+Bygget kontrollerar att varje sida finns i `sitemap.xml` och att varje bild
+finns i `sitemap-bilder.xml` (under sidan där den visas). Saknas något, eller
+har en sida `sitemap: false`, avbryts bygget. Undantag är bara 404-sidan och
+favicon (`_plugins/sitemap.rb`). Ingen sida får `noindex`.
+
+## Lighthouse lokalt
+
+Kräver Node 20 eller senare. Bygg först, sedan:
+
+```sh
+JEKYLL_ENV=production bundle exec jekyll build
+npx @lhci/cli@0.17.0 autorun
+```
+
+`lighthouserc.json` mäter startsidan, en ledamot, ett parti och en granskning
+i mobilläge, tre körningar var. Allt under 95 i någon av de fyra kategorierna
+fäller körningen. Rapporterna hamnar i `.lighthouseci/` och laddas inte upp
+någonstans.
+
+## GitHub Actions
+
+- `kontroll.yml` körs vid varje push och pull request: `go vet` och `go test`
+  för hämtskriptet, Jekyll-bygget (varningar fäller det) och Lighthouse CI.
+- `hamta.yml` körs varje natt kl. 03.17 UTC och kan startas för hand under
+  Actions. Den hämtar innevarande riksmöte, bygger sajten för att se att
+  datan fungerar och committar bara om något har ändrats. Pushen gör att
+  Cloudflare Pages bygger om.
+- Alla actions är låsta till en commit-SHA. Grundbehörigheten är ingen alls;
+  bara hämtjobbet får skriva till repot. Inga hemligheter behövs.
+- Dependabot (`.github/dependabot.yml`) föreslår uppdateringar av gems,
+  Go-moduler och actions varje vecka.
+
+## Cloudflare Pages
+
+Sajten byggs av Cloudflare Pages från `main`. Inställningar:
+
+| Inställning | Värde |
+|---|---|
+| Byggkommando | `bundle exec jekyll build` |
+| Utdatakatalog | `_site` |
+| Produktionsgren | `main` |
+| Miljövariabler | `JEKYLL_ENV=production` (Ruby-versionen läses från `.ruby-version`) |
+
+1. Installera Cloudflares GitHub-app för repot en gång, i Cloudflares
+   panel under Workers & Pages → Create → Pages → Connect to Git. Det är
+   det enda steget som måste göras i webbläsaren, eftersom det är en
+   GitHub-behörighet.
+2. Skapa projektet med cf CLI (eller slutför guiden i panelen med värdena
+   ovan):
+
+   ```sh
+   cf pages projects create --body '{
+     "name": "fallfrukt",
+     "production_branch": "main",
+     "build_config": { "build_command": "bundle exec jekyll build", "destination_dir": "_site" },
+     "source": { "type": "github", "config": {
+       "owner": "crilleengvall", "repo_name": "fallfrukt", "production_branch": "main",
+       "deployments_enabled": true, "production_deployments_enabled": true, "pr_comments_enabled": false } },
+     "deployment_configs": {
+       "production": { "env_vars": { "JEKYLL_ENV": { "type": "plain_text", "value": "production" } } },
+       "preview":    { "env_vars": { "JEKYLL_ENV": { "type": "plain_text", "value": "production" } } } }
+   }'
+   ```
+
+3. Koppla domänen. Om fallfrukt.com ligger som zon i samma Cloudflare-konto
+   skapas DNS-posten automatiskt:
+
+   ```sh
+   cf pages projects domains create fallfrukt --name fallfrukt.com
+   cf pages projects domains list fallfrukt
+   ```
+
+4. När första bygget är klart, kontrollera headrarna mot den driftsatta
+   sajten och öppna några sidor med webbläsarens konsol öppen. CSP ska inte
+   ge några fel.
+
+   ```sh
+   tools/kontrollera-headrar.sh https://fallfrukt.com
+   ```
+
+`_headers` sätter CSP, HSTS och övriga säkerhetsheadrar, och `_redirects`
+tar hand om omdirigeringar när en publicerad URL ändras.
 
 Källa: Sveriges riksdag.

@@ -94,6 +94,12 @@ efterarbete.
   (t.ex. "Anna Andersson (S) – röster och granskningar | Fallfrukt").
 - Canonical-länk, `lang="sv"`, en enda `<h1>`, semantisk HTML.
 - `sitemap.xml`, `robots.txt`, Open Graph- och Twitter-taggar.
+- Hela sajten ska gå att indexera: ingen `noindex`, inga spärrar i
+  `robots.txt`.
+- Varje sida och varje bild (och andra publicerade filer som PDF:er) ska
+  finnas i en sitemap. Sidor i `sitemap.xml`, bilder i en bildsitemap
+  (`<image:image>` under sidan där bilden visas). Bygget ska fallera om
+  något saknas.
 - JSON-LD: `Person` på ledamotssidor, `Organization` på partisidor,
   `Article` på granskningar.
 - Rena, stabila URL:er (`/ledamot/<slug>/`). En URL som publicerats får

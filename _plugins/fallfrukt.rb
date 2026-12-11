@@ -233,7 +233,6 @@ module Fallfrukt
       d["tidslinje"] = (utt + han).sort_by.with_index { |e, i| [e["datum"], e["slag"] == "uttalande" ? 0 : 1, i] }
       d["kallor"] = utt.map { |u| u["kalla_url"] } + han.map { |h| h["kalla_url"] || (h["votering"] && h["votering"]["dok_id"].to_s != "" ? "https://data.riksdagen.se/dokument/#{h['votering']['dok_id']}" : nil) }.compact
       d["description"] ||= "#{subj['namn']}: vad som sades och hur det röstades. Fakta med källor och Fallfrukts bedömning."
-      exempel!(doc)
     end
 
     def fraga(doc)
@@ -253,12 +252,6 @@ module Fallfrukt
       d["rader"] = rader
       d["kolumner"] = rader.flat_map { |r| r["linjer"].keys }.uniq.sort_by { |k| [ordning.index(k) || 99, k] }
       d["description"] ||= d["beskrivning"]
-      exempel!(doc)
-    end
-
-    def exempel!(doc)
-      return unless doc.data["exempel"]
-      doc.data["sitemap"] = false # påhittat innehåll indexeras inte
     end
 
     def voteringsvyer
@@ -272,10 +265,8 @@ module Fallfrukt
           "description" => "Hur partierna röstade #{vot['datum']} om #{rubrik} (#{vot['beteckning']}). Utskottets förslag och utfall per parti.",
           "votering" => vot,
           "linjer" => vot["utfall"].to_h { |k, u| [k, Fallfrukt.partilinje(u)] },
-          "refererad_av" => docs.map { |d| { "title" => d.data["title"], "url" => d.url, "exempel" => d.data["exempel"] == true } },
-          "sitemap" => docs.all? { |d| d.data["exempel"] == true } ? false : nil
+          "refererad_av" => docs.map { |d| { "title" => d.data["title"], "url" => d.url, "exempel" => d.data["exempel"] == true } }
         )
-        page.data.delete("sitemap") if page.data["sitemap"].nil?
         @site.pages << page
       end
     end
