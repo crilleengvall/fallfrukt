@@ -1514,8 +1514,8 @@
     "efternamn": "Rossheim",
     "parti": "C",
     "valkrets": "Malmö kommun",
-    "status": "Tjänstgörande statsrådsersättare",
-    "tjanstgor": true
+    "status": "Tjänstledig ersättare",
+    "tjanstgor": false
   },
   {
     "id": "02125451399",
@@ -4903,6 +4903,17 @@
     "parti": "SD",
     "valkrets": "Blekinge län",
     "status": "Tjänstgörande riksdagsledamot",
+    "tjanstgor": true
+  },
+  {
+    "id": "0640516114220",
+    "slug": "rickard-lagerstrom",
+    "namn": "Rickard Lagerström",
+    "fornamn": "Rickard",
+    "efternamn": "Lagerström",
+    "parti": "C",
+    "valkrets": "Malmö kommun",
+    "status": "Tjänstgörande statsrådsersättare",
     "tjanstgor": true
   },
   {
