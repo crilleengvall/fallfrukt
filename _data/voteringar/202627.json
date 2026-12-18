@@ -1340,6 +1340,408 @@
         "avstar": 0,
         "franvarande": 37
       }
+    },
+    {
+      "id": "15AFB4B8-44B0-4AF2-8360-E6B9A8B7CFB7",
+      "datum": "2026-12-16",
+      "beteckning": "CU1",
+      "punkt": 1,
+      "avser": "sakfrågan",
+      "rubrik": "Bostadspolitiskt mål",
+      "titel": "Utgiftsområde 18 Samhällsplanering, bostadsförsörjning och byggande samt konsumentpolitik",
+      "forslag": "Riksdagen avslår motionerna\n\n2026/27:54 av Louise Meijer (M) yrkande 1 och\n\n2026/27:2176 av Ilyas Hassan m.fl. (V) yrkande 1.",
+      "dok_id": "HE01CU1",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 87,
+          "nej": 0,
+          "avstar": 1,
+          "franvarande": 11
+        },
+        "SD": {
+          "ja": 53,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 9
+        },
+        "V": {
+          "ja": 0,
+          "nej": 27,
+          "avstar": 0,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 282,
+        "nej": 27,
+        "avstar": 1,
+        "franvarande": 39
+      }
+    },
+    {
+      "id": "292B57E0-1B69-48B4-A32F-9F9C6604EF37",
+      "datum": "2026-12-16",
+      "beteckning": "SfU1",
+      "punkt": 1,
+      "avser": "sakfrågan",
+      "rubrik": "Mål för utgiftsområde 10",
+      "titel": "Utgiftsområde 10 Ekonomisk trygghet vid sjukdom och funktionsnedsättning",
+      "forslag": "Riksdagen avslår motion\n\n2026/27:2180 av Nadja Awad m.fl. (V) yrkande 2.",
+      "dok_id": "HE01SfU1",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 89,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 53,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 9
+        },
+        "V": {
+          "ja": 0,
+          "nej": 27,
+          "avstar": 0,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 284,
+        "nej": 27,
+        "avstar": 0,
+        "franvarande": 38
+      }
+    },
+    {
+      "id": "C74DB21F-1DAB-42BB-B8E3-341C731BCFD4",
+      "datum": "2026-12-16",
+      "beteckning": "SfU4",
+      "punkt": 1,
+      "avser": "sakfrågan",
+      "rubrik": "Statens budget inom utgiftsområde 8",
+      "titel": "Utgiftsområde 8 Migration",
+      "forslag": "a) Anslagen för 2027\nRiksdagen anvisar anslagen för budgetåret 2027 inom utgiftsområde 8 enligt regeringens förslag.\nDärmed bifaller riksdagen proposition 2026/27:1 utgiftsområde 8 punkt 1 och avslår motionerna\n\n2026/27:2836 av Ida Karkiainen m.fl. (S) yrkandena 1, 4 och 12,\n\n2026/27:2930 av Nooshi Dadgostar m.fl. (V),\n\n2026/27:2952 av Viktor Wärnick m.fl. (M, KD, L) yrkande 1 och\n\n2026/27:2984 av Annika Hirvonen m.fl. (MP).\n\nb) Bemyndiganden om ekonomiska åtaganden\nRiksdagen bemyndigar regeringen att under 2027 ingå ekonomiska åtaganden som inklusive tidigare åtaganden medför behov av framtida anslag på högst de belopp och inom de tidsperioder som regeringen föreslår.\nDärmed bifaller riksdagen proposition 2026/27:1 utgiftsområde 8 punkt 2.",
+      "dok_id": "HE01SfU4",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 2,
+          "nej": 86,
+          "avstar": 1,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 52,
+          "nej": 1,
+          "avstar": 0,
+          "franvarande": 9
+        },
+        "V": {
+          "ja": 0,
+          "nej": 27,
+          "avstar": 0,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 176,
+        "nej": 134,
+        "avstar": 1,
+        "franvarande": 38
+      }
+    },
+    {
+      "id": "63BC5FD8-3F5F-4808-AAB8-9C185D637C49",
+      "datum": "2026-12-16",
+      "beteckning": "UU1",
+      "punkt": 2,
+      "avser": "sakfrågan",
+      "rubrik": "Återställande av anslag till Sipri",
+      "titel": "Utgiftsområde 5 Internationell samverkan",
+      "forslag": "Riksdagen avslår motion\n\n2026/27:2844 av Morgan Johansson m.fl. (S) yrkande 46.",
+      "dok_id": "HE01UU1",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 0,
+          "nej": 89,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 53,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 9
+        },
+        "V": {
+          "ja": 0,
+          "nej": 27,
+          "avstar": 0,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 175,
+        "nej": 136,
+        "avstar": 0,
+        "franvarande": 38
+      }
+    },
+    {
+      "id": "6091B285-D28F-4DEF-A7DE-9E9273A4DAE6",
+      "datum": "2026-12-16",
+      "beteckning": "UU2",
+      "punkt": 1,
+      "avser": "sakfrågan",
+      "rubrik": "Statens budget inom utgiftsområde 7",
+      "titel": "Utgiftsområde 7 Internationellt bistånd",
+      "forslag": "a) Anslagen för 2027\nRiksdagen anvisar anslagen för budgetåret 2027 inom utgiftsområde 7 enligt regeringens och Riksrevisionens förslag\nDärmed bifaller riksdagen proposition 2026/27:1 utgiftsområde 7 punkterna 4 och 6 samt avslår motionerna\n\n2026/27:1875 av Denis Begic (S),\n\n2026/27:2732 av Janine Alm Ericson m.fl. (MP) yrkande 47,\n\n2026/27:2805 av Aron Emilsson m.fl. (SD),\n\n2026/27:2845 av Morgan Johansson m.fl. (S) yrkandena 1 och 24,\n\n2026/27:2926 av Nooshi Dadgostar m.fl. (V) yrkande 7 och\n\n2026/27:2931 av Nooshi Dadgostar m.fl. (V).\n\nb) Bemyndiganden om ekonomiska åtaganden\nRiksdagen bemyndigar regeringen att\n1. under 2027 ställa ut statliga garantier för biståndsverksamhet som inklusive tidigare utfärdade garantier uppgår till högst 34 000 000 000 kronor.\n2. under 2027 för anslaget 1:1 Biståndsverksamhet besluta om kapitaltillskott till Swedfund International AB om högst 1 200 000 000 kronor varav högst 500 000 000 kronor för investeringar i Ukraina.\n3. under 2027 för anslaget 1:1 Biståndsverksamhet besluta om kapitaltillskott till Swedfund International AB om högst 600 000 000 kronor för ökade klimatinvesteringar.\n4. under 2027 ingå ekonomiska åtaganden som inklusive tidigare åtaganden medför behov av framtida anslag på högst de belopp och inom den tidsperiod som regeringen föreslår.\nDärmed bifaller riksdagen proposition 2026/27:1 utgiftsområde 7 punkterna 1-3 och 5.",
+      "dok_id": "HE01UU2",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 0,
+          "nej": 89,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 53,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 9
+        },
+        "V": {
+          "ja": 0,
+          "nej": 27,
+          "avstar": 0,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 175,
+        "nej": 136,
+        "avstar": 0,
+        "franvarande": 38
+      }
+    },
+    {
+      "id": "82E75974-EF23-45DD-BE79-EF3FD332C85D",
+      "datum": "2026-12-16",
+      "beteckning": "UbU2",
+      "punkt": 1,
+      "avser": "sakfrågan",
+      "rubrik": "Mål för utgiftsområde 15",
+      "titel": "Utgiftsområde 15 Studiestöd",
+      "forslag": "Riksdagen avslår motion\n\n2026/27:2835 av Anders Ygeman m.fl. (S) yrkande 11.",
+      "dok_id": "HE01UbU2",
+      "utfall": {
+        "C": {
+          "ja": 22,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 3
+        },
+        "KD": {
+          "ja": 20,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "L": {
+          "ja": 17,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "M": {
+          "ja": 63,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 7
+        },
+        "MP": {
+          "ja": 0,
+          "nej": 20,
+          "avstar": 0,
+          "franvarande": 2
+        },
+        "S": {
+          "ja": 0,
+          "nej": 89,
+          "avstar": 0,
+          "franvarande": 10
+        },
+        "SD": {
+          "ja": 53,
+          "nej": 0,
+          "avstar": 0,
+          "franvarande": 9
+        },
+        "V": {
+          "ja": 0,
+          "nej": 27,
+          "avstar": 0,
+          "franvarande": 3
+        }
+      },
+      "totalt": {
+        "ja": 175,
+        "nej": 136,
+        "avstar": 0,
+        "franvarande": 38
+      }
     }
   ]
 }
